@@ -14,3 +14,19 @@ git clone --mirror https://github.com/YehorBabenko88/r41-custody-archive a.git
 git -C a.git fsck --full --strict
 cut -f1,2 results.tsv | while IFS=$'\t' read r s; do git -C a.git cat-file -t $s; done | sort | uniq -c   # expect 305 commit
 ```
+
+## Full-ref mirrors (CLOSE-62, same session)
+Branches `mirror/<repo>/<heads|tags|pull>/<name>` hold an exact copy of every ref, taken by full-history fetch (no depth) with `fsck --full --strict` = 0:
+
+| repo | refs archived | scope |
+|---|---|---|
+| strattester (donor) | 471/471 | heads + tags + all PR head/merge refs |
+| meta_analyse (donor) | 261/261 | heads + tags + all PR refs |
+| bybit-cluster-grid | 351/351 | heads + tags |
+| math | 261/261 | heads + tags |
+| unified-system | 182/182 | heads + tags |
+| Terminan | 135/135 | heads + tags |
+
+PR refs of the four receivers stay in their own repositories. Re-archive them if a receiver is ever deleted.
+The independent mirror-clone check compared every ref against `git ls-remote` of its source: 0 missing / 0 different. Archive ref list SHA256 989c0f8d01035e8e5ea15425cda0603397cbc5fa82e3099f48328a4a2a1ad4fd.
+This is a point-in-time snapshot. Before any branch, PR or donor deletion, re-run the fetch for refs that moved later.
