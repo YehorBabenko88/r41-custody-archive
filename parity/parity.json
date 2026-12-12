@@ -1,0 +1,7951 @@
+{
+ "strattester@main": {
+  "summary": {
+   "label": "strattester@main",
+   "files": 290,
+   "py": 260,
+   "py_exact_blob": 84,
+   "py_all_defs_ast_identical": 69,
+   "py_partial": 19,
+   "py_no_def_match": 87,
+   "py_no_defs": 1,
+   "defs_total": 1530,
+   "defs_ast_identical": 979,
+   "nonpy": 30,
+   "nonpy_exact": 1
+  },
+  "rows": [
+   {
+    "path": ".github/workflows/tests.yml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": ".gitignore",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "README.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "RETIRED.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/database-migration.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/install-windows.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/recovery.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/remote-administration.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/strategy-development.md",
+    "kind": "nonpy",
+    "exact": [
+     "bybit-cluster-grid:main:docs/backtest-strategy-development.md"
+    ]
+   },
+   {
+    "path": "docs/superpowers/plans/2026-10-01-research-engine-implementation.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/superpowers/plans/2026-10-01-strattester-standalone-implementation.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/superpowers/specs/2026-10-01-research-engine-design.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/superpowers/specs/2026-10-01-strattester-architecture-design.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "install.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "ops/audit-cluster.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "ops/audit-legacy-postgres-deep.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "ops/audit-legacy-postgres.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "ops/audit-postgres.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "ops/bootstrap-node.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "ops/cluster-nodes.example.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "ops/commission-cluster.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "ops/discover-legacy.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "ops/harden-node.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "ops/purge-legacy.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "ops/quarantine-legacy-services.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "pyproject.toml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "service/install_windows.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "service/uninstall_windows.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "service/update.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "strattester/__init__.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/__init__.py",
+     "Terminan:r41-terminan-absorption:terminan/__init__.py"
+    ],
+    "defs": 0,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 0
+   },
+   {
+    "path": "strattester/bootstrap.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 2
+   },
+   {
+    "path": "strattester/config.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 3
+   },
+   {
+    "path": "strattester/connectivity.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 3
+   },
+   {
+    "path": "strattester/deploy/__init__.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/engine/__init__.py",
+     "bybit-cluster-grid:main:grid/backtest/persistence/__init__.py"
+    ],
+    "defs": 0,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 0
+   },
+   {
+    "path": "strattester/deploy/healthcheck.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "strattester/deploy/releases.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "strattester/deploy/updater.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 8,
+    "ast_identical": 0,
+    "name_present": 3,
+    "names": 8
+   },
+   {
+    "path": "strattester/doctor.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 3
+   },
+   {
+    "path": "strattester/doctor_cli.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "strattester/engine/__init__.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/engine/__init__.py",
+     "bybit-cluster-grid:main:grid/backtest/persistence/__init__.py"
+    ],
+    "defs": 0,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 0
+   },
+   {
+    "path": "strattester/engine/checkpoints.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/engine/checkpoints.py"
+    ],
+    "defs": 5,
+    "ast_identical": 5,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "strattester/engine/distribution.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 6,
+    "name_present": 6,
+    "names": 6
+   },
+   {
+    "path": "strattester/engine/executor.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 9,
+    "ast_identical": 9,
+    "name_present": 9,
+    "names": 9
+   },
+   {
+    "path": "strattester/engine/jobs.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/engine/jobs.py"
+    ],
+    "defs": 5,
+    "ast_identical": 5,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "strattester/engine/resource_manager.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/engine/resource_manager.py"
+    ],
+    "defs": 6,
+    "ast_identical": 6,
+    "name_present": 6,
+    "names": 6
+   },
+   {
+    "path": "strattester/engine/scheduler.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/engine/scheduler.py"
+    ],
+    "defs": 4,
+    "ast_identical": 4,
+    "name_present": 4,
+    "names": 4
+   },
+   {
+    "path": "strattester/marketdata/__init__.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/engine/__init__.py",
+     "bybit-cluster-grid:main:grid/backtest/persistence/__init__.py"
+    ],
+    "defs": 0,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 0
+   },
+   {
+    "path": "strattester/marketdata/audit.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 3
+   },
+   {
+    "path": "strattester/marketdata/bybit_client.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 16,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 16
+   },
+   {
+    "path": "strattester/marketdata/coverage.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/coverage.py",
+     "bybit-cluster-grid:r41-grid-absorption:market_data/coverage.py"
+    ],
+    "defs": 2,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "strattester/marketdata/datasets.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/datasets.py",
+     "bybit-cluster-grid:r41-grid-absorption:market_data/datasets.py"
+    ],
+    "defs": 2,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "strattester/marketdata/discovery.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 6
+   },
+   {
+    "path": "strattester/marketdata/download_smoke.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 3
+   },
+   {
+    "path": "strattester/marketdata/download_smoke_cli.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "strattester/marketdata/instruments.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 13,
+    "ast_identical": 0,
+    "name_present": 5,
+    "names": 13
+   },
+   {
+    "path": "strattester/marketdata/integrity.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "strattester/marketdata/l2_recorder.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 14,
+    "ast_identical": 0,
+    "name_present": 4,
+    "names": 13
+   },
+   {
+    "path": "strattester/marketdata/migrations/__init__.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/engine/__init__.py",
+     "bybit-cluster-grid:main:grid/backtest/persistence/__init__.py"
+    ],
+    "defs": 0,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 0
+   },
+   {
+    "path": "strattester/marketdata/readiness.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 7
+   },
+   {
+    "path": "strattester/marketdata/schema.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 0,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 0
+   },
+   {
+    "path": "strattester/marketdata/shard_manifest.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 10,
+    "ast_identical": 2,
+    "name_present": 7,
+    "names": 10
+   },
+   {
+    "path": "strattester/marketdata/shard_migrator.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 1,
+    "name_present": 1,
+    "names": 4
+   },
+   {
+    "path": "strattester/marketdata/sharded_store.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 23,
+    "ast_identical": 0,
+    "name_present": 6,
+    "names": 23
+   },
+   {
+    "path": "strattester/marketdata/sqlite_store.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 19,
+    "ast_identical": 2,
+    "name_present": 10,
+    "names": 19
+   },
+   {
+    "path": "strattester/marketdata/storage_health.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 5
+   },
+   {
+    "path": "strattester/marketdata/store_factory.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "strattester/marketdata/sync_engine.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 11,
+    "ast_identical": 0,
+    "name_present": 3,
+    "names": 11
+   },
+   {
+    "path": "strattester/marketdata/universe_sync.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 4
+   },
+   {
+    "path": "strattester/persistence/__init__.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/engine/__init__.py",
+     "bybit-cluster-grid:main:grid/backtest/persistence/__init__.py"
+    ],
+    "defs": 0,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 0
+   },
+   {
+    "path": "strattester/persistence/migrate_state.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/persistence/migrate_state.py"
+    ],
+    "defs": 1,
+    "ast_identical": 1,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "strattester/persistence/postgres_state_store.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 36,
+    "ast_identical": 36,
+    "name_present": 36,
+    "names": 36
+   },
+   {
+    "path": "strattester/persistence/result_store.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/persistence/result_store.py"
+    ],
+    "defs": 14,
+    "ast_identical": 14,
+    "name_present": 14,
+    "names": 14
+   },
+   {
+    "path": "strattester/persistence/sqlite_state_store.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 14,
+    "ast_identical": 14,
+    "name_present": 14,
+    "names": 14
+   },
+   {
+    "path": "strattester/persistence/state_store.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/persistence/state_store.py"
+    ],
+    "defs": 4,
+    "ast_identical": 4,
+    "name_present": 4,
+    "names": 4
+   },
+   {
+    "path": "strattester/preflight.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 4
+   },
+   {
+    "path": "strattester/preflight_cli.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "strattester/remote/__init__.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/engine/__init__.py",
+     "bybit-cluster-grid:main:grid/backtest/persistence/__init__.py"
+    ],
+    "defs": 0,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 0
+   },
+   {
+    "path": "strattester/remote/tailscale.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "strattester/research/__init__.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/engine/__init__.py",
+     "bybit-cluster-grid:main:grid/backtest/persistence/__init__.py"
+    ],
+    "defs": 0,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 0
+   },
+   {
+    "path": "strattester/research/absorption.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/absorption.py"
+    ],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "strattester/research/adaptive_role_allocator.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/adaptive_role_allocator.py"
+    ],
+    "defs": 9,
+    "ast_identical": 9,
+    "name_present": 9,
+    "names": 9
+   },
+   {
+    "path": "strattester/research/agent_communication.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/agent_communication.py"
+    ],
+    "defs": 18,
+    "ast_identical": 18,
+    "name_present": 17,
+    "names": 17
+   },
+   {
+    "path": "strattester/research/brain_quorum.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/brain_quorum.py"
+    ],
+    "defs": 9,
+    "ast_identical": 9,
+    "name_present": 9,
+    "names": 9
+   },
+   {
+    "path": "strattester/research/causal.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/causal.py"
+    ],
+    "defs": 5,
+    "ast_identical": 5,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "strattester/research/credit_assignment.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/credit_assignment.py"
+    ],
+    "defs": 5,
+    "ast_identical": 5,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "strattester/research/decision_memory.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/decision_memory.py"
+    ],
+    "defs": 11,
+    "ast_identical": 11,
+    "name_present": 11,
+    "names": 11
+   },
+   {
+    "path": "strattester/research/durable_learning_log.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/durable_learning_log.py"
+    ],
+    "defs": 7,
+    "ast_identical": 7,
+    "name_present": 7,
+    "names": 7
+   },
+   {
+    "path": "strattester/research/entry_screening.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/entry_screening.py"
+    ],
+    "defs": 4,
+    "ast_identical": 4,
+    "name_present": 4,
+    "names": 4
+   },
+   {
+    "path": "strattester/research/execution.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/execution.py",
+     "math:r41-math-absorption:review-evidence/r41/f19/donor/strattester/research/execution.py.txt"
+    ],
+    "defs": 10,
+    "ast_identical": 10,
+    "name_present": 10,
+    "names": 10
+   },
+   {
+    "path": "strattester/research/homeostasis.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/homeostasis.py"
+    ],
+    "defs": 14,
+    "ast_identical": 14,
+    "name_present": 14,
+    "names": 14
+   },
+   {
+    "path": "strattester/research/hypotheses.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/hypotheses.py"
+    ],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "strattester/research/journal.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/journal.py"
+    ],
+    "defs": 4,
+    "ast_identical": 4,
+    "name_present": 4,
+    "names": 4
+   },
+   {
+    "path": "strattester/research/learning_event_log.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/learning_event_log.py"
+    ],
+    "defs": 8,
+    "ast_identical": 8,
+    "name_present": 8,
+    "names": 8
+   },
+   {
+    "path": "strattester/research/learning_journal.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/learning_journal.py"
+    ],
+    "defs": 7,
+    "ast_identical": 7,
+    "name_present": 7,
+    "names": 7
+   },
+   {
+    "path": "strattester/research/learning_replay.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/learning_replay.py"
+    ],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "strattester/research/levels.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/levels.py"
+    ],
+    "defs": 1,
+    "ast_identical": 1,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "strattester/research/microstructure.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/microstructure.py"
+    ],
+    "defs": 6,
+    "ast_identical": 6,
+    "name_present": 6,
+    "names": 6
+   },
+   {
+    "path": "strattester/research/neuro_controller.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/neuro_controller.py"
+    ],
+    "defs": 10,
+    "ast_identical": 10,
+    "name_present": 10,
+    "names": 10
+   },
+   {
+    "path": "strattester/research/offline_consolidation.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/offline_consolidation.py"
+    ],
+    "defs": 4,
+    "ast_identical": 4,
+    "name_present": 4,
+    "names": 4
+   },
+   {
+    "path": "strattester/research/orderflow.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/orderflow.py"
+    ],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "strattester/research/organism_checkpoint.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/organism_checkpoint.py"
+    ],
+    "defs": 5,
+    "ast_identical": 5,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "strattester/research/organism_controller.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/organism_controller.py"
+    ],
+    "defs": 9,
+    "ast_identical": 9,
+    "name_present": 9,
+    "names": 9
+   },
+   {
+    "path": "strattester/research/pattern_evaluation.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/pattern_evaluation.py",
+     "math:r41-math-absorption:review-evidence/r41/h19/donor_pattern_evaluation.py"
+    ],
+    "defs": 2,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "strattester/research/population_guard.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/population_guard.py"
+    ],
+    "defs": 7,
+    "ast_identical": 7,
+    "name_present": 7,
+    "names": 7
+   },
+   {
+    "path": "strattester/research/portfolio.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/portfolio.py",
+     "math:r41-math-absorption:review-evidence/r41/h19/donor_portfolio.py"
+    ],
+    "defs": 4,
+    "ast_identical": 4,
+    "name_present": 4,
+    "names": 4
+   },
+   {
+    "path": "strattester/research/predictive_communication.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/predictive_communication.py"
+    ],
+    "defs": 6,
+    "ast_identical": 6,
+    "name_present": 6,
+    "names": 6
+   },
+   {
+    "path": "strattester/research/reporting.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/reporting.py",
+     "math:r41-math-absorption:review-evidence/r41/h19d/donor/strattester/research/reporting.py.txt"
+    ],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "strattester/research/resampling.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/resampling.py",
+     "math:r41-math-absorption:review-evidence/r41/h19/donor_resampling.py"
+    ],
+    "defs": 5,
+    "ast_identical": 5,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "strattester/research/result_persistence.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/result_persistence.py"
+    ],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "strattester/research/runner.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 0,
+    "name_present": 3,
+    "names": 4
+   },
+   {
+    "path": "strattester/research/scalp_bootstrap.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/scalp_bootstrap.py"
+    ],
+    "defs": 2,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "strattester/research/scalp_entries.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/scalp_entries.py"
+    ],
+    "defs": 10,
+    "ast_identical": 10,
+    "name_present": 10,
+    "names": 10
+   },
+   {
+    "path": "strattester/research/scientific_bootstrap.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/scientific_bootstrap.py"
+    ],
+    "defs": 5,
+    "ast_identical": 5,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "strattester/research/scientific_fleet.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/scientific_fleet.py"
+    ],
+    "defs": 5,
+    "ast_identical": 5,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "strattester/research/scientific_graph.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/scientific_graph.py"
+    ],
+    "defs": 15,
+    "ast_identical": 15,
+    "name_present": 15,
+    "names": 15
+   },
+   {
+    "path": "strattester/research/smc.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/smc.py"
+    ],
+    "defs": 9,
+    "ast_identical": 9,
+    "name_present": 9,
+    "names": 9
+   },
+   {
+    "path": "strattester/research/stability_landscape.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/stability_landscape.py"
+    ],
+    "defs": 14,
+    "ast_identical": 14,
+    "name_present": 13,
+    "names": 13
+   },
+   {
+    "path": "strattester/research/statistics.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/statistics.py",
+     "math:r41-math-absorption:review-evidence/r41/h19/donor_statistics.py"
+    ],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "strattester/research/structural_mathematics.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/structural_mathematics.py"
+    ],
+    "defs": 9,
+    "ast_identical": 9,
+    "name_present": 9,
+    "names": 9
+   },
+   {
+    "path": "strattester/research/structural_memory.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/structural_memory.py"
+    ],
+    "defs": 15,
+    "ast_identical": 15,
+    "name_present": 15,
+    "names": 15
+   },
+   {
+    "path": "strattester/research/structural_state_graph.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/structural_state_graph.py"
+    ],
+    "defs": 12,
+    "ast_identical": 12,
+    "name_present": 12,
+    "names": 12
+   },
+   {
+    "path": "strattester/research/timescale_memory.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/timescale_memory.py"
+    ],
+    "defs": 8,
+    "ast_identical": 8,
+    "name_present": 8,
+    "names": 8
+   },
+   {
+    "path": "strattester/research/topology_recovery.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/topology_recovery.py"
+    ],
+    "defs": 7,
+    "ast_identical": 7,
+    "name_present": 7,
+    "names": 7
+   },
+   {
+    "path": "strattester/research/trade_context.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/trade_context.py"
+    ],
+    "defs": 2,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "strattester/research/validation.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/validation.py",
+     "math:r41-math-absorption:review-evidence/r41/h19d/donor/strattester/research/validation.py.txt"
+    ],
+    "defs": 5,
+    "ast_identical": 5,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "strattester/research/volatility.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/volatility.py"
+    ],
+    "defs": 6,
+    "ast_identical": 6,
+    "name_present": 6,
+    "names": 6
+   },
+   {
+    "path": "strattester/research/volume_profile.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/research/volume_profile.py"
+    ],
+    "defs": 5,
+    "ast_identical": 5,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "strattester/runtime/__init__.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/engine/__init__.py",
+     "bybit-cluster-grid:main:grid/backtest/persistence/__init__.py"
+    ],
+    "defs": 0,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 0
+   },
+   {
+    "path": "strattester/runtime/background_migration.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 3
+   },
+   {
+    "path": "strattester/runtime/bootstrap_completion.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 4
+   },
+   {
+    "path": "strattester/runtime/bootstrap_worker.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 2
+   },
+   {
+    "path": "strattester/runtime/cluster_recovery.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 4,
+    "name_present": 4,
+    "names": 4
+   },
+   {
+    "path": "strattester/runtime/commissioning.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 0,
+    "name_present": 3,
+    "names": 7
+   },
+   {
+    "path": "strattester/runtime/control_status.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 10,
+    "ast_identical": 0,
+    "name_present": 5,
+    "names": 10
+   },
+   {
+    "path": "strattester/runtime/grid_handoff.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "strattester/runtime/housekeeping.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/runtime/housekeeping.py"
+    ],
+    "defs": 2,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "strattester/runtime/lifecycle.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/runtime/lifecycle.py"
+    ],
+    "defs": 6,
+    "ast_identical": 6,
+    "name_present": 6,
+    "names": 6
+   },
+   {
+    "path": "strattester/runtime/logging.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 2,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "strattester/runtime/phase_manifest.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 1,
+    "name_present": 3,
+    "names": 4
+   },
+   {
+    "path": "strattester/runtime/service_intent.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 3
+   },
+   {
+    "path": "strattester/runtime/service_manager.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 12,
+    "ast_identical": 0,
+    "name_present": 8,
+    "names": 12
+   },
+   {
+    "path": "strattester/runtime/system_resources.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 1,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "strattester/runtime/work_schedule.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/runtime/work_schedule.py"
+    ],
+    "defs": 7,
+    "ast_identical": 7,
+    "name_present": 7,
+    "names": 7
+   },
+   {
+    "path": "strattester/runtime/worker.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 12,
+    "ast_identical": 12,
+    "name_present": 12,
+    "names": 12
+   },
+   {
+    "path": "strattester/service_controller.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "strattester/service_guardian.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 4
+   },
+   {
+    "path": "strattester/service_worker.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "strattester/smoke.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 3
+   },
+   {
+    "path": "strattester/smoke_cli.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "strattester/strategies/__init__.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/engine/__init__.py",
+     "bybit-cluster-grid:main:grid/backtest/persistence/__init__.py"
+    ],
+    "defs": 0,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 0
+   },
+   {
+    "path": "strattester/strategies/base.py",
+    "kind": "py",
+    "exact": [
+     "math:r41-math-absorption:review-evidence/r41/t19/donor/strattester/strategies/base.py.txt"
+    ],
+    "defs": 6,
+    "ast_identical": 6,
+    "name_present": 6,
+    "names": 6
+   },
+   {
+    "path": "strattester/strategies/builtin/__init__.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/engine/__init__.py",
+     "bybit-cluster-grid:main:grid/backtest/persistence/__init__.py"
+    ],
+    "defs": 0,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 0
+   },
+   {
+    "path": "strattester/strategies/builtin/legacy_grid.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 33,
+    "ast_identical": 33,
+    "name_present": 32,
+    "names": 32
+   },
+   {
+    "path": "strattester/strategies/builtin/research_common.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/strategies/builtin/research_common.py"
+    ],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "strattester/strategies/builtin/research_levels.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/strategies/builtin/research_levels.py"
+    ],
+    "defs": 1,
+    "ast_identical": 1,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "strattester/strategies/builtin/research_poc.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/strategies/builtin/research_poc.py"
+    ],
+    "defs": 1,
+    "ast_identical": 1,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "strattester/strategies/builtin/research_scalp.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "strattester/strategies/builtin/research_smc.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/strategies/builtin/research_smc.py"
+    ],
+    "defs": 1,
+    "ast_identical": 1,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "strattester/strategies/builtin/research_volatility.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/strategies/builtin/research_volatility.py"
+    ],
+    "defs": 1,
+    "ast_identical": 1,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "strattester/strategies/registry.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/strategies/registry.py",
+     "math:r41-math-absorption:review-evidence/r41/t19/donor/strattester/strategies/registry.py.txt"
+    ],
+    "defs": 5,
+    "ast_identical": 5,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "strattester/telegram/__init__.py",
+    "kind": "py",
+    "exact": [
+     "bybit-cluster-grid:main:grid/backtest/engine/__init__.py",
+     "bybit-cluster-grid:main:grid/backtest/persistence/__init__.py"
+    ],
+    "defs": 0,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 0
+   },
+   {
+    "path": "strattester/telegram/commands.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 0,
+    "name_present": 3,
+    "names": 5
+   },
+   {
+    "path": "strattester/telegram/controller.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 4
+   },
+   {
+    "path": "strattester/telegram/poller.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 4
+   },
+   {
+    "path": "tests/deploy/test_healthcheck.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 1
+   },
+   {
+    "path": "tests/deploy/test_updater.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 3
+   },
+   {
+    "path": "tests/engine/test_checkpoints.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "tests/engine/test_distribution.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "tests/engine/test_executor.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 17,
+    "ast_identical": 9,
+    "name_present": 15,
+    "names": 15
+   },
+   {
+    "path": "tests/engine/test_jobs.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "tests/engine/test_resource_manager.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 6,
+    "name_present": 6,
+    "names": 6
+   },
+   {
+    "path": "tests/engine/test_scheduler.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 1,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "tests/engine/test_scheduler_cluster.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "tests/install/test_install_contract.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 3
+   },
+   {
+    "path": "tests/marketdata/test_audit.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 4
+   },
+   {
+    "path": "tests/marketdata/test_bybit_client.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 16,
+    "ast_identical": 0,
+    "name_present": 6,
+    "names": 12
+   },
+   {
+    "path": "tests/marketdata/test_configured_store.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 1
+   },
+   {
+    "path": "tests/marketdata/test_coverage.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 1
+   },
+   {
+    "path": "tests/marketdata/test_discovery.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 5
+   },
+   {
+    "path": "tests/marketdata/test_download_smoke.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "tests/marketdata/test_history_plan.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 1
+   },
+   {
+    "path": "tests/marketdata/test_instruments.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 13,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 13
+   },
+   {
+    "path": "tests/marketdata/test_l2_recorder.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 3
+   },
+   {
+    "path": "tests/marketdata/test_legacy_store_compat.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "tests/marketdata/test_process_kill_recovery.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 3
+   },
+   {
+    "path": "tests/marketdata/test_public_trade_store.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 1
+   },
+   {
+    "path": "tests/marketdata/test_readiness.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 12,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 12
+   },
+   {
+    "path": "tests/marketdata/test_rich_schema.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "tests/marketdata/test_rich_store.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "tests/marketdata/test_rich_sync.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 1,
+    "name_present": 4,
+    "names": 7
+   },
+   {
+    "path": "tests/marketdata/test_rich_sync_engine.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 5
+   },
+   {
+    "path": "tests/marketdata/test_shard_migrator.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "tests/marketdata/test_sharded_store.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 15,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 15
+   },
+   {
+    "path": "tests/marketdata/test_storage_health.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 12,
+    "ast_identical": 0,
+    "name_present": 4,
+    "names": 10
+   },
+   {
+    "path": "tests/marketdata/test_store.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 17,
+    "ast_identical": 0,
+    "name_present": 5,
+    "names": 17
+   },
+   {
+    "path": "tests/marketdata/test_store_factory.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "tests/marketdata/test_sync_contracts.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 8,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 6
+   },
+   {
+    "path": "tests/marketdata/test_sync_engine.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 30,
+    "ast_identical": 0,
+    "name_present": 4,
+    "names": 20
+   },
+   {
+    "path": "tests/marketdata/test_universe_sync.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 16,
+    "ast_identical": 2,
+    "name_present": 5,
+    "names": 14
+   },
+   {
+    "path": "tests/persistence/test_postgres_brain_state.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 17,
+    "ast_identical": 17,
+    "name_present": 16,
+    "names": 16
+   },
+   {
+    "path": "tests/persistence/test_postgres_optional.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 1,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "tests/persistence/test_result_store.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 10,
+    "ast_identical": 10,
+    "name_present": 10,
+    "names": 10
+   },
+   {
+    "path": "tests/persistence/test_result_store_recovery.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 7,
+    "name_present": 7,
+    "names": 7
+   },
+   {
+    "path": "tests/persistence/test_state_contract.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "tests/regression/test_legacy_28_catalog.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 5,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "tests/regression/test_legacy_engine.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 6,
+    "name_present": 6,
+    "names": 6
+   },
+   {
+    "path": "tests/regression/test_legacy_grid.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "tests/regression/test_legacy_suite_runner.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "tests/remote/test_tailscale.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 1
+   },
+   {
+    "path": "tests/research/test_absorption.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "tests/research/test_adaptive_role_allocator.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 8,
+    "ast_identical": 8,
+    "name_present": 8,
+    "names": 8
+   },
+   {
+    "path": "tests/research/test_agent_communication.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 10,
+    "ast_identical": 10,
+    "name_present": 10,
+    "names": 10
+   },
+   {
+    "path": "tests/research/test_brain_quorum.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 8,
+    "ast_identical": 8,
+    "name_present": 8,
+    "names": 8
+   },
+   {
+    "path": "tests/research/test_causal.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "tests/research/test_credit_assignment.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 6,
+    "name_present": 6,
+    "names": 6
+   },
+   {
+    "path": "tests/research/test_decision_memory.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 7,
+    "name_present": 7,
+    "names": 7
+   },
+   {
+    "path": "tests/research/test_durable_learning_log.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "tests/research/test_entry_screening.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "tests/research/test_execution_journal.py",
+    "kind": "py",
+    "exact": [
+     "math:r41-math-absorption:review-evidence/r41/f19/donor/tests/research/test_execution_journal.py.txt"
+    ],
+    "defs": 9,
+    "ast_identical": 9,
+    "name_present": 9,
+    "names": 9
+   },
+   {
+    "path": "tests/research/test_homeostasis.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 12,
+    "ast_identical": 10,
+    "name_present": 12,
+    "names": 12
+   },
+   {
+    "path": "tests/research/test_hypotheses.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "tests/research/test_learning_event_log.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 6,
+    "name_present": 6,
+    "names": 6
+   },
+   {
+    "path": "tests/research/test_learning_replay.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 5,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "tests/research/test_levels_smc.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "tests/research/test_microstructure_setups.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 4,
+    "name_present": 4,
+    "names": 4
+   },
+   {
+    "path": "tests/research/test_neuro_controller.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 8,
+    "ast_identical": 7,
+    "name_present": 8,
+    "names": 8
+   },
+   {
+    "path": "tests/research/test_offline_consolidation.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 5,
+    "name_present": 6,
+    "names": 6
+   },
+   {
+    "path": "tests/research/test_orderflow.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "tests/research/test_organism_checkpoint.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 3,
+    "name_present": 6,
+    "names": 6
+   },
+   {
+    "path": "tests/research/test_organism_controller.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 7,
+    "name_present": 7,
+    "names": 7
+   },
+   {
+    "path": "tests/research/test_organism_learning.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 12,
+    "ast_identical": 12,
+    "name_present": 12,
+    "names": 12
+   },
+   {
+    "path": "tests/research/test_organism_network_gates.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 7,
+    "name_present": 7,
+    "names": 7
+   },
+   {
+    "path": "tests/research/test_organism_quorum.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 5,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "tests/research/test_organism_recovery.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 7,
+    "name_present": 7,
+    "names": 7
+   },
+   {
+    "path": "tests/research/test_pattern_evaluation.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "tests/research/test_population_guard.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 5,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "tests/research/test_portfolio.py",
+    "kind": "py",
+    "exact": [
+     "math:r41-math-absorption:review-evidence/r41/t19/donor/tests/research/test_portfolio.py.txt"
+    ],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "tests/research/test_predictive_communication.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 7,
+    "name_present": 7,
+    "names": 7
+   },
+   {
+    "path": "tests/research/test_result_persistence.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 4,
+    "name_present": 4,
+    "names": 4
+   },
+   {
+    "path": "tests/research/test_runner.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 0,
+    "name_present": 3,
+    "names": 6
+   },
+   {
+    "path": "tests/research/test_same_bar_execution.py",
+    "kind": "py",
+    "exact": [
+     "math:r41-math-absorption:review-evidence/r41/f19/donor/tests/research/test_same_bar_execution.py.txt",
+     "math:r41-math-absorption:review-evidence/r41/t19/donor/tests/research/test_same_bar_execution.py.txt"
+    ],
+    "defs": 2,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "tests/research/test_scale_execution.py",
+    "kind": "py",
+    "exact": [
+     "math:r41-math-absorption:review-evidence/r41/f19/donor/tests/research/test_scale_execution.py.txt",
+     "math:r41-math-absorption:review-evidence/r41/t19/donor/tests/research/test_scale_execution.py.txt"
+    ],
+    "defs": 4,
+    "ast_identical": 4,
+    "name_present": 4,
+    "names": 4
+   },
+   {
+    "path": "tests/research/test_scalp_bootstrap.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "tests/research/test_scalp_entries.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 7,
+    "name_present": 7,
+    "names": 7
+   },
+   {
+    "path": "tests/research/test_scientific_fleet.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "tests/research/test_scientific_graph.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 5,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "tests/research/test_smc_hypotheses.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "tests/research/test_smc_structure.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 4,
+    "name_present": 4,
+    "names": 4
+   },
+   {
+    "path": "tests/research/test_smc_timeframes.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 4,
+    "name_present": 4,
+    "names": 4
+   },
+   {
+    "path": "tests/research/test_stability_landscape.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 8,
+    "ast_identical": 8,
+    "name_present": 8,
+    "names": 8
+   },
+   {
+    "path": "tests/research/test_statistics_reporting.py",
+    "kind": "py",
+    "exact": [
+     "math:r41-math-absorption:review-evidence/r41/h19d/donor/tests/research/test_statistics_reporting.py.txt"
+    ],
+    "defs": 4,
+    "ast_identical": 4,
+    "name_present": 4,
+    "names": 4
+   },
+   {
+    "path": "tests/research/test_structural_mathematics.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 6,
+    "name_present": 6,
+    "names": 6
+   },
+   {
+    "path": "tests/research/test_structural_memory.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 10,
+    "ast_identical": 10,
+    "name_present": 10,
+    "names": 10
+   },
+   {
+    "path": "tests/research/test_structural_organism.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 6,
+    "name_present": 6,
+    "names": 6
+   },
+   {
+    "path": "tests/research/test_structural_state_graph.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 9,
+    "ast_identical": 9,
+    "name_present": 9,
+    "names": 9
+   },
+   {
+    "path": "tests/research/test_timescale_memory.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 5,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "tests/research/test_topology_recovery.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 7,
+    "name_present": 7,
+    "names": 7
+   },
+   {
+    "path": "tests/research/test_trade_context.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "tests/research/test_validation_resampling.py",
+    "kind": "py",
+    "exact": [
+     "math:r41-math-absorption:review-evidence/r41/h19d/donor/tests/research/test_validation_resampling.py.txt"
+    ],
+    "defs": 5,
+    "ast_identical": 5,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "tests/research/test_volatility.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 4,
+    "name_present": 4,
+    "names": 4
+   },
+   {
+    "path": "tests/research/test_volume_profile.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "tests/runtime/test_background_migration.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 1,
+    "name_present": 1,
+    "names": 5
+   },
+   {
+    "path": "tests/runtime/test_bootstrap_completion.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 6
+   },
+   {
+    "path": "tests/runtime/test_bootstrap_worker.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "tests/runtime/test_cluster_recovery.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 12,
+    "ast_identical": 11,
+    "name_present": 12,
+    "names": 12
+   },
+   {
+    "path": "tests/runtime/test_commissioning.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 3
+   },
+   {
+    "path": "tests/runtime/test_concurrency_isolation.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 6,
+    "name_present": 7,
+    "names": 7
+   },
+   {
+    "path": "tests/runtime/test_control_status.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 4
+   },
+   {
+    "path": "tests/runtime/test_grid_handoff.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 1
+   },
+   {
+    "path": "tests/runtime/test_housekeeping.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 6,
+    "name_present": 6,
+    "names": 6
+   },
+   {
+    "path": "tests/runtime/test_logging.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 1,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "tests/runtime/test_service_intent.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 13,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 9
+   },
+   {
+    "path": "tests/runtime/test_service_manager.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 3
+   },
+   {
+    "path": "tests/runtime/test_smoke.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "tests/runtime/test_worker.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 67,
+    "ast_identical": 65,
+    "name_present": 46,
+    "names": 46
+   },
+   {
+    "path": "tests/strategies/test_fingerprint.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "tests/strategies/test_registry.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 5,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "tests/telegram/test_commands.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 1
+   },
+   {
+    "path": "tests/telegram/test_controller.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 9,
+    "ast_identical": 1,
+    "name_present": 4,
+    "names": 9
+   },
+   {
+    "path": "tests/telegram/test_lifecycle_failures.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 9,
+    "ast_identical": 0,
+    "name_present": 5,
+    "names": 7
+   },
+   {
+    "path": "tests/telegram/test_poller.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 10,
+    "ast_identical": 1,
+    "name_present": 8,
+    "names": 10
+   },
+   {
+    "path": "tests/test_audit_runtime_integrity.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 12,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 12
+   },
+   {
+    "path": "tests/test_bootstrap.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 3
+   },
+   {
+    "path": "tests/test_config.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "tests/test_connectivity.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 8,
+    "ast_identical": 1,
+    "name_present": 4,
+    "names": 8
+   },
+   {
+    "path": "tests/test_doctor.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 1
+   },
+   {
+    "path": "tests/test_preflight.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "tests/test_windows_uninstall_lifecycle.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 1
+   },
+   {
+    "path": "tests/test_work_schedule.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 7,
+    "name_present": 7,
+    "names": 7
+   }
+  ]
+ },
+ "meta_analyse@f-meta-artifact-guard-20261126": {
+  "summary": {
+   "label": "meta_analyse@f-meta-artifact-guard-20261126",
+   "files": 785,
+   "py": 308,
+   "py_exact_blob": 34,
+   "py_all_defs_ast_identical": 24,
+   "py_partial": 82,
+   "py_no_def_match": 165,
+   "py_no_defs": 3,
+   "defs_total": 2800,
+   "defs_ast_identical": 612,
+   "nonpy": 477,
+   "nonpy_exact": 0
+  },
+  "rows": [
+   {
+    "path": ".gitattributes",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": ".github/workflows/adminit-final-synthetic.yml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": ".github/workflows/ci-audit-synthetic.yml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": ".github/workflows/ci-content-review.yml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": ".github/workflows/ci.yml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": ".github/workflows/commissioning-postgres18.yml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": ".github/workflows/g0-access-review-synthetic.yml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": ".github/workflows/inventory-refusal-synthetic.yml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": ".github/workflows/kernel-identity-offline.yml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": ".github/workflows/native-scm-adapter-synthetic.yml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": ".github/workflows/public-junit-privacy.yml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": ".github/workflows/s1-precheck-synthetic.yml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": ".github/workflows/storage-ingestion.yml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": ".github/workflows/windows-native-abi-static.yml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": ".gitignore",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "ADMINIT_DEPLOYMENT_AND_ACCEPTANCE_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "ADMINIT_PR60_ACCESS_AND_PROVENANCE_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "ADMINIT_PR60_FINAL_PARENT_RUNBOOK_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "ADMINIT_PR60_G0_PREFLIGHT_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "ADMINIT_PR60_HTTP_SYS_FORMAT_RUNBOOK_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "ADMINIT_PR60_R0_R5_ONE_SHOT_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "AUDIT_2026_10_19.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "BLOCKERS_AND_REMEDIATION.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "CI_PR51_HOSTED_REMEDIATION_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "HTTP_SYS_ENCODING_ACCEPTANCE_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "HTTP_SYS_FORMAT_ACCEPTANCE_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "LOCAL_SMOKE_HARNESS_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "LS5_HOST_IDENTITY_REPORT.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "LS5_POSTGRES_PREFLIGHT.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "MANIFEST.in",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "META_ANALYSE_CI_AND_G0_INTEGRATION_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "META_ANALYSE_FINAL_INTEGRATION_ACCEPTANCE_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "ORDERBOOK_AUTONOMOUS_RECOVERY.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "POSTGRES_ADMINIT_DEPLOYMENT_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "README.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "REST_TLS_WINDOWS_VERIFICATION.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "RUNTIME_TEST_MATRIX.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "S0_GIT_FILTER_REVIEW_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "S0_PR72_FINAL_SECURITY_ACCEPTANCE.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "UI_BENCHMARK_CI_REMEDIATION_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "WINDOWS_COMMISSIONING_PLAN.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "commissioning/INTEGRATION_MANIFEST.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "commissioning/adminit-g0-readonly.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "commissioning/check-process-probe.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "commissioning/collect-host.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "commissioning/create-test-db.sql",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "commissioning/evidence_schema.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 14,
+    "ast_identical": 1,
+    "name_present": 8,
+    "names": 14
+   },
+   {
+    "path": "commissioning/host-facts.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "commissioning/host_identity.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 32,
+    "ast_identical": 0,
+    "name_present": 7,
+    "names": 31
+   },
+   {
+    "path": "commissioning/http-sys-format.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "commissioning/http_sys_format.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 8,
+    "ast_identical": 0,
+    "name_present": 5,
+    "names": 8
+   },
+   {
+    "path": "commissioning/initialize-private-schema.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 2
+   },
+   {
+    "path": "commissioning/native_scm_diagnostic.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 16,
+    "ast_identical": 0,
+    "name_present": 8,
+    "names": 16
+   },
+   {
+    "path": "commissioning/postgres-discovery.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "commissioning/preflight.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 9,
+    "ast_identical": 0,
+    "name_present": 4,
+    "names": 9
+   },
+   {
+    "path": "commissioning/prepare-environment.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "commissioning/prepare-private-cluster.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "commissioning/process-evidence.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "commissioning/process_identity.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 13,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 13
+   },
+   {
+    "path": "commissioning/prompt-preflight.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 0,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 0
+   },
+   {
+    "path": "commissioning/record-runtime.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "commissioning/run_readonly.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 8,
+    "ast_identical": 0,
+    "name_present": 5,
+    "names": 8
+   },
+   {
+    "path": "commissioning/stage_acceptance.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 3
+   },
+   {
+    "path": "docs/ADMINIT_COMMISSIONING.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ADMINIT_DIAGNOSTIC_HARDENING.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ADMINIT_FIRST_IMPLEMENTATION_PLAN_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ADMINIT_FIRST_TEST_DEPLOYMENT_20261025.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ADMINIT_G0_FINAL_INTEGRATION_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ADMINIT_G0_SECURITY_RUNBOOK_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ADMINIT_IDENTITY_INTEGRATION.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ADMINIT_INVENTORY_FIX.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ADMINIT_R0_R5_ONE_SHOT_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ADMINIT_R0_R5_PHYSICAL_SOURCE_AUDIT_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ADMINIT_SCM_CORRELATION_ACCEPTANCE_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ADMINIT_SERVICE_IMPLEMENTATION_CONTRACTS.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/AGENT7_RESEARCH_CONTRACT_EVIDENCE.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/AUDIT.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/CI_ACTIONS_AUDIT_20261023.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/CI_ARTIFACT_CONTENT_ACCEPTANCE_20261023.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/CODEX_HANDOFF.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/CODEX_INDEPENDENT_AUDIT_20261016.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/CODEX_ORDER_FLOW_FOLLOWUP.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/CODEX_WINDOWS_AUDIT.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/HEADLESS_HISTORY_API.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/HTTP_SYS_FORMAT_PLAN_20261026.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/KERNEL_IDENTITY_EVIDENCE.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/LEGACY_JUNIT_PRIVACY_20261023.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/MINIMAL_G0_REFUSAL_PROJECTION_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/PG_SECURITY_ACCEPTANCE_20261025.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/PR15_INDEPENDENT_SERVICE_IDENTITY_AUDIT.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/PR18_INDEPENDENT_ACCEPTANCE.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/PR20_SOURCE_SECURITY_REVIEW.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/PR21_EVIDENCE_SCHEMA_REVIEW.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/PR22_BOUNDARY_REVIEW.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/PR23_OUTPUT_TRANSACTION_REVIEW.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/PR27_CONTENT_SECURITY_REVIEW.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/PR47_SOURCE_REVIEW_COVERAGE_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/PRE_LIVE_AUDIT_2026-10-15.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/PUBLIC_CI_EVIDENCE_HARDENING.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/R0_R5_ADAPTER_DESIGN_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/REPOSITORY_CI_HYGIENE_20261023.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/S1_PRECHECK_OPERATOR_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/audits/agent7-git-provenance.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/commission-ci-first-pg18-failure.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/commission-final-lifecycle.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/commission-final.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/commission-final.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/commission-full.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/commission-lock-red.txt",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/commission-schema-red.txt",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/commission-stop-red.txt",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/commission-tls.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/commission-zero-green.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/commission-zero-green.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/commission-zero-red.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/commission-zero-red.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/independent/SUMMARY.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/independent/ci-junit-summary.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/independent/ci-run.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/independent/lab-cleanup.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/independent/orderbook-liveness.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/independent/pg18-run.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/independent/probe_orderbook_liveness.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 10,
+    "ast_identical": 2,
+    "name_present": 10,
+    "names": 10
+   },
+   {
+    "path": "docs/commissioning_evidence/linux-ci/repeat-lifecycle/run-01/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/linux-ci/repeat-lifecycle/run-01/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/linux-ci/repeat-lifecycle/run-02/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/linux-ci/repeat-lifecycle/run-02/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/linux-ci/repeat-lifecycle/run-03/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/linux-ci/repeat-lifecycle/run-03/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/linux-ci/repeat-lifecycle/run-04/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/linux-ci/repeat-lifecycle/run-04/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/linux-ci/repeat-lifecycle/run-05/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/linux-ci/repeat-lifecycle/run-05/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/linux-ci/repeat-lifecycle/run-06/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/linux-ci/repeat-lifecycle/run-06/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/linux-ci/repeat-lifecycle/run-07/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/linux-ci/repeat-lifecycle/run-07/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/linux-ci/repeat-lifecycle/run-08/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/linux-ci/repeat-lifecycle/run-08/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/linux-ci/repeat-lifecycle/run-09/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/linux-ci/repeat-lifecycle/run-09/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/linux-ci/repeat-lifecycle/run-10/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/linux-ci/repeat-lifecycle/run-10/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/linux-ci/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/linux-ci/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/linux-ci/ui-performance.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/postgres18-ci/pg18-lifecycle/run-01/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/postgres18-ci/pg18-lifecycle/run-01/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/postgres18-ci/pg18-lifecycle/run-02/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/postgres18-ci/pg18-lifecycle/run-02/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/postgres18-ci/pg18-lifecycle/run-03/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/postgres18-ci/pg18-lifecycle/run-03/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/postgres18-ci/pg18-lifecycle/run-04/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/postgres18-ci/pg18-lifecycle/run-04/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/postgres18-ci/pg18-lifecycle/run-05/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/postgres18-ci/pg18-lifecycle/run-05/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/postgres18-ci/pg18-lifecycle/run-06/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/postgres18-ci/pg18-lifecycle/run-06/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/postgres18-ci/pg18-lifecycle/run-07/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/postgres18-ci/pg18-lifecycle/run-07/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/postgres18-ci/pg18-lifecycle/run-08/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/postgres18-ci/pg18-lifecycle/run-08/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/postgres18-ci/pg18-lifecycle/run-09/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/postgres18-ci/pg18-lifecycle/run-09/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/postgres18-ci/pg18-lifecycle/run-10/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/postgres18-ci/pg18-lifecycle/run-10/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/postgres18-ci/pg18-tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/postgres18-ci/pg18-tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/postgres18-ci/postgres-version.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-ci/postgresql.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-ci/repeat-lifecycle/run-01/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-ci/repeat-lifecycle/run-01/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-ci/repeat-lifecycle/run-02/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-ci/repeat-lifecycle/run-02/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-ci/repeat-lifecycle/run-03/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-ci/repeat-lifecycle/run-03/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-ci/repeat-lifecycle/run-04/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-ci/repeat-lifecycle/run-04/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-ci/repeat-lifecycle/run-05/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-ci/repeat-lifecycle/run-05/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-ci/repeat-lifecycle/run-06/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-ci/repeat-lifecycle/run-06/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-ci/repeat-lifecycle/run-07/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-ci/repeat-lifecycle/run-07/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-ci/repeat-lifecycle/run-08/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-ci/repeat-lifecycle/run-08/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-ci/repeat-lifecycle/run-09/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-ci/repeat-lifecycle/run-09/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-ci/repeat-lifecycle/run-10/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-ci/repeat-lifecycle/run-10/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-ci/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-ci/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-ci/ui-performance.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-local-lifecycle/run-01/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-local-lifecycle/run-01/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-local-lifecycle/run-02/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-local-lifecycle/run-02/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-local-lifecycle/run-03/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-local-lifecycle/run-03/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-local-lifecycle/run-04/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-local-lifecycle/run-04/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-local-lifecycle/run-05/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-local-lifecycle/run-05/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-local-lifecycle/run-06/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-local-lifecycle/run-06/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-local-lifecycle/run-07/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-local-lifecycle/run-07/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-local-lifecycle/run-08/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-local-lifecycle/run-08/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-local-lifecycle/run-09/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-local-lifecycle/run-09/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-local-lifecycle/run-10/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence/windows-local-lifecycle/run-10/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/EVIDENCE_HASHES.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/TLS_FIXTURES.txt",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/TLS_FIXTURES_REMOVED_F2.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/archive-pinned-ci/archive-contract.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/data-review/archive_db_import.pr8.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 6
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/data-review/commits.txt",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/data-review/delta.txt",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/data-review/probe-results.txt",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/data-review/probe.csv",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/data-review/review.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/independent/SUMMARY.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/independent/application-rest-final.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/independent/application-rest.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/independent/backoff-integrated.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/independent/ci-run.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/independent/final-ci-run.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/independent/final-pg18-run.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/independent/final-pr-heads.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/independent/final-review.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/independent/lab-cleanup.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/independent/pg18-run.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/independent/real-websocket-results.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/independent/real-websocket.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/independent/real_websocket_probe.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 0,
+    "name_present": 5,
+    "names": 6
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/independent/recovery-integrated.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/independent/rest-diagnostic.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/linux-ci/postgres-version.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/linux-ci/repeat-lifecycle/run-01/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/linux-ci/repeat-lifecycle/run-01/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/linux-ci/repeat-lifecycle/run-02/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/linux-ci/repeat-lifecycle/run-02/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/linux-ci/repeat-lifecycle/run-03/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/linux-ci/repeat-lifecycle/run-03/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/linux-ci/repeat-lifecycle/run-04/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/linux-ci/repeat-lifecycle/run-04/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/linux-ci/repeat-lifecycle/run-05/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/linux-ci/repeat-lifecycle/run-05/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/linux-ci/repeat-lifecycle/run-06/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/linux-ci/repeat-lifecycle/run-06/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/linux-ci/repeat-lifecycle/run-07/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/linux-ci/repeat-lifecycle/run-07/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/linux-ci/repeat-lifecycle/run-08/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/linux-ci/repeat-lifecycle/run-08/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/linux-ci/repeat-lifecycle/run-09/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/linux-ci/repeat-lifecycle/run-09/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/linux-ci/repeat-lifecycle/run-10/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/linux-ci/repeat-lifecycle/run-10/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/linux-ci/source-sha.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/linux-ci/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/linux-ci/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/linux-ci/ui-performance.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/postgres18-ci/pg18-lifecycle/run-01/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/postgres18-ci/pg18-lifecycle/run-01/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/postgres18-ci/pg18-lifecycle/run-02/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/postgres18-ci/pg18-lifecycle/run-02/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/postgres18-ci/pg18-lifecycle/run-03/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/postgres18-ci/pg18-lifecycle/run-03/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/postgres18-ci/pg18-lifecycle/run-04/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/postgres18-ci/pg18-lifecycle/run-04/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/postgres18-ci/pg18-lifecycle/run-05/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/postgres18-ci/pg18-lifecycle/run-05/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/postgres18-ci/pg18-lifecycle/run-06/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/postgres18-ci/pg18-lifecycle/run-06/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/postgres18-ci/pg18-lifecycle/run-07/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/postgres18-ci/pg18-lifecycle/run-07/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/postgres18-ci/pg18-lifecycle/run-08/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/postgres18-ci/pg18-lifecycle/run-08/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/postgres18-ci/pg18-lifecycle/run-09/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/postgres18-ci/pg18-lifecycle/run-09/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/postgres18-ci/pg18-lifecycle/run-10/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/postgres18-ci/pg18-lifecycle/run-10/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/postgres18-ci/pg18-tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/postgres18-ci/pg18-tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/postgres18-ci/postgres-version.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/postgres18-ci/source-sha.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/reaudit-ci-push.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/reaudit-cleanup-red.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/reaudit-fault-green.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/reaudit-fault-green.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/reaudit-final-focused.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/reaudit-final-focused.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/reaudit-final2-lifecycle.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/reaudit-final2.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/reaudit-final2.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/reaudit-gate-green.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/reaudit-gate-red.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/reaudit-gate2.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/reaudit-gate2.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/reaudit-pg.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/reaudit-pg.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/recovery-review/audit.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/recovery-review/backoff-shutdown.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/recovery-review/backoff_shutdown_probes.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 1,
+    "name_present": 5,
+    "names": 6
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/recovery-review/candidate-tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/recovery-review/independent-probes.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/recovery-review/independent_probes.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 24,
+    "ast_identical": 1,
+    "name_present": 13,
+    "names": 20
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/recovery-review/market-regression-tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/recovery-review/source.tar",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/rejected-d3856c7/postgresql.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/rejected-d3856c7/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/rejected-d3856c7/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/shutdown-review/AUDIT.txt",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/shutdown-review/focused-rerun.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/shutdown-review/focused-rerun.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/shutdown-review/focused-tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/shutdown-review/focused-tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/shutdown-review/pg-manifest-negative.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/shutdown-review/unrelated-nine.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/tls-loopback/abort-446c72b.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/tls-loopback/abort.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/tls-loopback/abort.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/tls-loopback/audit.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 0,
+    "name_present": 3,
+    "names": 6
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/tls-loopback/good.ext",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/tls-loopback/openssl.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/tls-loopback/results-446c72b.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/tls-loopback/results.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/tls-loopback/wrong.ext",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-ci/_temp/meta-analyse-ci/postgresql.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-ci/_temp/meta-analyse-ci/repeat-lifecycle/run-01/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-ci/_temp/meta-analyse-ci/repeat-lifecycle/run-01/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-ci/_temp/meta-analyse-ci/repeat-lifecycle/run-02/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-ci/_temp/meta-analyse-ci/repeat-lifecycle/run-02/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-ci/_temp/meta-analyse-ci/repeat-lifecycle/run-03/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-ci/_temp/meta-analyse-ci/repeat-lifecycle/run-03/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-ci/_temp/meta-analyse-ci/repeat-lifecycle/run-04/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-ci/_temp/meta-analyse-ci/repeat-lifecycle/run-04/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-ci/_temp/meta-analyse-ci/repeat-lifecycle/run-05/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-ci/_temp/meta-analyse-ci/repeat-lifecycle/run-05/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-ci/_temp/meta-analyse-ci/repeat-lifecycle/run-06/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-ci/_temp/meta-analyse-ci/repeat-lifecycle/run-06/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-ci/_temp/meta-analyse-ci/repeat-lifecycle/run-07/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-ci/_temp/meta-analyse-ci/repeat-lifecycle/run-07/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-ci/_temp/meta-analyse-ci/repeat-lifecycle/run-08/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-ci/_temp/meta-analyse-ci/repeat-lifecycle/run-08/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-ci/_temp/meta-analyse-ci/repeat-lifecycle/run-09/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-ci/_temp/meta-analyse-ci/repeat-lifecycle/run-09/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-ci/_temp/meta-analyse-ci/repeat-lifecycle/run-10/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-ci/_temp/meta-analyse-ci/repeat-lifecycle/run-10/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-ci/_temp/meta-analyse-ci/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-ci/_temp/meta-analyse-ci/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-ci/_temp/meta-analyse-ci/ui-performance.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-ci/_temp/meta-analyse-pg18/provenance.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-ci/meta_analyse/meta_analyse/source-sha.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-local-lifecycle/run-01/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-local-lifecycle/run-01/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-local-lifecycle/run-02/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-local-lifecycle/run-02/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-local-lifecycle/run-03/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-local-lifecycle/run-03/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-local-lifecycle/run-04/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-local-lifecycle/run-04/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-local-lifecycle/run-05/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-local-lifecycle/run-05/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-local-lifecycle/run-06/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-local-lifecycle/run-06/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-local-lifecycle/run-07/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-local-lifecycle/run-07/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-local-lifecycle/run-08/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-local-lifecycle/run-08/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-local-lifecycle/run-09/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-local-lifecycle/run-09/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-local-lifecycle/run-10/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/commissioning_evidence_v3/windows-local-lifecycle/run-10/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/g0-baseline/APPROVAL_RECEIPT_NOT_APPROVED.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/g0-baseline/MANIFEST_NOT_APPROVED.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/g0-baseline/OPERATOR_APPROVAL_PACKET_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/g0-baseline/OTHER_SUBJECTS_NO_LOGON_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/EVIDENCE_HASHES.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/SUMMARY.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/ci-run.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/final-safe-counts.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/identity-safe-verification.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/linux/postgres-version.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/linux/repeat-lifecycle/run-01/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/linux/repeat-lifecycle/run-01/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/linux/repeat-lifecycle/run-02/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/linux/repeat-lifecycle/run-02/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/linux/repeat-lifecycle/run-03/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/linux/repeat-lifecycle/run-03/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/linux/repeat-lifecycle/run-04/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/linux/repeat-lifecycle/run-04/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/linux/repeat-lifecycle/run-05/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/linux/repeat-lifecycle/run-05/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/linux/repeat-lifecycle/run-06/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/linux/repeat-lifecycle/run-06/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/linux/repeat-lifecycle/run-07/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/linux/repeat-lifecycle/run-07/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/linux/repeat-lifecycle/run-08/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/linux/repeat-lifecycle/run-08/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/linux/repeat-lifecycle/run-09/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/linux/repeat-lifecycle/run-09/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/linux/repeat-lifecycle/run-10/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/linux/repeat-lifecycle/run-10/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/linux/source-sha.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/linux/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/linux/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/linux/ui-performance.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/ls5-ready.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/ls5-ready.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/pg18-run.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/pg18-safe-discovery.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/pg18/commissioning-postgres18/pg18-lifecycle/run-01/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/pg18/commissioning-postgres18/pg18-lifecycle/run-01/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/pg18/commissioning-postgres18/pg18-lifecycle/run-02/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/pg18/commissioning-postgres18/pg18-lifecycle/run-02/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/pg18/commissioning-postgres18/pg18-lifecycle/run-03/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/pg18/commissioning-postgres18/pg18-lifecycle/run-03/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/pg18/commissioning-postgres18/pg18-lifecycle/run-04/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/pg18/commissioning-postgres18/pg18-lifecycle/run-04/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/pg18/commissioning-postgres18/pg18-lifecycle/run-05/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/pg18/commissioning-postgres18/pg18-lifecycle/run-05/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/pg18/commissioning-postgres18/pg18-lifecycle/run-06/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/pg18/commissioning-postgres18/pg18-lifecycle/run-06/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/pg18/commissioning-postgres18/pg18-lifecycle/run-07/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/pg18/commissioning-postgres18/pg18-lifecycle/run-07/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/pg18/commissioning-postgres18/pg18-lifecycle/run-08/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/pg18/commissioning-postgres18/pg18-lifecycle/run-08/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/pg18/commissioning-postgres18/pg18-lifecycle/run-09/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/pg18/commissioning-postgres18/pg18-lifecycle/run-09/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/pg18/commissioning-postgres18/pg18-lifecycle/run-10/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/pg18/commissioning-postgres18/pg18-lifecycle/run-10/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/pg18/commissioning-postgres18/pg18-tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/pg18/commissioning-postgres18/pg18-tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/pg18/commissioning-postgres18/postgres-version.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/pg18/commissioning-postgres18/source-sha.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/windows/_temp/meta-analyse-ci/postgresql.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/windows/_temp/meta-analyse-ci/repeat-lifecycle/run-01/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/windows/_temp/meta-analyse-ci/repeat-lifecycle/run-01/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/windows/_temp/meta-analyse-ci/repeat-lifecycle/run-02/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/windows/_temp/meta-analyse-ci/repeat-lifecycle/run-02/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/windows/_temp/meta-analyse-ci/repeat-lifecycle/run-03/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/windows/_temp/meta-analyse-ci/repeat-lifecycle/run-03/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/windows/_temp/meta-analyse-ci/repeat-lifecycle/run-04/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/windows/_temp/meta-analyse-ci/repeat-lifecycle/run-04/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/windows/_temp/meta-analyse-ci/repeat-lifecycle/run-05/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/windows/_temp/meta-analyse-ci/repeat-lifecycle/run-05/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/windows/_temp/meta-analyse-ci/repeat-lifecycle/run-06/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/windows/_temp/meta-analyse-ci/repeat-lifecycle/run-06/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/windows/_temp/meta-analyse-ci/repeat-lifecycle/run-07/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/windows/_temp/meta-analyse-ci/repeat-lifecycle/run-07/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/windows/_temp/meta-analyse-ci/repeat-lifecycle/run-08/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/windows/_temp/meta-analyse-ci/repeat-lifecycle/run-08/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/windows/_temp/meta-analyse-ci/repeat-lifecycle/run-09/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/windows/_temp/meta-analyse-ci/repeat-lifecycle/run-09/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/windows/_temp/meta-analyse-ci/repeat-lifecycle/run-10/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/windows/_temp/meta-analyse-ci/repeat-lifecycle/run-10/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/windows/_temp/meta-analyse-ci/tests.log",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/windows/_temp/meta-analyse-ci/tests.xml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/windows/_temp/meta-analyse-ci/ui-performance.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/windows/_temp/meta-analyse-pg18/provenance.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/ls5_commissioning_evidence/windows/meta_analyse/meta_analyse/source-sha.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/meta-stage6-feature-migration.csv",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/meta-stage6-file-inventory.csv",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/reviews/PR53_ADMINIT_G0_WINDOWS_APPROVAL_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/reviews/PR57_HTTP_SYS_ACCEPTANCE_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/reviews/PR58_POSTGRES_ACCEPTANCE_RU.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/superpowers/plans/2026-10-15-order-flow-followup.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/superpowers/plans/2026-10-15-windows-lifecycle-audit.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/superpowers/plans/2026-10-20-commissioning-reaudit.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/superpowers/plans/2026-10-20-ls5-host-authorization.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/superpowers/plans/2026-10-25-adminit-final-integration.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/superpowers/plans/2026-10-25-adminit-first-integration.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/superpowers/plans/2026-10-25-pr47-security-readiness.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/superpowers/plans/2026-10-26-final-ci-g0.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/superpowers/plans/2026-10-26-pr60-g0-preflight.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/superpowers/plans/2026-10-27-pr60-effective-access.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/superpowers/plans/2026-10-27-pr66-adversarial.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/superpowers/plans/2026-10-28-minimal-s0.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/superpowers/plans/2026-10-28-s0-git-filter.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/superpowers/plans/2026-10-30-s1-precheck.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "docs/unified-stage3-retirement-map.md",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "install.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "pyproject.toml",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "requirements-identity-synthetic.txt",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "requirements.lock",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "scripts/Invoke-S1Precheck.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "scripts/audit_workflow_run_states.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 9,
+    "ast_identical": 0,
+    "name_present": 6,
+    "names": 9
+   },
+   {
+    "path": "scripts/benchmark_flow_ui.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 23,
+    "ast_identical": 0,
+    "name_present": 10,
+    "names": 23
+   },
+   {
+    "path": "scripts/benchmark_orderflow_memory.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 3
+   },
+   {
+    "path": "scripts/benchmark_orderflow_qt.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 2
+   },
+   {
+    "path": "scripts/check_evidence_schema_mutations.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 12,
+    "ast_identical": 0,
+    "name_present": 8,
+    "names": 12
+   },
+   {
+    "path": "scripts/check_final_integration_junit.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "scripts/check_http_sys_encoding_contract.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "scripts/check_integration_junit.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "scripts/check_integration_postgres.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "scripts/check_math_consumer_parity.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 0,
+    "name_present": 3,
+    "names": 5
+   },
+   {
+    "path": "scripts/check_no_private_key_material.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 7
+   },
+   {
+    "path": "scripts/check_powershell_serialization_contract.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "scripts/check_pr20_adversarial_mutations.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 4
+   },
+   {
+    "path": "scripts/check_process_identity_mutations.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 0,
+    "name_present": 3,
+    "names": 5
+   },
+   {
+    "path": "scripts/check_public_diagnostic_artifacts.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "scripts/check_public_junit.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 8,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 8
+   },
+   {
+    "path": "scripts/ci_identity_manifest.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 0,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 0
+   },
+   {
+    "path": "scripts/ci_platform_coverage.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "scripts/ci_skip_policy.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "scripts/frozen_pr39_oracle.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 2
+   },
+   {
+    "path": "scripts/g0_access_review.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 14,
+    "ast_identical": 1,
+    "name_present": 6,
+    "names": 14
+   },
+   {
+    "path": "scripts/g0_preflight_contract.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 16,
+    "ast_identical": 1,
+    "name_present": 9,
+    "names": 16
+   },
+   {
+    "path": "scripts/g0_windows_access.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 14,
+    "ast_identical": 0,
+    "name_present": 4,
+    "names": 14
+   },
+   {
+    "path": "scripts/integration_synthetic_boundary.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 4
+   },
+   {
+    "path": "scripts/local_smoke.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 10,
+    "ast_identical": 0,
+    "name_present": 7,
+    "names": 10
+   },
+   {
+    "path": "scripts/platform_coverage.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 14,
+    "ast_identical": 1,
+    "name_present": 6,
+    "names": 14
+   },
+   {
+    "path": "scripts/prepare-ci-postgres18.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "scripts/project_public_ci_evidence.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 23,
+    "ast_identical": 1,
+    "name_present": 12,
+    "names": 23
+   },
+   {
+    "path": "scripts/project_synthetic_artifacts.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 10,
+    "ast_identical": 1,
+    "name_present": 5,
+    "names": 10
+   },
+   {
+    "path": "scripts/project_ui_benchmark.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 0,
+    "name_present": 4,
+    "names": 5
+   },
+   {
+    "path": "scripts/public_bybit_e2e_probe.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 9,
+    "ast_identical": 0,
+    "name_present": 6,
+    "names": 9
+   },
+   {
+    "path": "scripts/record_ci_source.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 0,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 0
+   },
+   {
+    "path": "scripts/repeat_lifecycle_tests.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "scripts/run_pg18_disposable_ci.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 0,
+    "name_present": 4,
+    "names": 4
+   },
+   {
+    "path": "scripts/s1_fixture_diagnostics.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 5
+   },
+   {
+    "path": "scripts/s1_precheck.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 21,
+    "ast_identical": 1,
+    "name_present": 11,
+    "names": 20
+   },
+   {
+    "path": "scripts/s1_source_reference.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "scripts/synthetic_boundary.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 10,
+    "ast_identical": 0,
+    "name_present": 4,
+    "names": 10
+   },
+   {
+    "path": "scripts/synthetic_child.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 3
+   },
+   {
+    "path": "scripts/test-windows.ps1",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "scripts/verify_ci_audit_artifact_contents.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 10,
+    "ast_identical": 0,
+    "name_present": 3,
+    "names": 10
+   },
+   {
+    "path": "scripts/verify_rest_tls_windows.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "src/meta_analyse/__init__.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/__init__.py"
+    ],
+    "defs": 0,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 0
+   },
+   {
+    "path": "src/meta_analyse/analysis_coordinator.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/analysis_coordinator.py"
+    ],
+    "defs": 7,
+    "ast_identical": 7,
+    "name_present": 7,
+    "names": 7
+   },
+   {
+    "path": "src/meta_analyse/analysis_session.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 11,
+    "ast_identical": 7,
+    "name_present": 11,
+    "names": 11
+   },
+   {
+    "path": "src/meta_analyse/archive_day_boundary.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 2,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "src/meta_analyse/archive_db_import.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 6
+   },
+   {
+    "path": "src/meta_analyse/archive_file_lock.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 3,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "src/meta_analyse/archive_ingestion.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 9,
+    "ast_identical": 6,
+    "name_present": 9,
+    "names": 9
+   },
+   {
+    "path": "src/meta_analyse/archive_partial_state.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 5,
+    "name_present": 6,
+    "names": 6
+   },
+   {
+    "path": "src/meta_analyse/archive_resumable_download.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "src/meta_analyse/archive_resume.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 3,
+    "name_present": 4,
+    "names": 4
+   },
+   {
+    "path": "src/meta_analyse/backfill.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 4
+   },
+   {
+    "path": "src/meta_analyse/book_summary.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/book_summary.py"
+    ],
+    "defs": 2,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "src/meta_analyse/bybit_archive_audit.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 5,
+    "name_present": 6,
+    "names": 6
+   },
+   {
+    "path": "src/meta_analyse/bybit_archive_download.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 3,
+    "name_present": 4,
+    "names": 4
+   },
+   {
+    "path": "src/meta_analyse/bybit_archive_plan.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 1,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "src/meta_analyse/collector.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 1,
+    "name_present": 3,
+    "names": 4
+   },
+   {
+    "path": "src/meta_analyse/core.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 20,
+    "ast_identical": 14,
+    "name_present": 18,
+    "names": 18
+   },
+   {
+    "path": "src/meta_analyse/crossing_quality.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/crossing_quality.py"
+    ],
+    "defs": 2,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "src/meta_analyse/crossing_service.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/crossing_service.py"
+    ],
+    "defs": 4,
+    "ast_identical": 4,
+    "name_present": 4,
+    "names": 4
+   },
+   {
+    "path": "src/meta_analyse/desktop.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 28,
+    "ast_identical": 24,
+    "name_present": 28,
+    "names": 28
+   },
+   {
+    "path": "src/meta_analyse/desktop_service.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 33,
+    "ast_identical": 23,
+    "name_present": 32,
+    "names": 32
+   },
+   {
+    "path": "src/meta_analyse/durable_sync.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 2,
+    "name_present": 4,
+    "names": 4
+   },
+   {
+    "path": "src/meta_analyse/exchange.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 1,
+    "name_present": 6,
+    "names": 7
+   },
+   {
+    "path": "src/meta_analyse/feed_watchdog.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/feed_watchdog.py"
+    ],
+    "defs": 6,
+    "ast_identical": 6,
+    "name_present": 6,
+    "names": 6
+   },
+   {
+    "path": "src/meta_analyse/flow_bridge.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/flow_bridge.py"
+    ],
+    "defs": 9,
+    "ast_identical": 9,
+    "name_present": 9,
+    "names": 9
+   },
+   {
+    "path": "src/meta_analyse/flow_diff.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/flow_diff.py"
+    ],
+    "defs": 1,
+    "ast_identical": 1,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "src/meta_analyse/flow_history_storage.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 4,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "src/meta_analyse/flow_style.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/flow_style.py",
+     "Terminan:r41-terminan-absorption:terminan/flow_style.py"
+    ],
+    "defs": 1,
+    "ast_identical": 1,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "src/meta_analyse/footprint.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/footprint.py"
+    ],
+    "defs": 7,
+    "ast_identical": 7,
+    "name_present": 6,
+    "names": 6
+   },
+   {
+    "path": "src/meta_analyse/footprint_engine.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/footprint_engine.py"
+    ],
+    "defs": 4,
+    "ast_identical": 4,
+    "name_present": 4,
+    "names": 4
+   },
+   {
+    "path": "src/meta_analyse/freshness.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/freshness.py",
+     "Terminan:r41-terminan-absorption:terminan/freshness.py"
+    ],
+    "defs": 2,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "src/meta_analyse/freshness_style.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/freshness_style.py",
+     "Terminan:r41-terminan-absorption:terminan/freshness_style.py"
+    ],
+    "defs": 2,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "src/meta_analyse/grid_history_adapter.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 0,
+    "name_present": 6,
+    "names": 7
+   },
+   {
+    "path": "src/meta_analyse/headless_service.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 43,
+    "ast_identical": 2,
+    "name_present": 20,
+    "names": 42
+   },
+   {
+    "path": "src/meta_analyse/health.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/health.py"
+    ],
+    "defs": 7,
+    "ast_identical": 7,
+    "name_present": 7,
+    "names": 7
+   },
+   {
+    "path": "src/meta_analyse/history.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/history.py"
+    ],
+    "defs": 4,
+    "ast_identical": 4,
+    "name_present": 4,
+    "names": 4
+   },
+   {
+    "path": "src/meta_analyse/history_checkpoint.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 0,
+    "name_present": 4,
+    "names": 7
+   },
+   {
+    "path": "src/meta_analyse/history_parallel.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 2,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "src/meta_analyse/history_progress.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 0,
+    "name_present": 3,
+    "names": 6
+   },
+   {
+    "path": "src/meta_analyse/history_retention.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 3
+   },
+   {
+    "path": "src/meta_analyse/http_client.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/http_client.py"
+    ],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "src/meta_analyse/instruments.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 3
+   },
+   {
+    "path": "src/meta_analyse/integrity.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/integrity.py"
+    ],
+    "defs": 5,
+    "ast_identical": 5,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "src/meta_analyse/level_publish.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 1,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "src/meta_analyse/level_quality.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/level_quality.py"
+    ],
+    "defs": 2,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "src/meta_analyse/level_sync.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 3,
+    "name_present": 7,
+    "names": 7
+   },
+   {
+    "path": "src/meta_analyse/liquidity.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/liquidity.py"
+    ],
+    "defs": 2,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "src/meta_analyse/market_clock.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/market_clock.py"
+    ],
+    "defs": 7,
+    "ast_identical": 7,
+    "name_present": 7,
+    "names": 7
+   },
+   {
+    "path": "src/meta_analyse/market_collector.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 1,
+    "name_present": 5,
+    "names": 7
+   },
+   {
+    "path": "src/meta_analyse/market_health.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/market_health.py"
+    ],
+    "defs": 7,
+    "ast_identical": 7,
+    "name_present": 7,
+    "names": 7
+   },
+   {
+    "path": "src/meta_analyse/market_store.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 1,
+    "name_present": 3,
+    "names": 5
+   },
+   {
+    "path": "src/meta_analyse/market_telemetry.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/market_telemetry.py"
+    ],
+    "defs": 7,
+    "ast_identical": 7,
+    "name_present": 7,
+    "names": 7
+   },
+   {
+    "path": "src/meta_analyse/metascalp_locator.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/metascalp_locator.py"
+    ],
+    "defs": 1,
+    "ast_identical": 1,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "src/meta_analyse/offline_paper_delivery.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 2
+   },
+   {
+    "path": "src/meta_analyse/ohlcv_research_adapter.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 8,
+    "ast_identical": 1,
+    "name_present": 7,
+    "names": 8
+   },
+   {
+    "path": "src/meta_analyse/open_interest.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 3
+   },
+   {
+    "path": "src/meta_analyse/orderbook.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/orderbook.py"
+    ],
+    "defs": 5,
+    "ast_identical": 5,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "src/meta_analyse/orderbook_stream.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 1,
+    "name_present": 6,
+    "names": 6
+   },
+   {
+    "path": "src/meta_analyse/orderflow_adapters.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/orderflow_adapters.py"
+    ],
+    "defs": 9,
+    "ast_identical": 9,
+    "name_present": 9,
+    "names": 9
+   },
+   {
+    "path": "src/meta_analyse/orderflow_aggregation.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/orderflow_aggregation.py"
+    ],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "src/meta_analyse/orderflow_archive_reader.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 1
+   },
+   {
+    "path": "src/meta_analyse/orderflow_metrics.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/orderflow_metrics.py"
+    ],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "src/meta_analyse/orderflow_view.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/orderflow_view.py",
+     "Terminan:r41-terminan-absorption:terminan/orderflow_view.py"
+    ],
+    "defs": 2,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "src/meta_analyse/pg_authorized_connection.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "src/meta_analyse/pg_checkpoint_witness.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 9,
+    "ast_identical": 0,
+    "name_present": 4,
+    "names": 9
+   },
+   {
+    "path": "src/meta_analyse/pg_cluster_attestation.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 4
+   },
+   {
+    "path": "src/meta_analyse/pg_cluster_plan.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 4
+   },
+   {
+    "path": "src/meta_analyse/pipeline.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 0,
+    "name_present": 5,
+    "names": 6
+   },
+   {
+    "path": "src/meta_analyse/ports.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 10,
+    "ast_identical": 8,
+    "name_present": 10,
+    "names": 10
+   },
+   {
+    "path": "src/meta_analyse/raw_store.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 1,
+    "name_present": 4,
+    "names": 5
+   },
+   {
+    "path": "src/meta_analyse/raw_trades.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 1,
+    "name_present": 3,
+    "names": 5
+   },
+   {
+    "path": "src/meta_analyse/recovery.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/recovery.py"
+    ],
+    "defs": 2,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "src/meta_analyse/retention_report.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "src/meta_analyse/retirement_receipt.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 6
+   },
+   {
+    "path": "src/meta_analyse/runtime.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/runtime.py"
+    ],
+    "defs": 11,
+    "ast_identical": 11,
+    "name_present": 10,
+    "names": 10
+   },
+   {
+    "path": "src/meta_analyse/storage.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 8,
+    "ast_identical": 0,
+    "name_present": 7,
+    "names": 8
+   },
+   {
+    "path": "src/meta_analyse/storage_migrations.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 1
+   },
+   {
+    "path": "src/meta_analyse/sync_journal.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 2,
+    "name_present": 6,
+    "names": 6
+   },
+   {
+    "path": "src/meta_analyse/tape_velocity.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/tape_velocity.py"
+    ],
+    "defs": 5,
+    "ast_identical": 5,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "src/meta_analyse/terminal_pipeline.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 1,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "src/meta_analyse/trade_archive.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "src/meta_analyse/trade_archive_audit.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "src/meta_analyse/trader_theme.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/trader_theme.py"
+    ],
+    "defs": 0,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 0
+   },
+   {
+    "path": "src/meta_analyse/wall_tracker.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/wall_tracker.py"
+    ],
+    "defs": 5,
+    "ast_identical": 5,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "src/meta_analyse/write_drain.py",
+    "kind": "py",
+    "exact": [
+     "Terminan:main:terminan/companion/write_drain.py"
+    ],
+    "defs": 1,
+    "ast_identical": 1,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "tests/conftest.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 5
+   },
+   {
+    "path": "tests/fixtures/grid_history/synthetic-v11.json",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "tests/fixtures/pr39_process_identity.py.txt",
+    "kind": "nonpy",
+    "exact": []
+   },
+   {
+    "path": "tests/pg_synthetic_environment.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 1
+   },
+   {
+    "path": "tests/test_adminit_commissioning.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 18,
+    "ast_identical": 0,
+    "name_present": 9,
+    "names": 16
+   },
+   {
+    "path": "tests/test_adminit_preparation_contract.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 5
+   },
+   {
+    "path": "tests/test_agent7_ohlcv_research_contract.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 10,
+    "ast_identical": 0,
+    "name_present": 4,
+    "names": 9
+   },
+   {
+    "path": "tests/test_analysis_coordinator.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 5,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "tests/test_analysis_session.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 3,
+    "name_present": 4,
+    "names": 4
+   },
+   {
+    "path": "tests/test_archive_csv_profile.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 5
+   },
+   {
+    "path": "tests/test_archive_day_boundary.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 4
+   },
+   {
+    "path": "tests/test_archive_decompression_budget.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 4
+   },
+   {
+    "path": "tests/test_archive_etag_validation.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 4
+   },
+   {
+    "path": "tests/test_archive_file_lock.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 13,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 12
+   },
+   {
+    "path": "tests/test_archive_full_length.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 11,
+    "ast_identical": 3,
+    "name_present": 8,
+    "names": 10
+   },
+   {
+    "path": "tests/test_archive_http_server.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 1,
+    "name_present": 5,
+    "names": 7
+   },
+   {
+    "path": "tests/test_archive_ingestion.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 20,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 17
+   },
+   {
+    "path": "tests/test_archive_ingestion_concurrency.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "tests/test_archive_ingestion_day.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 4
+   },
+   {
+    "path": "tests/test_archive_ingestion_resume.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 3
+   },
+   {
+    "path": "tests/test_archive_partial_integrity.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 3
+   },
+   {
+    "path": "tests/test_archive_partial_state.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 4
+   },
+   {
+    "path": "tests/test_archive_resumable_download.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 12,
+    "ast_identical": 2,
+    "name_present": 8,
+    "names": 11
+   },
+   {
+    "path": "tests/test_archive_resumable_faults.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 20,
+    "ast_identical": 2,
+    "name_present": 8,
+    "names": 18
+   },
+   {
+    "path": "tests/test_archive_resume.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 3
+   },
+   {
+    "path": "tests/test_archive_resume_strict_headers.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 5
+   },
+   {
+    "path": "tests/test_archive_url_hardening.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "tests/test_backfill.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 0,
+    "name_present": 5,
+    "names": 6
+   },
+   {
+    "path": "tests/test_book_ui_integration.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 5,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "tests/test_bybit_archive_audit.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 4
+   },
+   {
+    "path": "tests/test_bybit_archive_download.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 14,
+    "ast_identical": 3,
+    "name_present": 7,
+    "names": 11
+   },
+   {
+    "path": "tests/test_bybit_archive_plan.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 3
+   },
+   {
+    "path": "tests/test_bybit_collector_witness.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 15,
+    "ast_identical": 1,
+    "name_present": 9,
+    "names": 13
+   },
+   {
+    "path": "tests/test_bybit_stream_witness.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 8,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 6
+   },
+   {
+    "path": "tests/test_bybit_trade_validation.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 3
+   },
+   {
+    "path": "tests/test_ci_audit_artifact_contents.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 4
+   },
+   {
+    "path": "tests/test_ci_audit_content_security.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 13,
+    "ast_identical": 2,
+    "name_present": 4,
+    "names": 13
+   },
+   {
+    "path": "tests/test_ci_audit_workflow_policy.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 5
+   },
+   {
+    "path": "tests/test_ci_integration_policy.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 7
+   },
+   {
+    "path": "tests/test_ci_platform_skip_policy.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 1
+   },
+   {
+    "path": "tests/test_ci_source_replacements.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 0,
+    "name_present": 3,
+    "names": 6
+   },
+   {
+    "path": "tests/test_combined_readiness.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 4
+   },
+   {
+    "path": "tests/test_commissioning_faults.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 37,
+    "ast_identical": 3,
+    "name_present": 23,
+    "names": 34
+   },
+   {
+    "path": "tests/test_core.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 11,
+    "ast_identical": 8,
+    "name_present": 8,
+    "names": 11
+   },
+   {
+    "path": "tests/test_crossing_service.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 7,
+    "name_present": 7,
+    "names": 7
+   },
+   {
+    "path": "tests/test_desktop_flow_contract.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 5
+   },
+   {
+    "path": "tests/test_desktop_lifecycle.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 14,
+    "ast_identical": 1,
+    "name_present": 4,
+    "names": 13
+   },
+   {
+    "path": "tests/test_desktop_service.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 103,
+    "ast_identical": 68,
+    "name_present": 63,
+    "names": 63
+   },
+   {
+    "path": "tests/test_desktop_telemetry.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 0,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "tests/test_diagnostic_hardening.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 16,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 16
+   },
+   {
+    "path": "tests/test_durable_sync.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 10,
+    "ast_identical": 10,
+    "name_present": 9,
+    "names": 9
+   },
+   {
+    "path": "tests/test_evidence_schema_properties.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 36,
+    "ast_identical": 0,
+    "name_present": 3,
+    "names": 36
+   },
+   {
+    "path": "tests/test_exchange.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "tests/test_feed_freshness.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 1,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "tests/test_feed_watchdog.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 1,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "tests/test_final_integration_junit.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 9,
+    "ast_identical": 0,
+    "name_present": 4,
+    "names": 9
+   },
+   {
+    "path": "tests/test_final_integration_workflow.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 7
+   },
+   {
+    "path": "tests/test_flow_diff.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 4,
+    "name_present": 4,
+    "names": 4
+   },
+   {
+    "path": "tests/test_flow_history_storage.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 64,
+    "ast_identical": 3,
+    "name_present": 9,
+    "names": 46
+   },
+   {
+    "path": "tests/test_flow_lifecycle_stress.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 12,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 12
+   },
+   {
+    "path": "tests/test_flow_quality.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 1,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "tests/test_flow_style.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "tests/test_flow_table_updates.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 12,
+    "ast_identical": 12,
+    "name_present": 12,
+    "names": 12
+   },
+   {
+    "path": "tests/test_freshness.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "tests/test_freshness_style.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "tests/test_frozen_oracle_binding.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 3
+   },
+   {
+    "path": "tests/test_g0_access_review.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 34,
+    "ast_identical": 1,
+    "name_present": 12,
+    "names": 33
+   },
+   {
+    "path": "tests/test_g0_preflight_contract.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 21,
+    "ast_identical": 0,
+    "name_present": 3,
+    "names": 19
+   },
+   {
+    "path": "tests/test_g0_windows_access_synthetic.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 16,
+    "ast_identical": 0,
+    "name_present": 5,
+    "names": 15
+   },
+   {
+    "path": "tests/test_grid_history_adapter.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 14,
+    "ast_identical": 1,
+    "name_present": 3,
+    "names": 14
+   },
+   {
+    "path": "tests/test_headless_health_proof.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 12,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 11
+   },
+   {
+    "path": "tests/test_headless_service.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 31,
+    "ast_identical": 0,
+    "name_present": 9,
+    "names": 31
+   },
+   {
+    "path": "tests/test_health.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 1,
+    "name_present": 5,
+    "names": 7
+   },
+   {
+    "path": "tests/test_history_checkpoint.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 4
+   },
+   {
+    "path": "tests/test_history_parallel.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 4
+   },
+   {
+    "path": "tests/test_history_progress.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 4
+   },
+   {
+    "path": "tests/test_history_retention.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 4
+   },
+   {
+    "path": "tests/test_host_identity_authorization.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 32,
+    "ast_identical": 1,
+    "name_present": 9,
+    "names": 32
+   },
+   {
+    "path": "tests/test_http_client.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 13,
+    "ast_identical": 13,
+    "name_present": 7,
+    "names": 7
+   },
+   {
+    "path": "tests/test_http_sys_boundary.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 3
+   },
+   {
+    "path": "tests/test_http_sys_encoding.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 7
+   },
+   {
+    "path": "tests/test_http_sys_format.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 17,
+    "ast_identical": 0,
+    "name_present": 6,
+    "names": 17
+   },
+   {
+    "path": "tests/test_installer.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 1
+   },
+   {
+    "path": "tests/test_integration_contract_ci.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 21,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 21
+   },
+   {
+    "path": "tests/test_integration_contract_shutdown.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 9,
+    "ast_identical": 9,
+    "name_present": 8,
+    "names": 8
+   },
+   {
+    "path": "tests/test_integrity.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 4
+   },
+   {
+    "path": "tests/test_integrity_engine.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 4,
+    "name_present": 4,
+    "names": 4
+   },
+   {
+    "path": "tests/test_inventory_refusal_projection.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 24,
+    "ast_identical": 0,
+    "name_present": 4,
+    "names": 24
+   },
+   {
+    "path": "tests/test_kernel_identity_evidence.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 14,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 14
+   },
+   {
+    "path": "tests/test_level_publish.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 3
+   },
+   {
+    "path": "tests/test_level_quality.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "tests/test_level_sync.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 8,
+    "ast_identical": 8,
+    "name_present": 8,
+    "names": 8
+   },
+   {
+    "path": "tests/test_local_smoke.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 44,
+    "ast_identical": 0,
+    "name_present": 6,
+    "names": 36
+   },
+   {
+    "path": "tests/test_market_collector.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 0,
+    "name_present": 4,
+    "names": 7
+   },
+   {
+    "path": "tests/test_market_collector_oi_telemetry.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 0,
+    "name_present": 3,
+    "names": 5
+   },
+   {
+    "path": "tests/test_market_collector_telemetry.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 4
+   },
+   {
+    "path": "tests/test_market_health.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 1,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "tests/test_market_microstructure.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 5
+   },
+   {
+    "path": "tests/test_market_telemetry.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 4,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "tests/test_math_runtime_cutover.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 27,
+    "ast_identical": 22,
+    "name_present": 26,
+    "names": 26
+   },
+   {
+    "path": "tests/test_native_scm_adapter.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 45,
+    "ast_identical": 0,
+    "name_present": 5,
+    "names": 45
+   },
+   {
+    "path": "tests/test_no_private_key_material.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 14,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 14
+   },
+   {
+    "path": "tests/test_offline_paper_delivery.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 5
+   },
+   {
+    "path": "tests/test_ohlcv_research_adapter.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 12,
+    "ast_identical": 1,
+    "name_present": 3,
+    "names": 12
+   },
+   {
+    "path": "tests/test_orderbook_autonomous_recovery.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 37,
+    "ast_identical": 3,
+    "name_present": 11,
+    "names": 24
+   },
+   {
+    "path": "tests/test_orderbook_recovery.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 7,
+    "name_present": 7,
+    "names": 7
+   },
+   {
+    "path": "tests/test_orderflow_adapters.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 9,
+    "ast_identical": 9,
+    "name_present": 9,
+    "names": 9
+   },
+   {
+    "path": "tests/test_orderflow_aggregation.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 8,
+    "ast_identical": 8,
+    "name_present": 8,
+    "names": 8
+   },
+   {
+    "path": "tests/test_orderflow_desktop_service.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 8,
+    "ast_identical": 7,
+    "name_present": 8,
+    "names": 8
+   },
+   {
+    "path": "tests/test_orderflow_large_history.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 10,
+    "ast_identical": 7,
+    "name_present": 9,
+    "names": 9
+   },
+   {
+    "path": "tests/test_orderflow_metrics.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 6,
+    "name_present": 6,
+    "names": 6
+   },
+   {
+    "path": "tests/test_orderflow_qt.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 1,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "tests/test_orderflow_view_scale.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 1,
+    "name_present": 1,
+    "names": 1
+   },
+   {
+    "path": "tests/test_pagination.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "tests/test_pg18_disposable_acceptance.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 7
+   },
+   {
+    "path": "tests/test_pg18_disposable_driver.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 19,
+    "ast_identical": 2,
+    "name_present": 11,
+    "names": 18
+   },
+   {
+    "path": "tests/test_pg_attestation_fault_injection.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 20,
+    "ast_identical": 3,
+    "name_present": 9,
+    "names": 17
+   },
+   {
+    "path": "tests/test_pg_catalog_binding.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 10,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 10
+   },
+   {
+    "path": "tests/test_pg_checkpoint_witness.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 23,
+    "ast_identical": 2,
+    "name_present": 10,
+    "names": 23
+   },
+   {
+    "path": "tests/test_pg_cluster_attestation.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 17,
+    "ast_identical": 2,
+    "name_present": 7,
+    "names": 16
+   },
+   {
+    "path": "tests/test_pg_cluster_connection.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 19,
+    "ast_identical": 3,
+    "name_present": 7,
+    "names": 17
+   },
+   {
+    "path": "tests/test_pg_cluster_plan.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 7
+   },
+   {
+    "path": "tests/test_pg_commissioning_binding.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 7
+   },
+   {
+    "path": "tests/test_pg_provisioning_regressions.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 18,
+    "ast_identical": 0,
+    "name_present": 3,
+    "names": 18
+   },
+   {
+    "path": "tests/test_pipeline.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 17,
+    "ast_identical": 0,
+    "name_present": 9,
+    "names": 15
+   },
+   {
+    "path": "tests/test_pipeline_callbacks.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 1,
+    "name_present": 6,
+    "names": 7
+   },
+   {
+    "path": "tests/test_platform_coverage.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 14,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 14
+   },
+   {
+    "path": "tests/test_postgres_platform_skip_policy.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 2
+   },
+   {
+    "path": "tests/test_pr20_security.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 9,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 9
+   },
+   {
+    "path": "tests/test_pr22_boundary.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 5
+   },
+   {
+    "path": "tests/test_pr23_transaction.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 43,
+    "ast_identical": 1,
+    "name_present": 10,
+    "names": 38
+   },
+   {
+    "path": "tests/test_pr66_provenance_adversarial.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 6
+   },
+   {
+    "path": "tests/test_process_identity_acceptance.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 8,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 8
+   },
+   {
+    "path": "tests/test_process_inventory_identity.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 16,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 16
+   },
+   {
+    "path": "tests/test_project_public_ci_evidence.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 25,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 25
+   },
+   {
+    "path": "tests/test_public_bybit_e2e_probe.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 51,
+    "ast_identical": 0,
+    "name_present": 6,
+    "names": 38
+   },
+   {
+    "path": "tests/test_public_evidence_workflows.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 14,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 14
+   },
+   {
+    "path": "tests/test_public_junit.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 13,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 12
+   },
+   {
+    "path": "tests/test_qt_diagnostics.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 2,
+    "name_present": 7,
+    "names": 7
+   },
+   {
+    "path": "tests/test_readiness_commit_failures.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 9,
+    "ast_identical": 1,
+    "name_present": 7,
+    "names": 9
+   },
+   {
+    "path": "tests/test_readiness_desktop_health.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 3,
+    "name_present": 5,
+    "names": 5
+   },
+   {
+    "path": "tests/test_recovery.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 4,
+    "ast_identical": 4,
+    "name_present": 4,
+    "names": 4
+   },
+   {
+    "path": "tests/test_rest_tls_windows_diagnostic.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 3
+   },
+   {
+    "path": "tests/test_retention_report.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 1,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 1
+   },
+   {
+    "path": "tests/test_retirement_receipt.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 26,
+    "ast_identical": 2,
+    "name_present": 11,
+    "names": 24
+   },
+   {
+    "path": "tests/test_s1_fixture_diagnostics.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 8,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 8
+   },
+   {
+    "path": "tests/test_s1_precheck.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 26,
+    "ast_identical": 0,
+    "name_present": 3,
+    "names": 26
+   },
+   {
+    "path": "tests/test_s1_supervisor.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 2
+   },
+   {
+    "path": "tests/test_scm_cooccurrence_independent.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 11,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 11
+   },
+   {
+    "path": "tests/test_service_host_fallback.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 5,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 5
+   },
+   {
+    "path": "tests/test_session_lifecycle.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 25,
+    "ast_identical": 23,
+    "name_present": 19,
+    "names": 19
+   },
+   {
+    "path": "tests/test_stage_acceptance.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 7,
+    "ast_identical": 0,
+    "name_present": 2,
+    "names": 7
+   },
+   {
+    "path": "tests/test_storage_ingestion_postgres.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 22,
+    "ast_identical": 0,
+    "name_present": 7,
+    "names": 21
+   },
+   {
+    "path": "tests/test_storage_ingestion_unit.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 17,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 17
+   },
+   {
+    "path": "tests/test_stream_quality.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 3,
+    "name_present": 3,
+    "names": 3
+   },
+   {
+    "path": "tests/test_synthetic_artifact_projection.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 3
+   },
+   {
+    "path": "tests/test_synthetic_boundary_adversarial.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 8,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 8
+   },
+   {
+    "path": "tests/test_trade_archive.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "tests/test_trade_archive_audit.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 2
+   },
+   {
+    "path": "tests/test_trader_ui.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 2,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "tests/test_ui_benchmark.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 17,
+    "ast_identical": 0,
+    "name_present": 3,
+    "names": 16
+   },
+   {
+    "path": "tests/test_user_level_api.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 1,
+    "name_present": 2,
+    "names": 2
+   },
+   {
+    "path": "tests/test_windows_lock_bytes.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 2,
+    "ast_identical": 1,
+    "name_present": 1,
+    "names": 2
+   },
+   {
+    "path": "tests/test_windows_native_abi_source.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 3,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 3
+   },
+   {
+    "path": "tests/test_windows_service_contracts.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 15,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 15
+   },
+   {
+    "path": "tests/test_windows_smoke.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 10,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 10
+   },
+   {
+    "path": "tests/test_workflow_action_pins.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 6,
+    "ast_identical": 0,
+    "name_present": 0,
+    "names": 6
+   },
+   {
+    "path": "tests/test_workflow_run_states.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 10,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 10
+   },
+   {
+    "path": "tests/test_workflow_run_states_adversarial.py",
+    "kind": "py",
+    "exact": [],
+    "defs": 13,
+    "ast_identical": 0,
+    "name_present": 1,
+    "names": 13
+   }
+  ]
+ }
+}
