@@ -1,0 +1,1784 @@
+{
+ "strattester/bootstrap.py": {
+  "lines": 33,
+  "names": 2,
+  "found": 1,
+  "top": [
+   [
+    "math:review-evidence/r41/h19/h19_candidate.py",
+    1
+   ]
+  ],
+  "missing": [
+   "BootstrapResult"
+  ]
+ },
+ "strattester/config.py": {
+  "lines": 48,
+  "names": 3,
+  "found": 1,
+  "top": [
+   [
+    "grid:grid/pilot_checkpoint.py",
+    2
+   ],
+   [
+    "grid:grid/observer_checkpoint.py",
+    2
+   ],
+   [
+    "grid:grid/local_control_journal.py",
+    2
+   ]
+  ],
+  "missing": [
+   "AppConfig",
+   "ensure_directories"
+  ]
+ },
+ "strattester/connectivity.py": {
+  "lines": 26,
+  "names": 3,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "ConnectivityResult",
+   "check_bybit",
+   "check_telegram"
+  ]
+ },
+ "strattester/deploy/healthcheck.py": {
+  "lines": 9,
+  "names": 2,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "HealthResult",
+   "run_healthcheck"
+  ]
+ },
+ "strattester/deploy/releases.py": {
+  "lines": 10,
+  "names": 2,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "UpdateCandidate",
+   "StagedRelease"
+  ]
+ },
+ "strattester/deploy/updater.py": {
+  "lines": 37,
+  "names": 7,
+  "found": 2,
+  "top": [
+   [
+    "uni:unified_system/installation_transaction.py",
+    2
+   ],
+   [
+    "grid:grid/update_manager.py",
+    2
+   ],
+   [
+    "math:scripts/runtime-smoke/contract.mjs",
+    1
+   ]
+  ],
+  "missing": [
+   "ActivationResult",
+   "UpdateManager",
+   "_read_current",
+   "_write_current",
+   "activate"
+  ]
+ },
+ "strattester/doctor.py": {
+  "lines": 41,
+  "names": 3,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "DoctorReport",
+   "_paths_writable",
+   "run_doctor"
+  ]
+ },
+ "strattester/doctor_cli.py": {
+  "lines": 7,
+  "names": 1,
+  "found": 1,
+  "top": [
+   [
+    "grid:grid/pilot_runner.py",
+    2
+   ],
+   [
+    "grid:grid/legacy_bootstrap_import.py",
+    2
+   ],
+   [
+    "grid:grid/release_supervisor.py",
+    2
+   ]
+  ],
+  "missing": []
+ },
+ "strattester/marketdata/audit.py": {
+  "lines": 28,
+  "names": 3,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "HistoryClass",
+   "CoverageAudit",
+   "classify_history"
+  ]
+ },
+ "strattester/marketdata/bybit_client.py": {
+  "lines": 101,
+  "names": 15,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "RetryableBybitError",
+   "BybitAccessError",
+   "BybitResponseError",
+   "RetryPolicy",
+   "BybitClient",
+   "get",
+   "fetch_klines",
+   "fetch_linear_instruments"
+  ]
+ },
+ "strattester/marketdata/discovery.py": {
+  "lines": 71,
+  "names": 6,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "DatabaseCandidate",
+   "DatabaseInspection",
+   "AdoptionResult",
+   "inspect_database",
+   "discover_databases",
+   "adopt_database"
+  ]
+ },
+ "strattester/marketdata/download_smoke.py": {
+  "lines": 49,
+  "names": 3,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "DownloadSmokeResult",
+   "validate_candle_smoke",
+   "run_download_smoke"
+  ]
+ },
+ "strattester/marketdata/download_smoke_cli.py": {
+  "lines": 11,
+  "names": 1,
+  "found": 1,
+  "top": [
+   [
+    "grid:grid/pilot_runner.py",
+    2
+   ],
+   [
+    "grid:grid/legacy_bootstrap_import.py",
+    2
+   ],
+   [
+    "grid:grid/release_supervisor.py",
+    2
+   ]
+  ],
+  "missing": []
+ },
+ "strattester/marketdata/instruments.py": {
+  "lines": 88,
+  "names": 12,
+  "found": 3,
+  "top": [
+   [
+    "grid:market_data/capture_store.py",
+    2
+   ],
+   [
+    "grid:grid/backtest/persistence/sqlite_state_store.py",
+    2
+   ],
+   [
+    "uni:unified_system/control_mux/consul_store.py",
+    2
+   ]
+  ],
+  "missing": [
+   "InstrumentStatus",
+   "InstrumentRecord",
+   "InstrumentRegistry",
+   "get",
+   "active_symbols",
+   "intervals",
+   "eligible_at",
+   "_set_status"
+  ]
+ },
+ "strattester/marketdata/integrity.py": {
+  "lines": 22,
+  "names": 2,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "IntegrityResult",
+   "quick_check"
+  ]
+ },
+ "strattester/marketdata/l2_recorder.py": {
+  "lines": 64,
+  "names": 12,
+  "found": 4,
+  "top": [
+   [
+    "grid:grid/continuity.py",
+    4
+   ],
+   [
+    "grid:grid/data_quality.py",
+    2
+   ],
+   [
+    "grid:grid/rolling_event_features.py",
+    2
+   ]
+  ],
+  "missing": [
+   "Wall",
+   "L2Absorption",
+   "L2Book",
+   "L2AbsorptionDetector",
+   "wall_at",
+   "was_removed",
+   "on_snapshot",
+   "on_delta"
+  ]
+ },
+ "strattester/marketdata/readiness.py": {
+  "lines": 62,
+  "names": 7,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "OpenedMarketStore",
+   "open_market_store",
+   "ensure_history",
+   "dataset_capabilities",
+   "requirements_for_instrument",
+   "ensure_instrument_history",
+   "step_ms"
+  ]
+ },
+ "strattester/marketdata/shard_manifest.py": {
+  "lines": 55,
+  "names": 9,
+  "found": 4,
+  "top": [
+   [
+    "grid:market_data/capture_store.py",
+    2
+   ],
+   [
+    "grid:grid/backtest/persistence/sqlite_state_store.py",
+    2
+   ],
+   [
+    "uni:unified_system/collector_logging.py",
+    2
+   ]
+  ],
+  "missing": [
+   "ShardState",
+   "ShardRecord",
+   "ShardManifest",
+   "get",
+   "set"
+  ]
+ },
+ "strattester/marketdata/shard_migrator.py": {
+  "lines": 36,
+  "names": 3,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "MigrationBatchResult",
+   "ShardMigrator",
+   "migrate_batch"
+  ]
+ },
+ "strattester/marketdata/sharded_store.py": {
+  "lines": 219,
+  "names": 22,
+  "found": 5,
+  "top": [
+   [
+    "grid:market_data/sqlite_history.py",
+    4
+   ],
+   [
+    "grid:grid/backtest/market_store.py",
+    3
+   ],
+   [
+    "grid:grid/backtest/persistence/result_store.py",
+    2
+   ]
+  ],
+  "missing": [
+   "safe_symbol",
+   "ShardedMarketStore",
+   "shard_path",
+   "for_symbol",
+   "_read_store",
+   "_copy_auxiliary_datasets",
+   "_dataset_fingerprints",
+   "migrate_legacy_candles"
+  ]
+ },
+ "strattester/marketdata/sqlite_store.py": {
+  "lines": 316,
+  "names": 18,
+  "found": 9,
+  "top": [
+   [
+    "grid:market_data/sqlite_history.py",
+    5
+   ],
+   [
+    "grid:grid/backtest/market_store.py",
+    4
+   ],
+   [
+    "grid:grid/backtest/persistence/result_store.py",
+    4
+   ]
+  ],
+  "missing": [
+   "WriteStats",
+   "SQLiteMarketStore",
+   "upsert_candles",
+   "_write_scalar_rows",
+   "upsert_price_klines",
+   "upsert_open_interest",
+   "upsert_funding",
+   "upsert_long_short_ratio"
+  ]
+ },
+ "strattester/marketdata/storage_health.py": {
+  "lines": 65,
+  "names": 5,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "StorageHealth",
+   "storage_health",
+   "quarantine_database",
+   "sqlite_footprint",
+   "safe_checkpoint"
+  ]
+ },
+ "strattester/marketdata/store_factory.py": {
+  "lines": 22,
+  "names": 2,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "open_market_store",
+   "open_configured_market_store"
+  ]
+ },
+ "strattester/marketdata/sync_engine.py": {
+  "lines": 143,
+  "names": 10,
+  "found": 1,
+  "top": [
+   [
+    "math:python/math_paper/contracts.py",
+    1
+   ],
+   [
+    "terminan:terminan/contracts.py",
+    1
+   ],
+   [
+    "grid:grid/backtest/strategies/base.py",
+    1
+   ]
+  ],
+  "missing": [
+   "SyncState",
+   "SyncResult",
+   "_bybit_interval",
+   "SyncEngine",
+   "_step",
+   "_ranges",
+   "_sync_rows",
+   "sync_requirement"
+  ]
+ },
+ "strattester/marketdata/universe_sync.py": {
+  "lines": 21,
+  "names": 3,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "UniverseSnapshotError",
+   "UniverseSynchronizer",
+   "sync"
+  ]
+ },
+ "strattester/preflight.py": {
+  "lines": 48,
+  "names": 4,
+  "found": 1,
+  "top": [
+   [
+    "grid:grid/preflight.py",
+    2
+   ]
+  ],
+  "missing": [
+   "Check",
+   "PreflightReport",
+   "required_ok"
+  ]
+ },
+ "strattester/preflight_cli.py": {
+  "lines": 11,
+  "names": 1,
+  "found": 1,
+  "top": [
+   [
+    "grid:grid/pilot_runner.py",
+    2
+   ],
+   [
+    "grid:grid/legacy_bootstrap_import.py",
+    2
+   ],
+   [
+    "grid:grid/release_supervisor.py",
+    2
+   ]
+  ],
+  "missing": []
+ },
+ "strattester/remote/tailscale.py": {
+  "lines": 15,
+  "names": 2,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "TailscaleStatus",
+   "detect_tailscale"
+  ]
+ },
+ "strattester/research/runner.py": {
+  "lines": 31,
+  "names": 3,
+  "found": 1,
+  "top": [
+   [
+    "grid:grid/backtest/research/runner.py",
+    1
+   ]
+  ],
+  "missing": [
+   "_sync_definition",
+   "run"
+  ]
+ },
+ "strattester/runtime/background_migration.py": {
+  "lines": 27,
+  "names": 2,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "BackgroundShardMigration",
+   "maybe_run"
+  ]
+ },
+ "strattester/runtime/bootstrap_completion.py": {
+  "lines": 39,
+  "names": 3,
+  "found": 1,
+  "top": [
+   [
+    "grid:grid/scientific_service.py",
+    2
+   ],
+   [
+    "grid:grid/coordinator.py",
+    2
+   ],
+   [
+    "math:scripts/q01-lab/verify.mjs",
+    1
+   ]
+  ],
+  "missing": [
+   "BootstrapCompletionCoordinator",
+   "finalize_if_ready"
+  ]
+ },
+ "strattester/runtime/bootstrap_worker.py": {
+  "lines": 45,
+  "names": 2,
+  "found": 1,
+  "top": [
+   [
+    "grid:grid/backtest/service.py",
+    1
+   ]
+  ],
+  "missing": [
+   "assigned_symbols"
+  ]
+ },
+ "strattester/runtime/commissioning.py": {
+  "lines": 61,
+  "names": 6,
+  "found": 2,
+  "top": [
+   [
+    "grid:grid/pilot_checkpoint.py",
+    2
+   ],
+   [
+    "grid:grid/observer_checkpoint.py",
+    2
+   ],
+   [
+    "grid:grid/local_control_journal.py",
+    2
+   ]
+  ],
+  "missing": [
+   "CommissioningStage",
+   "StageResult",
+   "CommissioningManifest",
+   "next_stage"
+  ]
+ },
+ "strattester/runtime/control_status.py": {
+  "lines": 70,
+  "names": 9,
+  "found": 7,
+  "top": [
+   [
+    "grid:grid/coordinator.py",
+    4
+   ],
+   [
+    "grid:grid/scientific_service.py",
+    2
+   ],
+   [
+    "math:scripts/q01-lab/verify.mjs",
+    1
+   ]
+  ],
+  "missing": [
+   "ControlStatus",
+   "tail_log"
+  ]
+ },
+ "strattester/runtime/grid_handoff.py": {
+  "lines": 34,
+  "names": 2,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "file_sha256",
+   "write_handoff"
+  ]
+ },
+ "strattester/runtime/logging.py": {
+  "lines": 16,
+  "names": 3,
+  "found": 3,
+  "top": [
+   [
+    "grid:grid/logging_setup.py",
+    4
+   ],
+   [
+    "grid:grid/backtest/runtime/logging.py",
+    3
+   ]
+  ],
+  "missing": []
+ },
+ "strattester/runtime/phase_manifest.py": {
+  "lines": 26,
+  "names": 3,
+  "found": 2,
+  "top": [
+   [
+    "grid:grid/pilot_checkpoint.py",
+    4
+   ],
+   [
+    "grid:grid/observer_checkpoint.py",
+    2
+   ],
+   [
+    "grid:grid/local_control_journal.py",
+    2
+   ]
+  ],
+  "missing": [
+   "PhaseManifest"
+  ]
+ },
+ "strattester/runtime/service_intent.py": {
+  "lines": 51,
+  "names": 3,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "service_control_lock",
+   "worker_is_stopped",
+   "set_worker_intent"
+  ]
+ },
+ "strattester/runtime/service_manager.py": {
+  "lines": 51,
+  "names": 11,
+  "found": 7,
+  "top": [
+   [
+    "grid:grid/scientific_service.py",
+    6
+   ],
+   [
+    "terminan:terminan/companion/analysis_session.py",
+    3
+   ],
+   [
+    "uni:unified_system/runtime.py",
+    3
+   ]
+  ],
+  "missing": [
+   "WindowsServiceManager",
+   "_sc",
+   "_start",
+   "remove_worker"
+  ]
+ },
+ "strattester/service_controller.py": {
+  "lines": 23,
+  "names": 1,
+  "found": 1,
+  "top": [
+   [
+    "grid:grid/pilot_runner.py",
+    2
+   ],
+   [
+    "grid:grid/legacy_bootstrap_import.py",
+    2
+   ],
+   [
+    "grid:grid/release_supervisor.py",
+    2
+   ]
+  ],
+  "missing": []
+ },
+ "strattester/service_guardian.py": {
+  "lines": 59,
+  "names": 4,
+  "found": 1,
+  "top": [
+   [
+    "grid:grid/pilot_runner.py",
+    2
+   ],
+   [
+    "grid:grid/legacy_bootstrap_import.py",
+    2
+   ],
+   [
+    "grid:grid/release_supervisor.py",
+    2
+   ]
+  ],
+  "missing": [
+   "Check",
+   "_service",
+   "run"
+  ]
+ },
+ "strattester/service_worker.py": {
+  "lines": 29,
+  "names": 2,
+  "found": 2,
+  "top": [
+   [
+    "grid:grid/pilot_runner.py",
+    2
+   ],
+   [
+    "grid:grid/legacy_bootstrap_import.py",
+    2
+   ],
+   [
+    "grid:grid/release_supervisor.py",
+    2
+   ]
+  ],
+  "missing": []
+ },
+ "strattester/smoke.py": {
+  "lines": 29,
+  "names": 3,
+  "found": 1,
+  "top": [
+   [
+    "uni:tools/physical_dev/ls5_smoke.py",
+    1
+   ],
+   [
+    "math:src/graph-ui.mjs",
+    1
+   ],
+   [
+    "uni:unified_system/gateway_target_adapter.py",
+    1
+   ]
+  ],
+  "missing": [
+   "SmokeResult",
+   "run_worker_smoke"
+  ]
+ },
+ "strattester/smoke_cli.py": {
+  "lines": 11,
+  "names": 1,
+  "found": 1,
+  "top": [
+   [
+    "grid:grid/pilot_runner.py",
+    2
+   ],
+   [
+    "grid:grid/legacy_bootstrap_import.py",
+    2
+   ],
+   [
+    "grid:grid/release_supervisor.py",
+    2
+   ]
+  ],
+  "missing": []
+ },
+ "strattester/strategies/builtin/research_scalp.py": {
+  "lines": 26,
+  "names": 1,
+  "found": 1,
+  "top": [
+   [
+    "grid:grid/backtest/strategies/builtin/research_scalp.py",
+    1
+   ]
+  ],
+  "missing": []
+ },
+ "strattester/telegram/commands.py": {
+  "lines": 12,
+  "names": 4,
+  "found": 2,
+  "top": [
+   [
+    "uni:unified_system/lab_observation_writer.py",
+    1
+   ],
+   [
+    "uni:unified_system/installation_progress.py",
+    1
+   ],
+   [
+    "uni:unified_system/installation_transaction.py",
+    1
+   ]
+  ],
+  "missing": [
+   "Confirmation",
+   "ConfirmationStore"
+  ]
+ },
+ "strattester/telegram/controller.py": {
+  "lines": 60,
+  "names": 3,
+  "found": 1,
+  "top": [
+   [
+    "grid:market_data/terminan_gateway.py",
+    1
+   ],
+   [
+    "grid:grid/terminan_gateway.py",
+    1
+   ],
+   [
+    "uni:unified_system/installation_preview.py",
+    1
+   ]
+  ],
+  "missing": [
+   "TelegramController",
+   "_lifecycle"
+  ]
+ },
+ "strattester/telegram/poller.py": {
+  "lines": 22,
+  "names": 3,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "TelegramPoller",
+   "poll_once",
+   "run"
+  ]
+ },
+ "src/meta_analyse/analysis_session.py": {
+  "lines": 130,
+  "names": 10,
+  "found": 10,
+  "top": [
+   [
+    "terminan:terminan/companion/analysis_session.py",
+    10
+   ],
+   [
+    "grid:grid/scientific_service.py",
+    4
+   ],
+   [
+    "terminan:terminan/companion/grid_live.py",
+    3
+   ]
+  ],
+  "missing": []
+ },
+ "src/meta_analyse/archive_day_boundary.py": {
+  "lines": 38,
+  "names": 3,
+  "found": 3,
+  "top": [
+   [
+    "grid:market_data/archive_day_boundary.py",
+    3
+   ]
+  ],
+  "missing": []
+ },
+ "src/meta_analyse/archive_db_import.py": {
+  "lines": 232,
+  "names": 6,
+  "found": 2,
+  "top": [
+   [
+    "grid:grid/backtest/market_store.py",
+    2
+   ],
+   [
+    "grid:grid/micro_tape.py",
+    2
+   ],
+   [
+    "grid:grid/archive_materializer.py",
+    2
+   ]
+  ],
+  "missing": [
+   "file_sha256",
+   "parse_trade",
+   "_validate_receipt",
+   "import_verified_archive"
+  ]
+ },
+ "src/meta_analyse/archive_file_lock.py": {
+  "lines": 90,
+  "names": 5,
+  "found": 5,
+  "top": [
+   [
+    "grid:market_data/archive_file_lock.py",
+    5
+   ],
+   [
+    "grid:grid/deployment_agent.py",
+    1
+   ]
+  ],
+  "missing": []
+ },
+ "src/meta_analyse/archive_ingestion.py": {
+  "lines": 164,
+  "names": 9,
+  "found": 9,
+  "top": [
+   [
+    "grid:market_data/archive_ingestion.py",
+    9
+   ],
+   [
+    "uni:unified_system/provenance_v11.py",
+    1
+   ],
+   [
+    "math:python/math_paper/paper_receipts.py",
+    1
+   ]
+  ],
+  "missing": []
+ },
+ "src/meta_analyse/archive_partial_state.py": {
+  "lines": 79,
+  "names": 6,
+  "found": 6,
+  "top": [
+   [
+    "grid:market_data/archive_partial_state.py",
+    6
+   ]
+  ],
+  "missing": []
+ },
+ "src/meta_analyse/archive_resumable_download.py": {
+  "lines": 112,
+  "names": 1,
+  "found": 1,
+  "top": [
+   [
+    "grid:market_data/archive_resumable_download.py",
+    1
+   ]
+  ],
+  "missing": []
+ },
+ "src/meta_analyse/archive_resume.py": {
+  "lines": 61,
+  "names": 4,
+  "found": 4,
+  "top": [
+   [
+    "grid:market_data/archive_resume.py",
+    4
+   ]
+  ],
+  "missing": []
+ },
+ "src/meta_analyse/backfill.py": {
+  "lines": 27,
+  "names": 3,
+  "found": 1,
+  "top": [
+   [
+    "terminan:terminan/data.py",
+    2
+   ],
+   [
+    "grid:grid/coordination.py",
+    1
+   ],
+   [
+    "math:scripts/verify-sql-bytes.mjs",
+    1
+   ]
+  ],
+  "missing": [
+   "BackfillCoordinator",
+   "instrument"
+  ]
+ },
+ "src/meta_analyse/bybit_archive_audit.py": {
+  "lines": 107,
+  "names": 5,
+  "found": 5,
+  "top": [
+   [
+    "grid:market_data/bybit_archive_audit.py",
+    5
+   ]
+  ],
+  "missing": []
+ },
+ "src/meta_analyse/bybit_archive_download.py": {
+  "lines": 83,
+  "names": 4,
+  "found": 4,
+  "top": [
+   [
+    "grid:market_data/bybit_archive_download.py",
+    4
+   ],
+   [
+    "uni:scripts/ci_stopped_service_acceptance.py",
+    1
+   ],
+   [
+    "uni:tools/physical_dev/ls5_smoke.py",
+    1
+   ]
+  ],
+  "missing": []
+ },
+ "src/meta_analyse/bybit_archive_plan.py": {
+  "lines": 45,
+  "names": 3,
+  "found": 3,
+  "top": [
+   [
+    "grid:market_data/bybit_archive_plan.py",
+    3
+   ],
+   [
+    "grid:grid/archive_discovery.py",
+    2
+   ]
+  ],
+  "missing": []
+ },
+ "src/meta_analyse/collector.py": {
+  "lines": 60,
+  "names": 3,
+  "found": 1,
+  "top": [
+   [
+    "grid:grid/scientific_service.py",
+    2
+   ],
+   [
+    "grid:grid/floating_leader.py",
+    2
+   ],
+   [
+    "grid:grid/ml_orchestrator_service.py",
+    2
+   ]
+  ],
+  "missing": [
+   "CollectorService",
+   "run"
+  ]
+ },
+ "src/meta_analyse/core.py": {
+  "lines": 197,
+  "names": 18,
+  "found": 14,
+  "top": [
+   [
+    "terminan:terminan/companion/core.py",
+    9
+   ],
+   [
+    "math:python/math_paper/paper.py",
+    5
+   ],
+   [
+    "terminan:terminan/paper.py",
+    5
+   ]
+  ],
+  "missing": [
+   "Minute",
+   "poc",
+   "add",
+   "add"
+  ]
+ },
+ "src/meta_analyse/desktop.py": {
+  "lines": 534,
+  "names": 26,
+  "found": 25,
+  "top": [
+   [
+    "terminan:terminan/companion/desktop.py",
+    25
+   ],
+   [
+    "terminan:terminan/companion/desktop_service.py",
+    6
+   ],
+   [
+    "uni:unified_system/installation_preview.py",
+    3
+   ]
+  ],
+  "missing": [
+   "key"
+  ]
+ },
+ "src/meta_analyse/desktop_service.py": {
+  "lines": 425,
+  "names": 32,
+  "found": 30,
+  "top": [
+   [
+    "terminan:terminan/companion/desktop_service.py",
+    30
+   ],
+   [
+    "terminan:terminan/companion/desktop.py",
+    6
+   ],
+   [
+    "grid:grid/continuity.py",
+    4
+   ]
+  ],
+  "missing": [
+   "run",
+   "run"
+  ]
+ },
+ "src/meta_analyse/durable_sync.py": {
+  "lines": 42,
+  "names": 3,
+  "found": 3,
+  "top": [
+   [
+    "terminan:terminan/companion/durable_sync.py",
+    3
+   ],
+   [
+    "terminan:terminan/companion/level_sync.py",
+    1
+   ]
+  ],
+  "missing": []
+ },
+ "src/meta_analyse/exchange.py": {
+  "lines": 101,
+  "names": 6,
+  "found": 4,
+  "top": [
+   [
+    "terminan:terminan/companion/grid_market.py",
+    4
+   ],
+   [
+    "terminan:terminan/data.py",
+    2
+   ],
+   [
+    "grid:grid/micro_event_storage.py",
+    2
+   ]
+  ],
+  "missing": [
+   "BybitPublic",
+   "get"
+  ]
+ },
+ "src/meta_analyse/flow_history_storage.py": {
+  "lines": 117,
+  "names": 5,
+  "found": 5,
+  "top": [
+   [
+    "terminan:terminan/companion/flow_history.py",
+    5
+   ],
+   [
+    "grid:grid/level_generator.py",
+    2
+   ],
+   [
+    "grid:market_data/raw_capture.py",
+    1
+   ]
+  ],
+  "missing": []
+ },
+ "src/meta_analyse/grid_history_adapter.py": {
+  "lines": 155,
+  "names": 7,
+  "found": 6,
+  "top": [
+   [
+    "math:python/math_paper/market_structure.py",
+    2
+   ],
+   [
+    "math:python/math_paper/financial_dto.py",
+    2
+   ],
+   [
+    "uni:unified_system/gateway_research_identity.py",
+    2
+   ]
+  ],
+  "missing": [
+   "analyze_grid_history"
+  ]
+ },
+ "src/meta_analyse/headless_service.py": {
+  "lines": 469,
+  "names": 40,
+  "found": 18,
+  "top": [
+   [
+    "uni:unified_system/runtime_cli.py",
+    7
+   ],
+   [
+    "grid:market_data/terminan_gateway.py",
+    5
+   ],
+   [
+    "uni:tools/collector/qualify.py",
+    4
+   ]
+  ],
+  "missing": [
+   "Identity",
+   "SourceVerifier",
+   "owned_profile",
+   "attest_module",
+   "selfcheck",
+   "strict_json",
+   "admitted_result",
+   "admitted_ohlcv_result"
+  ]
+ },
+ "src/meta_analyse/history_checkpoint.py": {
+  "lines": 64,
+  "names": 5,
+  "found": 2,
+  "top": [
+   [
+    "grid:grid/pilot_checkpoint.py",
+    4
+   ],
+   [
+    "grid:grid/observer_checkpoint.py",
+    4
+   ],
+   [
+    "grid:grid/local_control_journal.py",
+    2
+   ]
+  ],
+  "missing": [
+   "HistoryKey",
+   "HistoryCheckpoint",
+   "progress"
+  ]
+ },
+ "src/meta_analyse/history_parallel.py": {
+  "lines": 57,
+  "names": 3,
+  "found": 3,
+  "top": [
+   [
+    "grid:market_data/history_parallel.py",
+    3
+   ]
+  ],
+  "missing": []
+ },
+ "src/meta_analyse/history_progress.py": {
+  "lines": 89,
+  "names": 5,
+  "found": 2,
+  "top": [
+   [
+    "grid:grid/backtest/runtime/work_schedule.py",
+    1
+   ],
+   [
+    "grid:market_data/sqlite_history.py",
+    1
+   ],
+   [
+    "grid:grid/backtest/market_store.py",
+    1
+   ]
+  ],
+  "missing": [
+   "Segment",
+   "Progress",
+   "combined_readiness"
+  ]
+ },
+ "src/meta_analyse/history_retention.py": {
+  "lines": 59,
+  "names": 3,
+  "found": 1,
+  "top": [
+   [
+    "uni:unified_system/storage/retention.py",
+    1
+   ]
+  ],
+  "missing": [
+   "RetentionRecord",
+   "RetentionDecision"
+  ]
+ },
+ "src/meta_analyse/instruments.py": {
+  "lines": 41,
+  "names": 3,
+  "found": 2,
+  "top": [
+   [
+    "terminan:terminan/companion/grid_market.py",
+    2
+   ],
+   [
+    "terminan:terminan/data.py",
+    2
+   ],
+   [
+    "terminan:terminan/companion/desktop_service.py",
+    1
+   ]
+  ],
+  "missing": [
+   "parse_instrument"
+  ]
+ },
+ "src/meta_analyse/level_publish.py": {
+  "lines": 25,
+  "names": 2,
+  "found": 2,
+  "top": [
+   [
+    "terminan:terminan/metascalp_levels.py",
+    2
+   ]
+  ],
+  "missing": []
+ },
+ "src/meta_analyse/level_sync.py": {
+  "lines": 91,
+  "names": 6,
+  "found": 6,
+  "top": [
+   [
+    "terminan:terminan/metascalp_levels.py",
+    3
+   ],
+   [
+    "terminan:terminan/companion/level_sync.py",
+    3
+   ],
+   [
+    "math:src/knowledge/kernel-authenticator.mjs",
+    1
+   ]
+  ],
+  "missing": []
+ },
+ "src/meta_analyse/market_collector.py": {
+  "lines": 73,
+  "names": 6,
+  "found": 4,
+  "top": [
+   [
+    "grid:grid/scientific_service.py",
+    4
+   ],
+   [
+    "terminan:terminan/companion/analysis_session.py",
+    3
+   ],
+   [
+    "grid:grid/micro_event_storage.py",
+    2
+   ]
+  ],
+  "missing": [
+   "MarketCollector",
+   "_oi_loop"
+  ]
+ },
+ "src/meta_analyse/market_store.py": {
+  "lines": 61,
+  "names": 4,
+  "found": 2,
+  "top": [
+   [
+    "grid:grid/pilot_checkpoint.py",
+    2
+   ],
+   [
+    "terminan:terminan/companion/desktop_service.py",
+    1
+   ],
+   [
+    "terminan:terminan/companion/sync_journal.py",
+    1
+   ]
+  ],
+  "missing": [
+   "MarketStore",
+   "open_interest"
+  ]
+ },
+ "src/meta_analyse/offline_paper_delivery.py": {
+  "lines": 93,
+  "names": 2,
+  "found": 1,
+  "top": [
+   [
+    "grid:grid/pilot_runner.py",
+    2
+   ],
+   [
+    "grid:grid/legacy_bootstrap_import.py",
+    2
+   ],
+   [
+    "grid:grid/release_supervisor.py",
+    2
+   ]
+  ],
+  "missing": [
+   "deliver"
+  ]
+ },
+ "src/meta_analyse/ohlcv_research_adapter.py": {
+  "lines": 109,
+  "names": 8,
+  "found": 7,
+  "top": [
+   [
+    "math:python/math_paper/causal_quotes.py",
+    3
+   ],
+   [
+    "grid:market_data/raw_capture.py",
+    2
+   ],
+   [
+    "uni:unified_system/network_budget.py",
+    2
+   ]
+  ],
+  "missing": [
+   "analyze_ohlcv_research"
+  ]
+ },
+ "src/meta_analyse/open_interest.py": {
+  "lines": 29,
+  "names": 3,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "OIPoint",
+   "parse_oi",
+   "fetch_open_interest"
+  ]
+ },
+ "src/meta_analyse/orderbook_stream.py": {
+  "lines": 138,
+  "names": 5,
+  "found": 4,
+  "top": [
+   [
+    "grid:market_data/orderbook_stream.py",
+    4
+   ]
+  ],
+  "missing": [
+   "run"
+  ]
+ },
+ "src/meta_analyse/orderflow_archive_reader.py": {
+  "lines": 48,
+  "names": 1,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "read_orderflow_trades"
+  ]
+ },
+ "src/meta_analyse/pg_authorized_connection.py": {
+  "lines": 50,
+  "names": 2,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "authorized_private_connection",
+   "validate_connection_parameters"
+  ]
+ },
+ "src/meta_analyse/pg_checkpoint_witness.py": {
+  "lines": 124,
+  "names": 8,
+  "found": 3,
+  "top": [
+   [
+    "grid:market_data/raw_capture.py",
+    2
+   ],
+   [
+    "uni:unified_system/control_mux/consul_store.py",
+    2
+   ],
+   [
+    "uni:unified_system/lab_observation_writer.py",
+    1
+   ]
+  ],
+  "missing": [
+   "WitnessTicket",
+   "WitnessResult",
+   "_lsn",
+   "capture_witness",
+   "verify_witness"
+  ]
+ },
+ "src/meta_analyse/pg_cluster_attestation.py": {
+  "lines": 75,
+  "names": 3,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "AttestationRefused",
+   "ExpectedCluster",
+   "attest_connected_cluster"
+  ]
+ },
+ "src/meta_analyse/pg_cluster_plan.py": {
+  "lines": 64,
+  "names": 4,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "PlanRefused",
+   "ClusterPlan",
+   "plan_only",
+   "key"
+  ]
+ },
+ "src/meta_analyse/pipeline.py": {
+  "lines": 86,
+  "names": 5,
+  "found": 3,
+  "top": [
+   [
+    "grid:grid/scientific_service.py",
+    4
+   ],
+   [
+    "terminan:terminan/companion/analysis_session.py",
+    2
+   ],
+   [
+    "grid:grid/micro_event_storage.py",
+    2
+   ]
+  ],
+  "missing": [
+   "RawPipeline",
+   "gap"
+  ]
+ },
+ "src/meta_analyse/ports.py": {
+  "lines": 64,
+  "names": 9,
+  "found": 9,
+  "top": [
+   [
+    "terminan:terminan/companion/ports.py",
+    9
+   ],
+   [
+    "grid:grid/micro_event_storage.py",
+    2
+   ],
+   [
+    "grid:grid/ml_windows_job.py",
+    2
+   ]
+  ],
+  "missing": []
+ },
+ "src/meta_analyse/raw_store.py": {
+  "lines": 54,
+  "names": 4,
+  "found": 2,
+  "top": [
+   [
+    "grid:grid/pilot_checkpoint.py",
+    4
+   ],
+   [
+    "grid:grid/observer_checkpoint.py",
+    2
+   ],
+   [
+    "grid:grid/storage.py",
+    2
+   ]
+  ],
+  "missing": [
+   "RawStore",
+   "gap"
+  ]
+ },
+ "src/meta_analyse/raw_trades.py": {
+  "lines": 94,
+  "names": 4,
+  "found": 1,
+  "top": [
+   [
+    "terminan:terminan/companion/raw_trades.py",
+    1
+   ]
+  ],
+  "missing": [
+   "parse_public_trade",
+   "RawTradeStream",
+   "run"
+  ]
+ },
+ "src/meta_analyse/retention_report.py": {
+  "lines": 28,
+  "names": 2,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "RetentionSummary",
+   "summarize_retention"
+  ]
+ },
+ "src/meta_analyse/retirement_receipt.py": {
+  "lines": 137,
+  "names": 6,
+  "found": 2,
+  "top": [
+   [
+    "grid:grid/ml_dataset_builder.py",
+    2
+   ],
+   [
+    "uni:unified_system/lan_transport.py",
+    1
+   ],
+   [
+    "uni:unified_system/intelligence_gateway.py",
+    1
+   ]
+  ],
+  "missing": [
+   "_check_source",
+   "_encoded_rows",
+   "persisted_state_receipt",
+   "archive_paper_fills"
+  ]
+ },
+ "src/meta_analyse/storage.py": {
+  "lines": 88,
+  "names": 7,
+  "found": 3,
+  "top": [
+   [
+    "grid:grid/db.py",
+    2
+   ],
+   [
+    "grid:grid/pilot_checkpoint.py",
+    2
+   ],
+   [
+    "grid:grid/backtest/persistence/postgres_state_store.py",
+    1
+   ]
+  ],
+  "missing": [
+   "initialize_schema",
+   "Store",
+   "candle_batch",
+   "paper_fill"
+  ]
+ },
+ "src/meta_analyse/storage_migrations.py": {
+  "lines": 45,
+  "names": 1,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "initialize_archive_schema"
+  ]
+ },
+ "src/meta_analyse/sync_journal.py": {
+  "lines": 53,
+  "names": 5,
+  "found": 4,
+  "top": [
+   [
+    "terminan:terminan/companion/sync_journal.py",
+    4
+   ],
+   [
+    "grid:grid/pilot_checkpoint.py",
+    2
+   ],
+   [
+    "uni:unified_system/service_postgres.py",
+    2
+   ]
+  ],
+  "missing": [
+   "get"
+  ]
+ },
+ "src/meta_analyse/terminal_pipeline.py": {
+  "lines": 22,
+  "names": 3,
+  "found": 3,
+  "top": [
+   [
+    "terminan:terminan/companion/terminal_pipeline.py",
+    3
+   ],
+   [
+    "math:python/math_paper/paper.py",
+    1
+   ],
+   [
+    "terminan:terminan/paper.py",
+    1
+   ]
+  ],
+  "missing": []
+ },
+ "src/meta_analyse/trade_archive.py": {
+  "lines": 47,
+  "names": 2,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "ArchiveManifest",
+   "verify_archive"
+  ]
+ },
+ "src/meta_analyse/trade_archive_audit.py": {
+  "lines": 54,
+  "names": 2,
+  "found": 0,
+  "top": [],
+  "missing": [
+   "TradeAudit",
+   "audit_trade_csv"
+  ]
+ }
+}

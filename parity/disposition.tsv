@@ -1,0 +1,31 @@
+donor	path	disposition	receiver_evidence	owner
+strattester	marketdata/universe_sync.py	PORTED	Grid grid/instrument_lifecycle.py check_universe_snapshot (claude/grid-donor-free-20261212 d69b4f9d)	Grid
+strattester	marketdata/integrity.py	PORTED	Grid market_data/storage_health.py quick_check	Grid
+strattester	marketdata/storage_health.py	PORTED	Grid market_data/storage_health.py	Grid
+strattester	marketdata/audit.py	PORTED	Grid market_data/history_audit.py	Grid
+strattester	marketdata/l2_recorder.py	PORTED	Math python/market_math_l2_absorption.py (claude/math-donor-capabilities-20261212 2b6ba5b0)	Math
+strattester	engine/grid_data_first_worker.py (branch-only)	PORTED	Grid grid/data_first_worker.py (bd9642fe)	Grid
+strattester	marketdata/bybit_client.py	EQUIVALENT	Grid grid/bybit.py + market_data/bybit.py (retry/backoff, instruments-info, klines)	Grid
+strattester	marketdata/instruments.py	EQUIVALENT	Grid grid/instrument_lifecycle.py (Trading/Retired, missing_confirmations)	Grid
+strattester	marketdata/sync_engine.py, readiness.py, store_factory.py	EQUIVALENT	Grid grid/market_backfill.py, market_data/coverage.py, grid/backtest/market_store.py (main)	Grid
+strattester	marketdata/sqlite_store.py	EQUIVALENT	Grid market_data/sqlite_history.py + grid/backtest/market_store.py (main); Postgres primary	Grid
+strattester	marketdata/sharded_store.py, shard_manifest.py, shard_migrator.py, runtime/background_migration.py	SUPERSEDED	Grid stores history in Postgres + immutable SQLite snapshots; per-symbol SQLite sharding not used	Grid
+strattester	marketdata/discovery.py	EQUIVALENT	Grid grid/legacy_working_copy.py, legacy_preflight.py, legacy_bootstrap_import.py	Grid
+strattester	marketdata/download_smoke.py(+_cli)	SUPERSEDED	Grid preflight/market_backfill; UNI installer health	Grid/UNI
+strattester	research/runner.py, strategies/builtin/research_scalp.py	EQUIVALENT	Grid main grid/backtest/research/runner.py, grid/backtest/strategies/builtin/research_scalp.py (modified copies)	Math (per CLOSE-63)
+strattester	deploy/*, service_controller/guardian/worker, runtime/service_manager.py, service_intent.py	SUPERSEDED	UNI installer/runtime (unified_system/installation_transaction.py, runtime_process.py); Grid update_manager/deployment_agent	UNI
+strattester	doctor*.py, preflight*.py, smoke*.py, connectivity.py, bootstrap.py, config.py	SUPERSEDED	Grid grid/preflight.py, legacy_preflight.py; UNI tools/physical_dev	UNI/Grid
+strattester	runtime/bootstrap_completion.py, bootstrap_worker.py, commissioning.py, phase_manifest.py, control_status.py, grid_handoff.py, logging.py	SUPERSEDED	Grid main grid/backtest/runtime/*, grid/coordinator.py (handoff to Grid moot after absorption), grid/logging_setup.py	Grid
+strattester	telegram/*	SUPERSEDED	Grid main grid/config.py, control_candidate.py, control_plane_failover.py (Telegram control); owner to confirm	Grid
+strattester	remote/tailscale.py	DROP_CANDIDATE	no receiver; operator-host detail; owner signature required	UNI
+meta_analyse	history_progress.py, trade_archive.py, trade_archive_audit.py, history_retention.py, retention_report.py	PORTED	Grid market_data/* (d69b4f9d)	Grid
+meta_analyse	archive_*.py, bybit_archive_*.py, history_parallel.py, orderbook_stream.py	EQUIVALENT	Grid market_data/archive_*, bybit_archive_*, history_parallel, orderbook_stream (names 100%)	Grid
+meta_analyse	desktop*.py, core.py, analysis_session.py, durable_sync.py, flow_history_storage.py, level_*.py, ports.py, sync_journal.py, terminal_pipeline.py, raw_trades.py, instruments.py, exchange.py	EQUIVALENT	Terminan terminan/companion/*, terminan/metascalp_levels.py, grid_market.py (reads Grid over HTTP)	Terminan
+meta_analyse	grid_history_adapter.py, ohlcv_research_adapter.py	EQUIVALENT	Math python/math_paper/market_structure.py, causal_quotes.py, financial_dto.py	Math
+meta_analyse	wall_tracker.py	EQUIVALENT	Math python/market_math_wall_tracker.py	Math
+meta_analyse	open_interest.py	EQUIVALENT	Grid market_data/market_backfill.py fetch_open_interest_page (/v5/market/open-interest)	Grid
+meta_analyse	archive_db_import.py, storage.py, storage_migrations.py, raw_store.py, market_store.py, orderflow_archive_reader.py	SUPERSEDED	Grid market_data/archive_import.py, sqlite_history.py, schema.sql (single market-data owner)	Grid
+meta_analyse	collector.py, market_collector.py, pipeline.py, backfill.py, history_checkpoint.py	SUPERSEDED	Grid market_data/collector.py, raw_capture.py, grid/pilot_checkpoint.py	Grid
+meta_analyse	pg_cluster_plan.py, pg_cluster_attestation.py, pg_authorized_connection.py, pg_checkpoint_witness.py	SUPERSEDED	UNI storage/admission + Grid Postgres ownership; Meta's private PG commissioning not part of receiving model; owner signature required	UNI
+meta_analyse	headless_service.py	SUPERSEDED	UNI unified_system/runtime_cli.py, runtime_process.py; Grid market_data/terminan_gateway.py	UNI
+meta_analyse	retirement_receipt.py, offline_paper_delivery.py	NON_GIT_CUSTODY	one-shot retirement of Meta state and paper fills: belongs to F non-Git inventory/restore, not code	F
