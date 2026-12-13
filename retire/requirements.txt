@@ -1,0 +1,2 @@
+# Safe YAML parsing for order-independent checkout pin validation.
+PyYAML==6.0.4
