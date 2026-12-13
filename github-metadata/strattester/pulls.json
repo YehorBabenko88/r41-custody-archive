@@ -652,7 +652,7 @@
   "review_comments_url": "https://api.github.com/repos/YehorBabenko88/strattester/pulls/123/comments",
   "state": "open",
   "statuses_url": "https://api.github.com/repos/YehorBabenko88/strattester/statuses/d21e7b9c6b4475317fb9f9919df97223a36066c0",
-  "title": "[G006,DRAFT] Harden smoke + universe consumers; no direct Bybit, safe SQLite, R34 P0 fixes \u2014 NO_GO",
+  "title": "[G006][DRAFT] Harden smoke + universe consumers; no direct Bybit, safe SQLite, R34 P0 fixes \u2014 NO_GO",
   "updated_at": "2026-11-27T17:00:21Z",
   "url": "https://api.github.com/repos/YehorBabenko88/strattester/pulls/123",
   "user": {

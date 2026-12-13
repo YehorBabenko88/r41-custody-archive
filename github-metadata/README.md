@@ -14,3 +14,12 @@ Releases: 0, tags: 0, deployments: 0 (both). Wiki: no wiki git repository exists
 Not exportable through the session proxy: Actions secrets/variables/webhooks/environments
 (owner must check them in Settings before deletion) and 1684 / 4693 Actions artifacts
 (ephemeral CI outputs; expire by retention). SHA256SUMS covers every exported file.
+
+## Correction 2026-12-13 (r72)
+
+The first export merged paginated `gh api --paginate` output with a text replace of `][` by `,`.
+That corrupted one string: strattester PR #123 title `[G006][DRAFT] ...` was stored as
+`[G006,DRAFT] ...` in `strattester/issues.json` and `strattester/pulls.json`. Found by Codex's
+full-content G2 comparison. Both files re-exported with `gh api --paginate --slurp`; every other
+file of both donors was compared in full with the live REST content (API 2022-11-28) and is
+unchanged. Reviews re-queried per PR: still 0 for both donors. SHA256SUMS updated.

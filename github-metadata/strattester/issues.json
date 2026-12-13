@@ -264,7 +264,7 @@
   "state": "open",
   "state_reason": null,
   "timeline_url": "https://api.github.com/repos/YehorBabenko88/strattester/issues/123/timeline",
-  "title": "[G006,DRAFT] Harden smoke + universe consumers; no direct Bybit, safe SQLite, R34 P0 fixes \u2014 NO_GO",
+  "title": "[G006][DRAFT] Harden smoke + universe consumers; no direct Bybit, safe SQLite, R34 P0 fixes \u2014 NO_GO",
   "type": null,
   "updated_at": "2026-11-27T17:00:21Z",
   "url": "https://api.github.com/repos/YehorBabenko88/strattester/issues/123",
