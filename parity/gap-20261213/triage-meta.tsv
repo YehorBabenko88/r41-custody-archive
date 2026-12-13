@@ -1,0 +1,68 @@
+path	verdict	evidence/notes
+acceptance/synthetic_boundary.py	EXPERIMENT_SUPERSEDED	only on audit/pr18-exact-289c414-20261022 (c88052c); absent from content head gpt/f-meta-artifact-guard-20261126 (902db7e); replaced there by scripts/synthetic_boundary.py (itself test-only tripwire)
+commissioning/aggregate_diagnostics.py	EXPERIMENT_SUPERSEDED	only on parallel/adminit-g0-aggregate-20261025 (4b91632), never reached content head 902db7e; Meta ADMINIT G0 diagnostics; UNI owns commissioning: unified-system:cf501d90:unified_system/adminit_acceptance.py, physical_acceptance.py
+commissioning/evidence_schema.py	EXPERIMENT_SUPERSEDED	Meta-service commissioning evidence schema (Meta service retired); UNI equivalent ledger semantics: unified-system:cf501d90:unified_system/adminit_acceptance.py + physical_acceptance.py (NOT_RUN/BLOCKED/RECORDED_UNVERIFIED)
+commissioning/host_identity.py	EXPERIMENT_SUPERSEDED	Windows host/user authorization for commissioning the retired Meta service; UNI host binding: unified-system:cf501d90:unified_system/service_actuator.py:host (computer_name check), security_identity_records.py, installer_security.py
+commissioning/http_sys_format.py	EXPERIMENT_SUPERSEDED	HTTP.sys diagnostics for Meta's own loopback listener (headless/desktop service, retired); no receiver service uses HTTP.sys (UNI grep http.sys: none)
+commissioning/initialize-private-schema.py	EXPERIMENT_SUPERSEDED	initializes Meta private 'meta_analyse' PG schema; schema ownership moved: Grid grid/migrations.py + market_data/schema.sql; UNI service_postgres.provision_postgres provisions cluster
+commissioning/native_scm_diagnostic.py	COVERED	unified-system:cf501d90:unified_system/service_actuator.py:_WinSCM/WindowsServiceActuator/validate_nssm_registry/readonly_metadata (SCM config read+validation for UNI-owned services)
+commissioning/preflight.py	COVERED	unified-system:cf501d90:unified_system/package_preflight.py:main + service_postgres.py:validate_sql (PG18 role/identity verification) + lab_release package pins
+commissioning/process_identity.py	COVERED	unified-system:cf501d90:unified_system/service_postgres.py:_job_process_identity/_listener_pid/OwnedJobProcess; tools/physical_dev/supervisor.py process identity
+commissioning/run_readonly.py	EXPERIMENT_SUPERSEDED	manual read-only Qt session guard for Meta desktop (Qt desktop not a receiver UI; Terminan is browser UI at Terminan:5d1e5a7 terminan/server.py)
+commissioning/stage_acceptance.py	COVERED	unified-system:cf501d90:unified_system/adminit_acceptance.py (phase A-E evaluator, no execution authority) + physical_acceptance.py
+docs/commissioning_evidence_v3/data-review/archive_db_import.pr8.py	EXPERIMENT_SUPERSEDED	frozen evidence copy of src/meta_analyse/archive_db_import.py at PR8 review; historical provenance only (see that row)
+docs/commissioning_evidence_v3/independent/real_websocket_probe.py	EXPERIMENT_SUPERSEDED	one-off evidence probe against Meta orderbook_stream pinned SHA 446c72b; Grid owns orderbook_stream (bybit-cluster-grid:d69b4f9d:market_data/orderbook_stream.py) with its own tests
+docs/commissioning_evidence_v3/recovery-review/backoff_shutdown_probes.py	EXPERIMENT_SUPERSEDED	one-off recovery evidence probe against Meta orderbook_stream; covered by Grid market_data/orderbook_stream.py + tests
+docs/commissioning_evidence_v3/recovery-review/independent_probes.py	EXPERIMENT_SUPERSEDED	one-off evidence probe (Meta orderbook_stream recovery); Grid owns orderbook_stream
+docs/commissioning_evidence_v3/tls-loopback/audit.py	EXPERIMENT_SUPERSEDED	one-shot LS-5 local TLS audit (hardcoded C:/Users/LS-5 path); key fixtures already removed F2
+scripts/audit_workflow_run_states.py	EXPERIMENT_SUPERSEDED	Meta repo CI evidence inventory (reads exported runs JSON); per-repo CI evidence, Meta CI retired
+scripts/benchmark_flow_ui.py	EXPERIMENT_SUPERSEDED	Qt desktop benchmark of Meta UI; Terminan (receiver UI) is HTML/browser, no Qt (Terminan:5d1e5a7)
+scripts/benchmark_orderflow_memory.py	EXPERIMENT_SUPERSEDED	benchmark of Meta orderflow_aggregation; aggregation moved (Grid footprint_state / Math); benchmark not a runtime capability
+scripts/benchmark_orderflow_qt.py	EXPERIMENT_SUPERSEDED	Qt table benchmark for Meta desktop; Terminan has no Qt
+scripts/check_evidence_schema_mutations.py	EXPERIMENT_SUPERSEDED	mutation tests for commissioning/evidence_schema.py (superseded)
+scripts/check_math_consumer_parity.py	EXPERIMENT_SUPERSEDED	Meta->Math market-profile parity gate; consumer (Meta) retired; Math tests/test_terminan_math_parity.py covers current consumer
+scripts/check_no_private_key_material.py	PORT	unified-system scripts/check_no_private_key_material.py (originated as F2 unified-system#156; generic release hygiene gate, no receiver equivalent: grep PEM/suffix scanners in UNI/Grid/Terminan/Math main+review = none). IMPLEMENTED
+scripts/check_pr20_adversarial_mutations.py	EXPERIMENT_SUPERSEDED	PR20 commissioning mutation harness (Meta-only)
+scripts/check_process_identity_mutations.py	EXPERIMENT_SUPERSEDED	mutations for commissioning/process_identity.py (covered by UNI)
+scripts/check_public_junit.py	EXPERIMENT_SUPERSEDED	Meta public-CI JUnit privacy profile; UNI has its own: unified-system:cf501d90:scripts/ci_unittest.py (public diagnostics redaction)
+scripts/check_ui_e2e_acceptance.py	EXPERIMENT_SUPERSEDED	only on audit/pr60-desktop-e2e-independent-20261026 (57314d9); Qt desktop E2E, not on content head
+scripts/ci_platform_coverage.py	EXPERIMENT_SUPERSEDED	Meta pytest collection routing for Meta CI
+scripts/ci_skip_policy.py	EXPERIMENT_SUPERSEDED	Meta CI skip identity policy
+scripts/frozen_pr39_oracle.py	EXPERIMENT_SUPERSEDED	frozen PR39 oracle bytes, review evidence
+scripts/g0_access_review.py	EXPERIMENT_SUPERSEDED	Meta ADMINIT G0 access review; UNI security: unified_system/installer_security.py, lab_capsule_acl.py, lab_privileges.py
+scripts/g0_preflight_contract.py	EXPERIMENT_SUPERSEDED	Meta G0 offline record review; UNI adminit_acceptance.py
+scripts/g0_windows_access.py	OWNER_DECISION	Windows ctypes AccessCheck adapter (token/ACL read); UNI has ACL handling (lab_capsule_acl.py, lab_privileges.py) but no AccessCheck-of-current-token equivalent; Windows-only, only consumer was Meta G0 -> owner decides drop vs port to UNI
+scripts/integration_synthetic_boundary.py	EXPERIMENT_SUPERSEDED	Meta test-suite tripwires
+scripts/local_smoke.py	EXPERIMENT_SUPERSEDED	S0 import smoke of Meta package
+scripts/platform_coverage.py	EXPERIMENT_SUPERSEDED	Meta CI Linux/Windows coverage receipts; UNI windows_qualification.py review_matrix
+scripts/project_public_ci_evidence.py	EXPERIMENT_SUPERSEDED	Meta public CI evidence projection
+scripts/project_synthetic_artifacts.py	EXPERIMENT_SUPERSEDED	Meta synthetic JUnit projection
+scripts/public_bybit_e2e_probe.py	EXPERIMENT_SUPERSEDED	opt-in probe of Meta orderbook stream against live Bybit; Grid orderbook_stream owner; live network probes not to be ported into tests
+scripts/s1_fixture_diagnostics.py	EXPERIMENT_SUPERSEDED	S1 test-copy progress diagnostics (Meta commissioning)
+scripts/s1_precheck.py	EXPERIMENT_SUPERSEDED	Meta S1 precheck worker; UNI package_preflight.py / adminit_acceptance.py
+scripts/synthetic_boundary.py	EXPERIMENT_SUPERSEDED	Meta test tripwires (not OS sandbox)
+scripts/verify_ci_audit_artifact_contents.py	EXPERIMENT_SUPERSEDED	Meta CI-audit artifact gate
+src/meta_analyse/archive_db_import.py	COVERED	bybit-cluster-grid:d69b4f9d:market_data/archive_import.py:ArchiveImporter + bybit_archive_audit.audit_trade_gzip + trade_archive.verify_archive (verified archive import, receipt/sha bound)
+src/meta_analyse/backfill.py	COVERED	bybit-cluster-grid:d69b4f9d:market_data/market_backfill.py:seed_backfill/claim_backfill/backfill_symbol + history_progress.coverage (explicit coverage, no claimed absent bars)
+src/meta_analyse/collector.py	COVERED	bybit-cluster-grid:d69b4f9d:market_data/collector.py:PublicTradeCollector + unified_system collector_entry (orchestration)
+src/meta_analyse/exchange.py	COVERED	bybit-cluster-grid:d69b4f9d:market_data/bybit.py:linear_symbols/fetch_linear_tickers (overview/top volatile) + market_backfill.fetch_kline_page (candle pagination)
+src/meta_analyse/grid_history_adapter.py	COVERED	compute: math:review/r41-math-absorption(b7883cb):python/market_math.py:untouched_decimal_levels ("Meta core.untouched_levels numeric equivalence"); Grid v1.1 payload: Grid market_data/history_export_v11.py. Wrapper was Meta-internal bridge
+src/meta_analyse/headless_service.py	EXPERIMENT_SUPERSEDED	private loopback transport for Meta's causal history adapter (Meta-only); history served by Grid market_data/terminan_gateway.py, process mgmt by UNI unified_system/runtime_cli.py/runtime_process.py
+src/meta_analyse/history_checkpoint.py	COVERED	bybit-cluster-grid:d69b4f9d:market_data/history_progress.py (verified-interval coverage) + market_backfill_state (grid/migrations.py) + grid/pilot_checkpoint.py:PilotCheckpoint
+src/meta_analyse/instruments.py	COVERED	bybit-cluster-grid:d69b4f9d:market_data/bybit.py:linear_symbols (tick_size exact decimal, launch_time)
+src/meta_analyse/market_collector.py	COVERED	bybit-cluster-grid:d69b4f9d:market_data/orderbook_stream.py:OrderBookStream + market_backfill.fetch_open_interest_page; main:grid/derivatives_backfill.py (OI history)
+src/meta_analyse/market_store.py	COVERED	Grid grid/migrations.py orderbook_snapshots (+open_interest column), main:grid/derivatives_backfill.py derivatives_metrics
+src/meta_analyse/offline_paper_delivery.py	OWNER_DECISION	NON_GIT custody: one-shot delivery of persisted Meta paper fixture to Terminan offline journal; belongs to F non-Git inventory/restore
+src/meta_analyse/ohlcv_research_adapter.py	COVERED	compute: math:review/r41-math-absorption:python/market_math.py:untouched_decimal_levels, candle_ohlcv_valid; math_paper/market_structure.py
+src/meta_analyse/open_interest.py	COVERED	bybit-cluster-grid:d69b4f9d:market_data/market_backfill.py:fetch_open_interest_page (/v5/market/open-interest); main:grid/derivatives_backfill.py
+src/meta_analyse/orderflow_archive_reader.py	COVERED	legacy per-trade shape shim for Meta Order Flow UI; receiving contract is aggregate: Grid market_data/sqlite_history.py:iter_public_trade_aggregates + footprint_1m; consumer Terminan terminan/orderflow_view.py:make_rows (buckets). Per-trade replay API not exposed by Grid (by design)
+src/meta_analyse/pg_authorized_connection.py	COVERED	unified-system:cf501d90:unified_system/service_postgres.py:PostgresOwnership/read_postgres_ownership + validate_sql (connect only to attested owned cluster)
+src/meta_analyse/pg_checkpoint_witness.py	EXPERIMENT_SUPERSEDED	LSN witness over Meta-private orderbook rows; Meta store retired; Grid durability via segment_wal/storage_health safe_checkpoint
+src/meta_analyse/pg_cluster_attestation.py	COVERED	unified-system:cf501d90:unified_system/service_postgres.py:validate_sql (PG18 version_num, system_identifier, role flags) + probe at L696/L726
+src/meta_analyse/pg_cluster_plan.py	COVERED	unified-system:cf501d90:unified_system/service_postgres.py:postgres_plan/check_plan
+src/meta_analyse/pipeline.py	COVERED	bybit-cluster-grid:d69b4f9d:market_data/collector.py + raw_capture.RawCaptureRecorder + write_queue/segment_wal (durable raw ingestion)
+src/meta_analyse/raw_store.py	COVERED	bybit-cluster-grid:d69b4f9d:market_data/capture_store.py:CaptureStore + raw_capture.encode_observation (append-only, idempotent)
+src/meta_analyse/raw_trades.py	COVERED	bybit-cluster-grid:d69b4f9d:market_data/public_trades.py:parse_trades/Trade + collector.public_connection
+src/meta_analyse/retirement_receipt.py	OWNER_DECISION	NON_GIT custody: read-only receipts of retired Meta PG state + paper_fills transfer to Terminan ledger; needed once per existing install (see meta_analyse schema note)
+src/meta_analyse/storage.py	COVERED	Grid market_data/schema.sql candles_1m + grid/migrations.py; profiles->Math market_profile_math.py; level_map->Terminan terminan/levels.py; paper_fills->retirement_receipt (OWNER_DECISION)
+src/meta_analyse/storage_migrations.py	COVERED	Grid grid/migrations.py trade_archive_backfill/trade_archive_discovery + market_data/trade_archive.py, archive_import.py

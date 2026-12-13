@@ -1,0 +1,65 @@
+path	verdict	evidence
+contracts/agent7-financial-boundary/adapter.py	EXPERIMENT_SUPERSEDED	agent7/financial-calculation-boundary-20261107 qualification adapter, never on strattester main; financial calculation boundary now owned by Math (market_math public API consumed by Grid market_data/numeric_dto.py)
+docs/gateway/research/persistence/qualification47/qualify.py	EXPERIMENT_SUPERSEDED	agent7/gateway-canonical-owned-copy-20261111 one-off CLOSE47 qualification evidence script (layout/junit/control-log checks); not product code; UNI owns qualification tooling (tools/ci/qualify_preparation_integrity.py)
+integration_tests/frozen_research_fixtures.py	EXPERIMENT_SUPERSEDED	claude/f2-deps-strattester-20261125 test-fixture helper (legacy/current backup) for donor research tests only; no product capability
+market_data/capture_read_model.py	EXPERIMENT_SUPERSEDED	single branch codex/market-data-capture-readmodel-20261120; NOT carried into the later consolidated line (absent on claude/f2-deps-strattester-20261125 and Grid claude/b1-market-data-relocation-20261125); Grid reads capture via market_data/capture_store.py + raw_capture.decode_observation
+market_data/gateway_query.py	OWNER_DECISION	v1.2 gateway query contract: coordination/gateway-runtime-ownership.v1.json status ISOLATED_DEVELOPMENT_ONLY_NOT_RUNTIME_APPROVED; needs Math market_math.query_minute_grid_ms/candle_ohlcv_turnover_valid (absent on Math main); Grid R41 absorbed the reviewed set (codex/market-data-reviewed-ci-compat-20261120, 42/42 blobs identical) without it; adopting v1.2 would replace Grid's accepted terminan_gateway/history_export contract
+market_data/history_export_v12.py	OWNER_DECISION	v1.2 (turnover-bearing) export; scratchpad a55/R55.md: GO scoped review only, NO_GO consumer/receipt/installed; depends on history_contract.py + modified history_export (_candle) not in Grid; same reason as gateway_query
+market_data/history_planning.py	PORT Grid market_data/history_planning.py	ported verbatim (blob 23ba5997, identical on 7 donor refs and Grid claude/b1-market-data-relocation-20261125); Grid successor of strattester readiness.requirements_for_instrument/history_planner; Math window via market_math.history_window_ms; tests/test_market_history_planning.py (28)
+market_data/history_range_audit.py	COVERED	bybit-cluster-grid:claude/grid-donor-free-20261212(d69b4f9d):market_data/history_audit.py:classify_history (same 4 range decisions; donor's stricter labels BOUNDARIES_PRESENT vs COMPLETE_HISTORY noted, no second implementation added)
+market_data/history_snapshot_v12.py	OWNER_DECISION	v1.2 multipin snapshots; Grid has v1.1 plan_multipin/read_multipin_rollup/rollup_snapshot/select_snapshot in market_data/history_snapshot.py; v1.2 NO_GO for persisted/consumer per a55/R55.md; same reason as gateway_query
+market_data/numeric_dto.py	OWNER_DECISION	only amount_total missing; used solely by v1.2 turnover path (history_snapshot v1.2 branch); Grid numeric_dto volume_total/volume_delta present; part of v1.2 decision
+market_data/observation_materializer.py	OWNER_DECISION	v1.2 raw->minute materializer; needs provenance.minute_record_v12 + history_contract (not in Grid); unaccepted v1.2 chain
+market_data/provenance.py	OWNER_DECISION	only minute_record_v12 missing; consumer is observation_materializer (v1.2 chain); Grid market_data/provenance.py v1.1 present
+native/windows/probes/owned_adversary.py	EXPERIMENT_SUPERSEDED	engineering/native-sandbox-cycle (1 ref) sandbox adversary probe; UNI has unified_system/gateway_native_negative.py + lab_capsule_acl.py for native negative checks
+strattester/alphafold_artifact_verify.py	EXPERIMENT_SUPERSEDED	agent7 branches only, never main; immutable artifact SHA verification covered by Grid market_data/archive_import.py (blob size/hash drift) and grid/update_manager.py verify_package
+strattester/alphafold_data_sync.py	EXPERIMENT_SUPERSEDED	agent7 only; docstring 'experimental'; read-only point-in-time SQLite adapter superseded by Grid market_data/history_snapshot.py select_snapshot (pinned PIT reads) + grid/legacy_working_copy.py read-only open
+strattester/alphafold_export_receipt.py	EXPERIMENT_SUPERSEDED	agent7 only; export receipt verification superseded by Grid market_data/history_snapshot.py catalog pins + provenance digest
+strattester/alphafold_revisions.py	EXPERIMENT_SUPERSEDED	agent7 only; ambiguous revision rejection superseded by Grid history_snapshot MULTIPIN_IDENTITY/CONTINUITY refusals
+strattester/alphafold_series_integrity.py	EXPERIMENT_SUPERSEDED	agent7 only; regular-series validation superseded by Grid history_snapshot continuity checks and market_data/coverage.py
+strattester/alphafold_snapshot_contract.py	EXPERIMENT_SUPERSEDED	agent7 only; cross-source manifest superseded by Grid history_snapshot plan_multipin catalog lineage
+strattester/alphafold_verified_bars.py	EXPERIMENT_SUPERSEDED	agent7 only; docstring 'Strict experimental composition ... Not a Grid schema adapter'
+strattester/bootstrap.py	COVERED	bybit-cluster-grid:main:grid/bootstrap_runtime.py + unified-system:cf501d90:unified_system/service_bootstrap.py
+strattester/config.py	COVERED	bybit-cluster-grid:main:grid/config.py (AppConfig role); strattester app config retired with app
+strattester/connectivity.py	COVERED	Bybit check: Grid grid/bybit.py + market_data/bybit.py; Telegram check: Grid grid/telegram_health_notifications.py; UNI unified_system/network_probe_transport.py
+strattester/deploy/healthcheck.py	COVERED	unified-system:cf501d90:unified_system/runtime_process.py (loopback health, stale release health fail-closed)
+strattester/deploy/releases.py	COVERED	bybit-cluster-grid:main:grid/update_manager.py install_release/stage_unified_release/pending_version
+strattester/deploy/updater.py	COVERED	bybit-cluster-grid:main:grid/update_manager.py switch_current/mark_pending/rollback + UNI unified_system/installation_transaction.py
+strattester/doctor.py	COVERED	bybit-cluster-grid:main:grid/preflight.py run_preflight, grid/start_readiness.py; UNI unified_system/package_preflight.py
+strattester/grid_bridge.py	EXPERIMENT_SUPERSEDED	feat/research-e2e-cli (1 ref); research->Grid manifest superseded by Grid market_data/research_handoff.py and grid/research_handoff.py
+strattester/marketdata/bybit_client.py	COVERED	Grid d69b4f9d market_data/market_backfill.py (kline, mark-price-kline, index-price-kline, premium-index-price-kline, /v5/market/funding/history, open interest, long-short ratio pages) + grid/bybit.py instruments-info; fetch_current_funding_intervals exists only on dev/lifecycle-cadence-hardening (unmerged) and Grid captures fundingIntervalHour per ticker (market_data/ticker_acquisition.py)
+strattester/marketdata/discovery.py	COVERED	Grid grid/legacy_preflight.py preflight + grid/legacy_working_copy.py create_working_copy (read-only open, backup, quick_check) + grid/legacy_bootstrap_import.py import_handoff (adoption)
+strattester/marketdata/download_smoke.py	COVERED	Grid market_data/market_backfill.py page validation + grid/preflight.py; smoke is app-specific
+strattester/marketdata/errors.py	EXPERIMENT_SUPERSEDED	exists only on dev/lifecycle-cadence-hardening (Oct 8 branch on top of main 4354a60, never merged); Grid uses its own ValueError/RuntimeError codes
+strattester/marketdata/history_planner.py	COVERED	by PORT market_data/history_planning.py (donor successor; 'Original planning roles' docstring)
+strattester/marketdata/instruments.py	COVERED	Grid grid/instrument_lifecycle.py ensure_instrument_schema/reconcile_instruments/check_universe_snapshot/purge_retired
+strattester/marketdata/integrity.py	COVERED	Grid market_data/storage_health.py quick_check (read-only) (ported d69b4f9d)
+strattester/marketdata/readiness.py	COVERED	Grid market_data/history_planning.py (ported here) + market_data/coverage.py + market_data/datasets.py supports_historical + market_backfill launch-bound backfill
+strattester/marketdata/shard_manifest.py	EXPERIMENT_SUPERSEDED	per-symbol SQLite sharding replaced by Grid Postgres + immutable SQLite snapshots (market_data/sqlite_history.py, history_snapshot.py)
+strattester/marketdata/shard_migrator.py	EXPERIMENT_SUPERSEDED	same as shard_manifest
+strattester/marketdata/sharded_store.py	EXPERIMENT_SUPERSEDED	same as shard_manifest
+strattester/marketdata/sqlite_store.py	COVERED	Grid market_data/sqlite_history.py + bybit-cluster-grid:main:grid/backtest/market_store.py
+strattester/marketdata/store_factory.py	COVERED	bybit-cluster-grid:main:grid/backtest/market_store.py + Grid storage.py (Postgres pool)
+strattester/marketdata/sync_engine.py	COVERED	Grid market_data/market_backfill.py + grid/market_backfill.py cursor-paged backfill; funding drift alerts (check_current_funding_intervals/read_funding_drift_alerts) exist only on unmerged dev/lifecycle-cadence-hardening and guard strattester's verified-schedule model; Grid stores actual funding event timestamps and per-observation funding_interval_hour, no schedule assumption
+strattester/marketdata/timeframes.py	EXPERIMENT_SUPERSEDED	only dev/lifecycle-cadence-hardening; grid alignment now Math market_math.history_window_ms (used by ported history_planning)
+strattester/marketdata/universe_sync.py	COVERED	Grid grid/instrument_lifecycle.py check_universe_snapshot (ported d69b4f9d)
+strattester/owned_results_service.py	EXPERIMENT_SUPERSEDED	agent7 only; loopback results transport superseded by Grid market_data/terminan_gateway.py + UNI unified_system/control_api_readonly.py
+strattester/preflight.py	COVERED	Grid grid/preflight.py run_preflight; UNI unified_system/package_preflight.py
+strattester/readonly_api.py	EXPERIMENT_SUPERSEDED	agent7 only (opt-in WSGI, discloses no data); superseded by UNI unified_system/status_api.py + control_api_readonly.py
+strattester/remote/tailscale.py	COVERED	UNI cf501d90 scripts/network_readonly_probe.ps1 (Get-Service Tailscale) + installer_security.py REQUIRED tailscale; Grid grid/tailscale_provisioning.py
+strattester/research_cli.py	EXPERIMENT_SUPERSEDED	agent7 only research command surface; research CLI owned by Grid main grid/backtest/__main__.py / Math
+strattester/runtime/background_migration.py	EXPERIMENT_SUPERSEDED	drives shard migration (sharding superseded)
+strattester/runtime/bootstrap_completion.py	COVERED	Grid main grid/backtest/runtime/lifecycle.py + grid/cold_start.py; UNI sequence_plan.py
+strattester/runtime/commissioning.py	COVERED	unified-system:cf501d90:unified_system/sequence_plan.py STAGES dependency gates + lifecycle.py durable records + physical_acceptance.py
+strattester/runtime/control_status.py	COVERED	UNI unified_system/status_api.py; Grid grid/ha_status.py, fleet_health.py
+strattester/runtime/grid_handoff.py	COVERED	Grid grid/legacy_bootstrap_import.py import_handoff (consumer); producer moot after donor absorption
+strattester/runtime/phase_manifest.py	COVERED	UNI unified_system/sequence_plan.py + lifecycle.py
+strattester/runtime/service_intent.py	COVERED	Grid grid/fleet_control.py (global/local intent, STOP snapshots) + UNI service_actuator.py
+strattester/runtime/service_manager.py	COVERED	unified-system:cf501d90:unified_system/service_actuator.py WindowsServiceActuator (SCM/NSSM) + service_activation.py publish/revoke
+strattester/service_guardian.py	COVERED	UNI unified_system/node_supervisor_v2.py + runtime_process.py
+strattester/smoke.py	COVERED	UNI tools/physical_dev/ls5_smoke.py; Grid grid/preflight.py
+strattester/telegram/commands.py	COVERED	Grid grid/telegram_bot.py _pending_confirms /confirm CODE (120s expiry, single use pop)
+strattester/telegram/controller.py	COVERED	Grid grid/telegram_bot.py handle_command + allowed() authorization
+strattester/telegram/poller.py	COVERED	Grid grid/telegram_bot.py _tg_api polling + grid/telegram_idempotency.py
+strattester/terminan_gateway.py	COVERED	Grid market_data/terminan_gateway.py (read gateway for Terminan)
+strattester/terminan_trade_journal.py	EXPERIMENT_SUPERSEDED	audit/finite-trade-pnl-20261017-0742 branches only; simulation trade results persisted by Grid main grid/backtest/research/journal.py + result_persistence.py
