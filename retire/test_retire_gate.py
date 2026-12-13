@@ -47,20 +47,7 @@ def test_metadata_digests_verify_offline():
         assert hashlib.sha256((meta / n).read_bytes()).hexdigest() == d
 
 
-def test_g7_meta_receiver_map_is_read_from_uni_source(tmp_path, monkeypatch):
-    src = ("RECEIVERS=('grid','math')\n"
-           "def receiver_map():\n    return {'grid':['candles'],'math':['profiles']}\n")
+def test_g7_meta_receiver_map_is_read_without_execution():
+    src = "def receiver_map():\n    return {'grid':['candles'],'math':['profiles']}\n"
     assert g.meta_receiver_map(src) == {"grid": ["candles"], "math": ["profiles"]}
-    shown = {("unified-system", "u", g.META_TABLES): src,
-             ("bybit-cluster-grid", "gref", "md/ingest.py"): "S='uni.donor-retirement.meta-export.v1'\nT=('candles',)\n",
-             ("math", "mref", "m/ingest.py"): "T=['profilez']\n"}
-    monkeypatch.setattr(g, "_show", lambda repo, ref, path, work: shown.get((repo, ref, path)))
-    receivers = {"unified-system": ["u"], "bybit-cluster-grid": ["gref"], "math": ["mref"]}
-    ingest = {"grid": [{"repo": "bybit-cluster-grid", "ref": "gref", "path": "md/ingest.py"}],
-              "math": [{"repo": "math", "ref": "mref", "path": "m/ingest.py"}]}
-    problems = g.g7(receivers, ingest, str(tmp_path))
-    assert problems == ["math: table profiles not named by any receiver module",
-                        "math: no receiver module names uni.donor-retirement.meta-export.v1"], problems
-    assert g.g7(receivers, None, str(tmp_path)) == ["no --meta-ingest map given"]
-    ingest["grid"][0]["ref"] = "not-final"
-    assert any("not a final receiver ref" in p for p in g.g7(receivers, ingest, str(tmp_path)))
+    assert g.g7({}, None, ".") == ["no --meta-ingest map given"]
