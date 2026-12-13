@@ -1,4 +1,4 @@
-{"bybit-cluster-grid": ["claude/grid-donor-retire-20261213"],
- "math": ["claude/math-donor-integration-20261213"],
- "Terminan": ["claude/terminan-donor-links-20261213"],
- "unified-system": ["claude/uni-donor-final-20261213"]}
+{"bybit-cluster-grid": ["claude/grid-meta-ingest-20261213"],
+ "math": ["claude/math-donor-final-20261213"],
+ "Terminan": ["claude/terminan-meta-ingest-20261213"],
+ "unified-system": ["claude/uni-ls5-4mod-20261213"]}

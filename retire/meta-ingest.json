@@ -1,0 +1,4 @@
+{"grid": [{"repo": "bybit-cluster-grid", "ref": "claude/grid-meta-ingest-20261213", "path": "market_data/meta_bundle_ingest.py"}],
+ "math": [{"repo": "math", "ref": "claude/math-donor-final-20261213", "path": "python/math_research/meta_profiles_ingest.py"}],
+ "terminan": [{"repo": "Terminan", "ref": "claude/terminan-meta-ingest-20261213", "path": "terminan/meta_levels_import.py"},
+              {"repo": "Terminan", "ref": "claude/terminan-meta-ingest-20261213", "path": "terminan/paper_ledger.py"}]}

@@ -14,6 +14,8 @@ Checks:
   G4 triage        every triage row has a terminal verdict or a decision id from DECISIONS.md
   G5 shared SHAs   UNI CI SHAs of strattester-era commits are reachable in Grid
   G6 settings      owner confirmed donor Actions secrets/variables/webhooks/environments (manual)
+  G7 meta receivers every Meta table in UNI meta_tables (D6) has a receiver module on its owner's ref
+                   that names the table and the export schema (--meta-ingest meta-ingest.json)
 """
 import argparse, csv, hashlib, json, re, subprocess, sys, tempfile
 from pathlib import Path
@@ -153,18 +155,78 @@ def g5(receivers, workdir):
     return problems
 
 
+META_SCHEMA = "uni.donor-retirement.meta-export.v1"
+META_TABLES = "unified_system/donor_retirement/meta_tables.py"
+
+
+def _show(repo, ref, path, workdir):
+    bare = Path(workdir) / f"{repo}.git"
+    if not bare.exists():
+        run("git", "init", "-q", "--bare", str(bare))
+    run("git", "-C", str(bare), "fetch", "-q", "--depth=1", f"https://github.com/{OWNER}/{repo}", f"+refs/heads/{ref}:refs/m/{ref}")
+    try:
+        return run("git", "-C", str(bare), "show", f"refs/m/{ref}:{path}")
+    except subprocess.CalledProcessError:
+        return None
+
+
+def meta_receiver_map(source):
+    """{receiver: [table, ...]} from UNI meta_tables.py, loaded in a fresh isolated interpreter."""
+    code = ("import importlib.util,json,sys;s=importlib.util.spec_from_file_location('mt',sys.argv[1]);"
+            "m=importlib.util.module_from_spec(s);sys.modules['mt']=m;s.loader.exec_module(m);print(json.dumps(m.receiver_map()))")
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / "meta_tables.py"
+        path.write_text(source)
+        return json.loads(run(sys.executable, "-I", "-c", code, str(path)))
+
+
+def g7(receivers, meta_ingest, workdir):
+    """meta_ingest: {receiver: [{"repo", "ref", "path"}, ...]}; paper_fills may be served by a separate module."""
+    if meta_ingest is None:
+        return ["no --meta-ingest map given"]
+    problems = []
+    uni_ref = receivers["unified-system"][0]
+    source = _show("unified-system", uni_ref, META_TABLES, workdir)
+    if source is None:
+        return [f"unified-system@{uni_ref}: {META_TABLES} missing"]
+    for receiver, tables in meta_receiver_map(source).items():
+        modules = meta_ingest.get(receiver) or []
+        if not modules:
+            problems.append(f"{receiver}: no receiver module listed")
+            continue
+        texts = []
+        for item in modules:
+            if item["ref"] not in receivers.get(item["repo"], []):
+                problems.append(f"{receiver}: {item['repo']}@{item['ref']} is not a final receiver ref")
+            text = _show(item["repo"], item["ref"], item["path"], workdir)
+            if text is None:
+                problems.append(f"{receiver}: {item['repo']}@{item['ref']}:{item['path']} missing")
+            else:
+                texts.append(text)
+        joined = "\n".join(texts)
+        for table in tables:
+            if not re.search(r"[\"']" + re.escape(table) + r"[\"']", joined):
+                problems.append(f"{receiver}: table {table} not named by any receiver module")
+        if texts and not any(META_SCHEMA in t for t in texts):
+            problems.append(f"{receiver}: no receiver module names {META_SCHEMA}")
+    return problems
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--archive", default=".")
     ap.add_argument("--receivers", required=True)
     ap.add_argument("--settings-checked", action="store_true")
+    ap.add_argument("--meta-ingest")
     a = ap.parse_args()
     receivers = json.loads(Path(a.receivers).read_text())
+    meta_ingest = json.loads(Path(a.meta_ingest).read_text()) if a.meta_ingest else None
     with tempfile.TemporaryDirectory() as work:
         result = {"G1_git_custody": g1(a.archive), "G2_metadata": g2(a.archive),
                   "G3_receiver_dependencies": g3(receivers, work), "G4_triage": g4(a.archive),
                   "G5_shared_shas": g5(receivers, work),
-                  "G6_settings": [] if a.settings_checked else ["owner has not confirmed donor Settings (secrets/vars/webhooks/environments)"]}
+                  "G6_settings": [] if a.settings_checked else ["owner has not confirmed donor Settings (secrets/vars/webhooks/environments)"],
+                  "G7_meta_receivers": g7(receivers, meta_ingest, work)}
     verdict = "GO" if not any(result.values()) else "NO_GO"
     print(json.dumps({"verdict": verdict, "checks": {k: {"ok": not v, "problems": v[:50], "count": len(v)} for k, v in result.items()}}, indent=1))
     return 0 if verdict == "GO" else 1

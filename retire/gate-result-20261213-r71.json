@@ -1,0 +1,42 @@
+{
+ "verdict": "NO_GO",
+ "checks": {
+  "G1_git_custody": {
+   "ok": true,
+   "problems": [],
+   "count": 0
+  },
+  "G2_metadata": {
+   "ok": true,
+   "problems": [],
+   "count": 0
+  },
+  "G3_receiver_dependencies": {
+   "ok": true,
+   "problems": [],
+   "count": 0
+  },
+  "G4_triage": {
+   "ok": true,
+   "problems": [],
+   "count": 0
+  },
+  "G5_shared_shas": {
+   "ok": true,
+   "problems": [],
+   "count": 0
+  },
+  "G6_settings": {
+   "ok": false,
+   "problems": [
+    "owner has not confirmed donor Settings (secrets/vars/webhooks/environments)"
+   ],
+   "count": 1
+  },
+  "G7_meta_receivers": {
+   "ok": true,
+   "problems": [],
+   "count": 0
+  }
+ }
+}
