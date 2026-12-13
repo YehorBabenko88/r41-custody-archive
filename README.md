@@ -30,3 +30,11 @@ Branches `mirror/<repo>/<heads|tags|pull>/<name>` hold an exact copy of every re
 PR refs of the four receivers stay in their own repositories. Re-archive them if a receiver is ever deleted.
 The independent mirror-clone check compared every ref against `git ls-remote` of its source: 0 missing / 0 different. Archive ref list SHA256 989c0f8d01035e8e5ea15425cda0603397cbc5fa82e3099f48328a4a2a1ad4fd.
 This is a point-in-time snapshot. Before any branch, PR or donor deletion, re-run the fetch for refs that moved later.
+
+## Donor retirement gate
+`retire/retire_gate.py --archive . --receivers retire/receivers.json [--settings-checked]` prints GO only when
+strattester and meta_analyse can be deleted: G1 all donor heads/PR refs mirrored here, G2 GitHub metadata export
+(`github-metadata/`) complete and intact, G3 no receiver dependency on a donor (workflows, manifests, locks,
+coordination rosters; historical evidence excluded), G4 every triage row terminal or mapped to a decision in
+`retire/DECISIONS.md` via `retire/decision-map.tsv`, G5 Grid SHAs pinned by UNI CI fetchable, G6 owner checked
+donor Settings. Read-only; it never deletes. `receivers.json` must name the refs that become the receiving main lines.
