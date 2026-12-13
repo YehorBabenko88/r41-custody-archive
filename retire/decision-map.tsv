@@ -40,3 +40,6 @@ triage-meta.tsv	src/meta_analyse/offline_paper_delivery.py	D6
 triage-meta.tsv	src/meta_analyse/retirement_receipt.py	D6
 triage-codex-refined.tsv	research/alphafold_training/authenticated_funding.py	D4
 triage-codex-refined.tsv	research/alphafold_training/funding_coverage_manifest.py	D4
+triage-codex-refined.tsv	research/alphafold_training/funding_event_oracle.py	D11
+triage-codex-refined.tsv	research/alphafold_training/funding_schedule_oracle.py	D11
+triage-codex-refined.tsv	tools/ls5_history/research_adapter_contract.py	D11

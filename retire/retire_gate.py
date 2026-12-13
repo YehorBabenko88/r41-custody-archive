@@ -543,7 +543,11 @@ def main():
                   "G7_meta_source_coverage": g7(receivers, meta_ingest, work),
                   "G8_meta_preservation_restore": g8(receivers, a.meta_preservation, a.meta_preservation_sha256, a.meta_source_commit, work)}
     verdict = "GO" if not any(result.values()) else "NO_GO"
-    print(json.dumps({"verdict": verdict, "checks": {k: {"ok": not v, "problems": v[:50], "count": len(v)} for k, v in result.items()}}, indent=1))
+    # D12: repository deletion does not touch installed databases; G8 gates source-DB retirement.
+    repo_checks = [k for k in result if not k.startswith("G8_")]
+    scoped = {"donor_repository_deletion": "GO" if not any(result[k] for k in repo_checks) else "NO_GO",
+              "meta_source_database_retirement": verdict}
+    print(json.dumps({"verdict": verdict, "scoped_verdicts": scoped, "checks": {k: {"ok": not v, "problems": v[:50], "count": len(v)} for k, v in result.items()}}, indent=1))
     return 0 if verdict == "GO" else 1
 
 

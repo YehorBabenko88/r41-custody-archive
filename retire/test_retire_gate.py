@@ -51,3 +51,10 @@ def test_g7_meta_receiver_map_is_read_without_execution():
     src = "def receiver_map():\n    return {'grid':['candles'],'math':['profiles']}\n"
     assert g.meta_receiver_map(src) == {"grid": ["candles"], "math": ["profiles"]}
     assert g.g7({}, None, ".") == ["no --meta-ingest map given"]
+
+
+def test_d11_d12_recorded_and_scoped_verdict_excludes_only_g8():
+    text = (ROOT / "retire" / "DECISIONS.md").read_text()
+    assert "| D11 |" in text and "| D12 |" in text
+    src = (ROOT / "retire" / "retire_gate.py").read_text()
+    assert 'repo_checks = [k for k in result if not k.startswith("G8_")]' in src
