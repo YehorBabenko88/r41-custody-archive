@@ -20,7 +20,7 @@ def test_dependency_path_filter():
         assert g.DEPENDENCY_PATHS.match(p), p
     for p in ("README.md", "grid/provenance.py", "docs/x.json"):
         assert not g.DEPENDENCY_PATHS.match(p), p
-    for p in ("release/evidence/a/b.json", "acceptance/20261106/x.json", "integration/windows-candidate/input-provenance.json"):
+    for p in ("release/evidence/a/b.json", "acceptance/20261106/x.json", "integration/windows-candidate/input-provenance.json", "coordination/repository-audit.json"):
         assert g.HISTORICAL.match(p), p
 
 

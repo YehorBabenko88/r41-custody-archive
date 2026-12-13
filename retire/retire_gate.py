@@ -24,7 +24,7 @@ DONOR_RE = re.compile(r"YehorBabenko88/(strattester|meta_analyse)\b|(^|[\s'\"/])
 TERMINAL = ("PORT", "COVERED", "EXPERIMENT_SUPERSEDED", "SUPERSEDED", "EQUIVALENT", "PORTED",
             "ARCHIVED_NOT_ADOPTED", "RECEIVER_HELD", "verdict")
 DEPENDENCY_PATHS = re.compile(r"^(\.github/workflows/.+\.ya?ml|\.gitmodules|(.*/)?(pyproject\.toml|requirements[^/]*\.(txt|in|lock)|package\.json)|integration/[^/]+/input-provenance\.json|coordination/[^/]+\.json)$")
-HISTORICAL = re.compile(r"^(release/evidence|acceptance/2026|docs/|integration/windows-candidate/)")
+HISTORICAL = re.compile(r"^(release/evidence|acceptance/2026|docs/|integration/windows-candidate/|coordination/repository-audit\.json$)")  # dated snapshots
 
 
 def run(*cmd, cwd=None):
