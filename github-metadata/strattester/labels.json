@@ -1,0 +1,112 @@
+[
+ {
+  "archived_at": null,
+  "archived_by": null,
+  "color": "f143ab",
+  "default": true,
+  "description": "Barrier affecting people with disabilities",
+  "id": 12488677552,
+  "name": "accessibility",
+  "node_id": "LA_kwDOU2s6o88AAAAC6GIYsA",
+  "url": "https://api.github.com/repos/YehorBabenko88/strattester/labels/accessibility"
+ },
+ {
+  "archived_at": null,
+  "archived_by": null,
+  "color": "d73a4a",
+  "default": true,
+  "description": "Something isn't working",
+  "id": 12488677516,
+  "name": "bug",
+  "node_id": "LA_kwDOU2s6o88AAAAC6GIYjA",
+  "url": "https://api.github.com/repos/YehorBabenko88/strattester/labels/bug"
+ },
+ {
+  "archived_at": null,
+  "archived_by": null,
+  "color": "0075ca",
+  "default": true,
+  "description": "Improvements or additions to documentation",
+  "id": 12488677596,
+  "name": "documentation",
+  "node_id": "LA_kwDOU2s6o88AAAAC6GIY3A",
+  "url": "https://api.github.com/repos/YehorBabenko88/strattester/labels/documentation"
+ },
+ {
+  "archived_at": null,
+  "archived_by": null,
+  "color": "cfd3d7",
+  "default": true,
+  "description": "This issue or pull request already exists",
+  "id": 12488677632,
+  "name": "duplicate",
+  "node_id": "LA_kwDOU2s6o88AAAAC6GIZAA",
+  "url": "https://api.github.com/repos/YehorBabenko88/strattester/labels/duplicate"
+ },
+ {
+  "archived_at": null,
+  "archived_by": null,
+  "color": "a2eeef",
+  "default": true,
+  "description": "New feature or request",
+  "id": 12488677666,
+  "name": "enhancement",
+  "node_id": "LA_kwDOU2s6o88AAAAC6GIZIg",
+  "url": "https://api.github.com/repos/YehorBabenko88/strattester/labels/enhancement"
+ },
+ {
+  "archived_at": null,
+  "archived_by": null,
+  "color": "7057ff",
+  "default": true,
+  "description": "Good for newcomers",
+  "id": 12488677720,
+  "name": "good first issue",
+  "node_id": "LA_kwDOU2s6o88AAAAC6GIZWA",
+  "url": "https://api.github.com/repos/YehorBabenko88/strattester/labels/good%20first%20issue"
+ },
+ {
+  "archived_at": null,
+  "archived_by": null,
+  "color": "008672",
+  "default": true,
+  "description": "Extra attention is needed",
+  "id": 12488677693,
+  "name": "help wanted",
+  "node_id": "LA_kwDOU2s6o88AAAAC6GIZPQ",
+  "url": "https://api.github.com/repos/YehorBabenko88/strattester/labels/help%20wanted"
+ },
+ {
+  "archived_at": null,
+  "archived_by": null,
+  "color": "e4e669",
+  "default": true,
+  "description": "This doesn't seem right",
+  "id": 12488677754,
+  "name": "invalid",
+  "node_id": "LA_kwDOU2s6o88AAAAC6GIZeg",
+  "url": "https://api.github.com/repos/YehorBabenko88/strattester/labels/invalid"
+ },
+ {
+  "archived_at": null,
+  "archived_by": null,
+  "color": "d876e3",
+  "default": true,
+  "description": "Further information is requested",
+  "id": 12488677786,
+  "name": "question",
+  "node_id": "LA_kwDOU2s6o88AAAAC6GIZmg",
+  "url": "https://api.github.com/repos/YehorBabenko88/strattester/labels/question"
+ },
+ {
+  "archived_at": null,
+  "archived_by": null,
+  "color": "ffffff",
+  "default": true,
+  "description": "This will not be worked on",
+  "id": 12488677831,
+  "name": "wontfix",
+  "node_id": "LA_kwDOU2s6o88AAAAC6GIZxw",
+  "url": "https://api.github.com/repos/YehorBabenko88/strattester/labels/wontfix"
+ }
+]
