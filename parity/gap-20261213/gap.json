@@ -1,0 +1,7944 @@
+{
+ "strattester": [
+  {
+   "path": "strattester/marketdata/sharded_store.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 20,
+   "missing": [
+    "ShardedMarketStore",
+    "ShardedMarketStore.bind_market_category",
+    "ShardedMarketStore.close",
+    "ShardedMarketStore.coverage",
+    "ShardedMarketStore.for_symbol",
+    "ShardedMarketStore.integrity_check",
+    "ShardedMarketStore.iter_candles",
+    "ShardedMarketStore.iter_public_trade_aggregates",
+    "ShardedMarketStore.migrate_legacy_candles",
+    "ShardedMarketStore.promote_symbol",
+    "ShardedMarketStore.research_snapshot",
+    "ShardedMarketStore.shard_path",
+    "ShardedMarketStore.upsert_candles",
+    "ShardedMarketStore.upsert_funding",
+    "ShardedMarketStore.upsert_long_short_ratio",
+    "ShardedMarketStore.upsert_open_interest",
+    "ShardedMarketStore.upsert_price_klines",
+    "ShardedMarketStore.upsert_public_trade_aggregates",
+    "ShardedMarketStore.validate_range",
+    "safe_symbol"
+   ]
+  },
+  {
+   "path": "strattester/marketdata/sqlite_store.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 21,
+   "missing": [
+    "SQLiteMarketStore",
+    "SQLiteMarketStore.bind_market_category",
+    "SQLiteMarketStore.checkpoint_wal",
+    "SQLiteMarketStore.close",
+    "SQLiteMarketStore.coverage",
+    "SQLiteMarketStore.integrity_check",
+    "SQLiteMarketStore.iter_candles",
+    "SQLiteMarketStore.iter_public_trade_aggregates",
+    "SQLiteMarketStore.open",
+    "SQLiteMarketStore.open_read_only",
+    "SQLiteMarketStore.range_fingerprint",
+    "SQLiteMarketStore.research_snapshot",
+    "SQLiteMarketStore.upsert_candles",
+    "SQLiteMarketStore.upsert_funding",
+    "SQLiteMarketStore.upsert_long_short_ratio",
+    "SQLiteMarketStore.upsert_open_interest",
+    "SQLiteMarketStore.upsert_price_klines",
+    "SQLiteMarketStore.upsert_public_trade_aggregates",
+    "SQLiteMarketStore.validate_range",
+    "WriteStats"
+   ]
+  },
+  {
+   "path": "strattester/marketdata/bybit_client.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 17,
+   "missing": [
+    "BybitAccessError",
+    "BybitClient",
+    "BybitClient.fetch_current_funding_intervals",
+    "BybitClient.fetch_funding",
+    "BybitClient.fetch_index_klines",
+    "BybitClient.fetch_instruments",
+    "BybitClient.fetch_klines",
+    "BybitClient.fetch_linear_instruments",
+    "BybitClient.fetch_linear_symbols",
+    "BybitClient.fetch_long_short_ratio",
+    "BybitClient.fetch_mark_klines",
+    "BybitClient.fetch_open_interest",
+    "BybitClient.fetch_premium_klines",
+    "BybitClient.get",
+    "BybitResponseError",
+    "RetryPolicy",
+    "RetryableBybitError"
+   ]
+  },
+  {
+   "path": "strattester/research/paper_account.py",
+   "refs": 11,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 17,
+   "missing": [
+    "AccountBlocked",
+    "AccountOwnership",
+    "PaperAccount",
+    "PaperAccount.close_trade",
+    "PaperAccount.create",
+    "PaperAccount.execution_policy",
+    "PaperAccount.mark_uncertain",
+    "PaperAccount.open",
+    "PaperAccount.reconcile",
+    "PaperAccount.record_decision",
+    "PaperAccount.record_entry",
+    "PaperAccount.record_exit_decision",
+    "PaperAccount.reserve",
+    "PaperAccount.snapshot",
+    "PaperAccount.verified_paper_snapshot",
+    "closed_errors"
+   ]
+  },
+  {
+   "path": "strattester/persistence/data_first_store.py",
+   "refs": 22,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 16,
+   "missing": [
+    "DataFirstStateStore",
+    "DataFirstStateStore.claim",
+    "DataFirstStateStore.connection",
+    "DataFirstStateStore.decode",
+    "DataFirstStateStore.events",
+    "DataFirstStateStore.get",
+    "DataFirstStateStore.instruments",
+    "DataFirstStateStore.jobs",
+    "DataFirstStateStore.metadata",
+    "DataFirstStateStore.plan",
+    "DataFirstStateStore.register_history",
+    "DataFirstStateStore.renew",
+    "DataFirstStateStore.snapshot",
+    "DataFirstStateStore.transition"
+   ]
+  },
+  {
+   "path": "strattester/marketdata/instruments.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 12,
+   "missing": [
+    "InstrumentRecord",
+    "InstrumentRegistry",
+    "InstrumentRegistry.active_symbols",
+    "InstrumentRegistry.close",
+    "InstrumentRegistry.eligible_at",
+    "InstrumentRegistry.get",
+    "InstrumentRegistry.intervals",
+    "InstrumentRegistry.open",
+    "InstrumentRegistry.reconcile",
+    "InstrumentRegistry.reconcile_lifecycle",
+    "InstrumentRegistry.set_status",
+    "InstrumentStatus"
+   ]
+  },
+  {
+   "path": "strattester/owned_results_service.py",
+   "refs": 11,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 14,
+   "missing": [
+    "OwnedResultsApp",
+    "OwnedResultsApp.ready",
+    "PrivateHandler",
+    "PrivateHandler.get_environ",
+    "PrivateHandler.handle",
+    "PrivateHandler.log_message",
+    "PrivateHandler.setup",
+    "PrivateServer",
+    "check_source",
+    "make_server",
+    "terminate_windows_tree",
+    "verify_source_bounded"
+   ]
+  },
+  {
+   "path": "docs/gateway/research/persistence/qualification47/qualify.py",
+   "refs": 3,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111",
+    "agent7/projection-recovery-hosted47-20261110"
+   ],
+   "pub": 20,
+   "missing": [
+    "admit_child_paths",
+    "checked_files",
+    "control_log_facts",
+    "controls",
+    "installed_files",
+    "junit_facts",
+    "layout",
+    "read_json",
+    "require_controls",
+    "source_preflight",
+    "write_new"
+   ]
+  },
+  {
+   "path": "research/mwi_offline/mwi_offline/evaluation.py",
+   "refs": 3,
+   "onmain": false,
+   "ex_refs": [
+    "codex/mwi-cross-repository-stage3-20261112",
+    "codex/mwi-engine-stage2-20261112",
+    "codex/mwi-offline-research-20261112"
+   ],
+   "pub": 12,
+   "missing": [
+    "block_permute",
+    "calibrated",
+    "compare",
+    "fit",
+    "metrics",
+    "paired_block_interval",
+    "permute_edge_summaries",
+    "probabilities",
+    "run_evaluation",
+    "softmax",
+    "split_at"
+   ]
+  },
+  {
+   "path": "market_data/gateway_query.py",
+   "refs": 6,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/market-data-gateway-query-20261120",
+    "codex/market-data-history-api-owner-20261120"
+   ],
+   "pub": 11,
+   "missing": [
+    "PreparedQuery",
+    "PreparedQuery.as_dict",
+    "PreparedQuery.not_executed",
+    "PreparedQuery.request_sha256",
+    "QueryFormatError",
+    "QuerySegmentReference",
+    "data_schema_bytes",
+    "decode_query_segment_index",
+    "project_query",
+    "query_profile_bytes"
+   ]
+  },
+  {
+   "path": "scripts/check_sdk_cache_path_controls.py",
+   "refs": 9,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/market-data-ci-fixture-paths-20261120",
+    "codex/market-data-declared-history-combined-20261120"
+   ],
+   "pub": 10,
+   "missing": [
+    "FakePath",
+    "FakePath.absolute",
+    "FakePath.exists",
+    "FakePath.is_symlink",
+    "FakePath.lstat",
+    "FakePath.parent",
+    "FakePath.parents",
+    "FakePath.resolve",
+    "FakeTemporary",
+    "run_case"
+   ]
+  },
+  {
+   "path": "native/windows/probes/owned_adversary.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "engineering/native-sandbox-cycle"
+   ],
+   "pub": 11,
+   "missing": [
+    "DnsRequest",
+    "DnsResult",
+    "Mapping",
+    "adversarial",
+    "denied_acl_change",
+    "denied_dns",
+    "denied_file",
+    "denied_socket",
+    "guard",
+    "package_access"
+   ]
+  },
+  {
+   "path": "strattester/marketdata/shard_manifest.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 9,
+   "missing": [
+    "ShardManifest",
+    "ShardManifest.close",
+    "ShardManifest.get",
+    "ShardManifest.open",
+    "ShardManifest.pending",
+    "ShardManifest.ready",
+    "ShardManifest.set",
+    "ShardRecord",
+    "ShardState"
+   ]
+  },
+  {
+   "path": "strattester/runtime/control_status.py",
+   "refs": 233,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 9,
+   "missing": [
+    "ControlStatus",
+    "ControlStatus.database",
+    "ControlStatus.errors",
+    "ControlStatus.health",
+    "ControlStatus.jobs",
+    "ControlStatus.resources",
+    "ControlStatus.results",
+    "ControlStatus.status",
+    "ControlStatus.tail_log"
+   ]
+  },
+  {
+   "path": "market_data/observation_materializer.py",
+   "refs": 2,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/market-data-history-api-owner-20261120"
+   ],
+   "pub": 9,
+   "missing": [
+    "AdvisoryObservationCursor",
+    "MaterializedMinute",
+    "MaterializedObservationWindow",
+    "MinuteObservationDependency",
+    "ObservationChainAnchor",
+    "ObservationState",
+    "PendingExecution",
+    "RawObservation",
+    "materialize_observations_v12"
+   ]
+  },
+  {
+   "path": "scripts/check_frozen_consumer.py",
+   "refs": 19,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 10,
+   "missing": [
+    "StrictFrozenRoster",
+    "StrictFrozenRoster.pytest_collection_finish",
+    "StrictFrozenRoster.pytest_collectreport",
+    "StrictFrozenRoster.pytest_deselected",
+    "StrictFrozenRoster.pytest_runtest_logreport",
+    "StrictFrozenRoster.pytest_sessionfinish",
+    "StrictFrozenRoster.pytest_terminal_summary",
+    "load_sdk_manifest",
+    "verify_sdk_modules"
+   ]
+  },
+  {
+   "path": "strattester/engine/data_first.py",
+   "refs": 22,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 8,
+   "missing": [
+    "DataFirstScheduler",
+    "DataFirstScheduler.discover",
+    "DataFirstScheduler.finalize_bootstrap",
+    "DataFirstScheduler.plan",
+    "DataFirstScheduler.process_assigned",
+    "DataFirstScheduler.tick",
+    "RateLimiter",
+    "RateLimiter.wait"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_contract.py",
+   "refs": 67,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 12,
+   "missing": [
+    "Bar",
+    "Bar.validate",
+    "Prediction",
+    "Prediction.validate",
+    "Snapshot",
+    "Snapshot.validate",
+    "finite",
+    "timestamp_ns"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_signatures.py",
+   "refs": 58,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 8,
+   "missing": [
+    "OpenSSLVerifier",
+    "OpenSSLVerifier.verify",
+    "ProducerTrustStore",
+    "ProducerTrustStore.key",
+    "TrustKey",
+    "decode64",
+    "load_trust_store",
+    "validate_ed25519_public_key"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_signed_export.py",
+   "refs": 58,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 9,
+   "missing": [
+    "AttestedExport",
+    "ExportPolicy",
+    "ExportPolicy.validate",
+    "MarketPartition",
+    "MarketPartition.validate",
+    "SourceIdentity",
+    "SourceIdentity.validate",
+    "load_attested_export"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_snapshot.py",
+   "refs": 67,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 8,
+   "missing": [
+    "bounded_json",
+    "canonical_bytes",
+    "load_snapshot",
+    "read_sqlite_bars",
+    "reject_linked_path",
+    "snapshot_bytes",
+    "unique_object",
+    "verified_bytes"
+   ]
+  },
+  {
+   "path": "strattester/research/provenance.py",
+   "refs": 14,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 11,
+   "missing": [
+    "FrozenDatasets",
+    "FrozenDatasets.coverage",
+    "FrozenDatasets.iter_candles",
+    "FrozenDatasets.iter_public_trade_aggregates",
+    "FrozenDatasets.validate_range",
+    "execute_owned",
+    "row_quality",
+    "snapshot_inputs"
+   ]
+  },
+  {
+   "path": "strattester/runtime/service_manager.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 7,
+   "missing": [
+    "WindowsServiceManager",
+    "WindowsServiceManager.drain",
+    "WindowsServiceManager.remove_worker",
+    "WindowsServiceManager.restart",
+    "WindowsServiceManager.start",
+    "WindowsServiceManager.status",
+    "WindowsServiceManager.stop"
+   ]
+  },
+  {
+   "path": "research/alphafold_training/evaluation.py",
+   "refs": 68,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 10,
+   "missing": [
+    "Sample",
+    "bootstrap_mean_ci",
+    "negative_control",
+    "net_returns",
+    "per_instrument",
+    "purged_split",
+    "registry_record"
+   ]
+  },
+  {
+   "path": "research/math_contract_reference.py",
+   "refs": 68,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 7,
+   "missing": [
+    "log_returns",
+    "pair_dependency_mask",
+    "sample_volatility",
+    "train_only_zscore",
+    "triangle_path_valid",
+    "validate_observations",
+    "validate_purged_splits"
+   ]
+  },
+  {
+   "path": "strattester/engine/grid_data_first.py",
+   "refs": 11,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 8,
+   "missing": [
+    "_AssignedState.claim",
+    "_AssignedState.get",
+    "_AssignedState.instruments",
+    "_AssignedState.renew",
+    "_AssignedState.transition",
+    "execute_assigned",
+    "validate_assigned"
+   ]
+  },
+  {
+   "path": "strattester/research/grid_producer_readiness.py",
+   "refs": 59,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 7,
+   "missing": [
+    "GridReadiness",
+    "GridReadiness.to_dict",
+    "NativeGridExportBlocked",
+    "SourceReceipt",
+    "pinned_grid_readiness",
+    "require_native_grid_export",
+    "verify_pinned_grid_source"
+   ]
+  },
+  {
+   "path": "strattester/research/quote_paper.py",
+   "refs": 11,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 15,
+   "missing": [
+    "PaperLedger",
+    "PaperLedger.append",
+    "PaperLedger.create",
+    "PaperLedger.export",
+    "PaperLedger.snapshot",
+    "PaperSnapshotBlocked",
+    "num"
+   ]
+  },
+  {
+   "path": "scripts/canonical_test_gate.py",
+   "refs": 12,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-release-20261120",
+    "codex/market-data-cancel-priority-20261120"
+   ],
+   "pub": 7,
+   "missing": [
+    "StrictTestRoster",
+    "StrictTestRoster.pytest_collection_finish",
+    "StrictTestRoster.pytest_collectreport",
+    "StrictTestRoster.pytest_deselected",
+    "StrictTestRoster.pytest_runtest_logreport",
+    "StrictTestRoster.pytest_sessionfinish",
+    "StrictTestRoster.pytest_terminal_summary"
+   ]
+  },
+  {
+   "path": "strattester/marketdata/discovery.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 6,
+   "missing": [
+    "AdoptionResult",
+    "DatabaseCandidate",
+    "DatabaseInspection",
+    "adopt_database",
+    "discover_databases",
+    "inspect_database"
+   ]
+  },
+  {
+   "path": "strattester/marketdata/readiness.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 6,
+   "missing": [
+    "OpenedMarketStore",
+    "dataset_capabilities",
+    "ensure_history",
+    "ensure_instrument_history",
+    "open_market_store",
+    "requirements_for_instrument"
+   ]
+  },
+  {
+   "path": "strattester/marketdata/sync_engine.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 7,
+   "missing": [
+    "SyncEngine",
+    "SyncEngine.check_current_funding_intervals",
+    "SyncEngine.read_funding_drift_alerts",
+    "SyncEngine.sync_requirement",
+    "SyncResult",
+    "SyncState"
+   ]
+  },
+  {
+   "path": "strattester/runtime/commissioning.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 6,
+   "missing": [
+    "CommissioningManifest",
+    "CommissioningManifest.load",
+    "CommissioningManifest.next_stage",
+    "CommissioningManifest.record",
+    "CommissioningStage",
+    "StageResult"
+   ]
+  },
+  {
+   "path": "research/alphafold_training/baselines.py",
+   "refs": 68,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 6,
+   "missing": [
+    "MeanReturnBaseline",
+    "MeanReturnBaseline.fit",
+    "MeanReturnBaseline.predict",
+    "RidgeBaseline",
+    "RidgeBaseline.fit",
+    "RidgeBaseline.predict"
+   ]
+  },
+  {
+   "path": "strattester/engine/grid_data_first_factory.py",
+   "refs": 11,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 9,
+   "missing": [
+    "FactoryBlocked",
+    "PublicSession",
+    "PublicSession.close",
+    "PublicSession.get",
+    "PublicSession.trust_env",
+    "build_scheduler"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_funding.py",
+   "refs": 44,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 6,
+   "missing": [
+    "FundingEvent",
+    "FundingEvent.decimal_rate_bps",
+    "FundingEvent.rate_bps",
+    "FundingWindow",
+    "FundingWindow.validate",
+    "funding_adjustments"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_grid_exporter.py",
+   "refs": 55,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 6,
+   "missing": [
+    "ExportArtifacts",
+    "HistoryProfile",
+    "HistorySource",
+    "export_history",
+    "history_seal",
+    "sign_rfc_test_export"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_session.py",
+   "refs": 54,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 6,
+   "missing": [
+    "ResearchSession",
+    "bundle_path",
+    "check_cancel",
+    "load_session",
+    "run_session",
+    "verify_session"
+   ]
+  },
+  {
+   "path": "strattester/research/grid_math_history.py",
+   "refs": 17,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 10,
+   "missing": [
+    "MathClient",
+    "MathClient.git",
+    "MathClient.predict",
+    "MathClient.predict_timed",
+    "replay",
+    "runtime_pin"
+   ]
+  },
+  {
+   "path": "tools/ls5_history/history_collector.py",
+   "refs": 14,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 9,
+   "missing": [
+    "BudgetReached",
+    "Lease",
+    "decode_file",
+    "run_batch",
+    "unlinked",
+    "validate_row"
+   ]
+  },
+  {
+   "path": "tools/ls5_history/public_http.py",
+   "refs": 14,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 6,
+   "missing": [
+    "NetworkPolicy",
+    "NetworkPolicy.audit",
+    "NetworkPolicy.resolve",
+    "PublicHTTP",
+    "PublicHTTP.count",
+    "retry_hint"
+   ]
+  },
+  {
+   "path": "tools/ls5_history/run_source_checks.py",
+   "refs": 14,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 8,
+   "missing": [
+    "Result",
+    "Result.addError",
+    "Result.addFailure",
+    "Result.addSkip",
+    "Result.addSuccess",
+    "Result.startTest"
+   ]
+  },
+  {
+   "path": "tools/ls5_history/strict_rate.py",
+   "refs": 14,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 6,
+   "missing": [
+    "RateStop",
+    "Slot",
+    "StrictSlidingWindow",
+    "StrictSlidingWindow.check",
+    "StrictSlidingWindow.reserve",
+    "StrictSlidingWindow.used"
+   ]
+  },
+  {
+   "path": "market_data/history_planning.py",
+   "refs": 7,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/market-data-declared-history-combined-20261120",
+    "codex/market-data-gateway-query-20261120"
+   ],
+   "pub": 6,
+   "missing": [
+    "DeclaredHistoryPlan",
+    "HistoryInstrumentDeclaration",
+    "HistoryRequest",
+    "declare_history_instrument",
+    "declared_dataset_requests",
+    "plan_history_requests"
+   ]
+  },
+  {
+   "path": "scripts/sdk_cache_custody.py",
+   "refs": 13,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-release-20261120",
+    "codex/market-data-cancel-priority-20261120"
+   ],
+   "pub": 6,
+   "missing": [
+    "SdkCacheCustody",
+    "assert_no_preloaded_sdks",
+    "claim_sdk_cache",
+    "fresh_sdk_cache",
+    "verify_module_cache",
+    "verify_sdk_cache"
+   ]
+  },
+  {
+   "path": "market_data/capture_read_model.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "codex/market-data-capture-readmodel-20261120"
+   ],
+   "pub": 6,
+   "missing": [
+    "CaptureReadPage",
+    "CaptureReadRecord",
+    "CaptureSchemaPlan",
+    "capture_schema_plan",
+    "decode_page",
+    "page_request"
+   ]
+  },
+  {
+   "path": "strattester/research/windows_native_sandbox_admission.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "parallel/alphafold-windows-native-qa"
+   ],
+   "pub": 6,
+   "missing": [
+    "Capability",
+    "SandboxDenied",
+    "SandboxPolicy",
+    "SandboxPolicy.validate",
+    "reject_unsafe_windows_path",
+    "require_verified_capabilities"
+   ]
+  },
+  {
+   "path": "strattester/deploy/updater.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 5,
+   "missing": [
+    "ActivationResult",
+    "UpdateManager",
+    "UpdateManager.activate",
+    "UpdateManager.rollback",
+    "UpdateManager.stage"
+   ]
+  },
+  {
+   "path": "strattester/marketdata/history_planner.py",
+   "refs": 22,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 7,
+   "missing": [
+    "HistoryPlan",
+    "HistoryPlanner",
+    "HistoryPlanner.plan",
+    "PlannedRequirement",
+    "PlannedRequirement.json"
+   ]
+  },
+  {
+   "path": "strattester/research/alphafold_adapter.py",
+   "refs": 70,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 5,
+   "missing": [
+    "FinancialRepresentation",
+    "FinancialStructureBackend",
+    "FinancialStructureBackend.predict",
+    "encode_market",
+    "predict_with_backend"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_authenticated_funding.py",
+   "refs": 40,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 5,
+   "missing": [
+    "AuthenticatedFunding",
+    "FundingPolicy",
+    "FundingPolicy.validate",
+    "load_authenticated_funding",
+    "load_funding_policy"
+   ]
+  },
+  {
+   "path": "strattester/strategies/builtin/financial_structural.py",
+   "refs": 58,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 5,
+   "missing": [
+    "FinancialResearchContext",
+    "FinancialStructuralResearch",
+    "FinancialStructuralResearch.run_context",
+    "execute_financial_research",
+    "register_financial_research"
+   ]
+  },
+  {
+   "path": "scripts/runtime_lineage_custody.py",
+   "refs": 2,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/market-data-history-api-owner-20261120"
+   ],
+   "pub": 11,
+   "missing": [
+    "blob",
+    "ordered",
+    "pairs",
+    "tree_entries",
+    "verified_contexts"
+   ]
+  },
+  {
+   "path": "research/mwi_offline/mwi_offline/feedback.py",
+   "refs": 2,
+   "onmain": false,
+   "ex_refs": [
+    "codex/mwi-cross-repository-stage3-20261112",
+    "codex/mwi-engine-stage2-20261112"
+   ],
+   "pub": 5,
+   "missing": [
+    "development_fit",
+    "evaluate_candidate",
+    "frozen_policy_controls",
+    "publish_checkpoint",
+    "run_cycle"
+   ]
+  },
+  {
+   "path": "strattester/marketdata/errors.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "dev/lifecycle-cadence-hardening"
+   ],
+   "pub": 5,
+   "missing": [
+    "DatasetUnavailableError",
+    "MarketDataAccessError",
+    "MarketDataError",
+    "MarketDataIntegrityError",
+    "RetryableMarketDataError"
+   ]
+  },
+  {
+   "path": "strattester/ml/forecasting.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "feat/research-e2e-cli"
+   ],
+   "pub": 5,
+   "missing": [
+    "ForecastProvider",
+    "ForecastProvider.forecast_features",
+    "NullForecastProvider",
+    "NullForecastProvider.forecast_features",
+    "attach_forecast_features"
+   ]
+  },
+  {
+   "path": "strattester/ml/training.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "feat/research-e2e-cli"
+   ],
+   "pub": 6,
+   "missing": [
+    "FrozenModel",
+    "FrozenModel.predict_one",
+    "TrainingReport",
+    "TrainingWindowResult",
+    "assert_snapshot_safe_for_simulation"
+   ]
+  },
+  {
+   "path": "strattester/runtime/grid_handoff.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 4,
+   "missing": [
+    "file_sha256",
+    "pack_handoff",
+    "verify_handoff",
+    "write_handoff"
+   ]
+  },
+  {
+   "path": "strattester/telegram/commands.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 4,
+   "missing": [
+    "Confirmation",
+    "ConfirmationStore",
+    "ConfirmationStore.consume",
+    "ConfirmationStore.create"
+   ]
+  },
+  {
+   "path": "research/alphafold_training/gates.py",
+   "refs": 68,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 4,
+   "missing": [
+    "assert_disjoint_windows",
+    "assert_feature_schema",
+    "assert_no_cross_partition_label_overlap",
+    "assert_prediction_contract"
+   ]
+  },
+  {
+   "path": "research/alphafold_training/independent_oracles.py",
+   "refs": 65,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 4,
+   "missing": [
+    "reference_calibration",
+    "reference_gaussian",
+    "reference_interval_overlap",
+    "reference_roundtrip"
+   ]
+  },
+  {
+   "path": "research/independent_time_oracles.py",
+   "refs": 64,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 4,
+   "missing": [
+    "aggregate_closed_bars",
+    "ms_to_ns",
+    "ns_to_ms_exact",
+    "validate_candle"
+   ]
+  },
+  {
+   "path": "scripts/pytest_diagnostics.py",
+   "refs": 11,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 4,
+   "missing": [
+    "annotate",
+    "read_report",
+    "safe_text",
+    "warn"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_attested_inference.py",
+   "refs": 58,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 4,
+   "missing": [
+    "AttestedInferenceRequest",
+    "AttestedInferenceRequest.validate",
+    "OfflineInferenceResult",
+    "run_attested_offline"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_evaluation.py",
+   "refs": 67,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 5,
+   "missing": [
+    "delayed_features",
+    "evaluate_controls",
+    "evaluate_ledger",
+    "gaussian_scores"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_structural_model.py",
+   "refs": 67,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 4,
+   "missing": [
+    "StructuralConfig",
+    "StructuralConfig.validate",
+    "build_column_attention",
+    "build_structural_model"
+   ]
+  },
+  {
+   "path": "strattester/research/grid_source_capabilities.py",
+   "refs": 47,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 4,
+   "missing": [
+    "NativeGridCatalog",
+    "NativeGridCatalog.to_dict",
+    "NativeGridSource",
+    "inspect_native_grid"
+   ]
+  },
+  {
+   "path": "strattester/research/protein_geometry_offline.py",
+   "refs": 70,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 4,
+   "missing": [
+    "_ReadOnlyStore.coverage",
+    "_ReadOnlyStore.iter_candles",
+    "run_offline",
+    "run_universe_offline"
+   ]
+  },
+  {
+   "path": "strattester/research/gateway_adapter.py",
+   "refs": 6,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111",
+    "agent7/gateway-synthetic-research-20261107"
+   ],
+   "pub": 4,
+   "missing": [
+    "GatewayResearchCancelled",
+    "GatewayResearchError",
+    "execute_query_synthetic_research",
+    "execute_synthetic_research"
+   ]
+  },
+  {
+   "path": "market_data/history_snapshot_v12.py",
+   "refs": 2,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/market-data-history-api-owner-20261120"
+   ],
+   "pub": 4,
+   "missing": [
+    "plan_multipin_v12",
+    "read_multipin_rollup_v12",
+    "rollup_snapshot_v12",
+    "select_snapshot_v12"
+   ]
+  },
+  {
+   "path": "research/mwi_offline/mwi_offline/simulation_adapter.py",
+   "refs": 2,
+   "onmain": false,
+   "ex_refs": [
+    "codex/mwi-cross-repository-stage3-20261112",
+    "codex/mwi-engine-stage2-20261112"
+   ],
+   "pub": 4,
+   "missing": [
+    "bind_existing",
+    "inspect_binding",
+    "materialize_binding",
+    "simulate_candidate"
+   ]
+  },
+  {
+   "path": "strattester/marketdata/timeframes.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "dev/lifecycle-cadence-hardening"
+   ],
+   "pub": 5,
+   "missing": [
+    "align_end_ms",
+    "align_start_ms",
+    "aligned_window",
+    "expected_points"
+   ]
+  },
+  {
+   "path": "strattester/grid_bridge.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "feat/research-e2e-cli"
+   ],
+   "pub": 7,
+   "missing": [
+    "aggregate_fingerprint",
+    "input_digest",
+    "logical_input_spec",
+    "make_manifest"
+   ]
+  },
+  {
+   "path": "strattester/config.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "AppConfig",
+    "AppConfig.ensure_directories",
+    "AppConfig.load"
+   ]
+  },
+  {
+   "path": "strattester/connectivity.py",
+   "refs": 233,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "ConnectivityResult",
+    "check_bybit",
+    "check_telegram"
+   ]
+  },
+  {
+   "path": "strattester/engine/executor.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 10,
+   "missing": [
+    "ResearchExecutionPermit",
+    "ResearchExecutionPermit.for_strategy",
+    "require_execution_permission"
+   ]
+  },
+  {
+   "path": "strattester/marketdata/download_smoke.py",
+   "refs": 233,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "DownloadSmokeResult",
+    "run_download_smoke",
+    "validate_candle_smoke"
+   ]
+  },
+  {
+   "path": "strattester/marketdata/shard_migrator.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "MigrationBatchResult",
+    "ShardMigrator",
+    "ShardMigrator.migrate_batch"
+   ]
+  },
+  {
+   "path": "strattester/preflight.py",
+   "refs": 233,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 4,
+   "missing": [
+    "Check",
+    "PreflightReport",
+    "PreflightReport.required_ok"
+   ]
+  },
+  {
+   "path": "strattester/runtime/bootstrap_completion.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "BootstrapCompletionCoordinator",
+    "BootstrapCompletionCoordinator.finalize_if_ready",
+    "BootstrapCompletionCoordinator.status"
+   ]
+  },
+  {
+   "path": "strattester/runtime/phase_manifest.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "PhaseManifest",
+    "PhaseManifest.advance",
+    "PhaseManifest.load"
+   ]
+  },
+  {
+   "path": "strattester/runtime/service_intent.py",
+   "refs": 229,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "service_control_lock",
+    "set_worker_intent",
+    "worker_is_stopped"
+   ]
+  },
+  {
+   "path": "strattester/telegram/poller.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "TelegramPoller",
+    "TelegramPoller.poll_once",
+    "TelegramPoller.run"
+   ]
+  },
+  {
+   "path": "research/independent_decimal_oracles.py",
+   "refs": 64,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "decimal_gaussian_nll",
+    "decimal_population_and_sample_volatility",
+    "decimal_returns"
+   ]
+  },
+  {
+   "path": "scripts/build_windows_native.py",
+   "refs": 54,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 5,
+   "missing": [
+    "remove_cached_package",
+    "sha256",
+    "source_snapshot"
+   ]
+  },
+  {
+   "path": "strattester/alphafold_data_sync.py",
+   "refs": 68,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "SQLiteSource",
+    "bounded_point_in_time_rows",
+    "point_in_time_rows"
+   ]
+  },
+  {
+   "path": "strattester/alphafold_export_receipt.py",
+   "refs": 64,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "ExportReceiptError",
+    "canonical_receipt_bytes",
+    "verify_export_receipt"
+   ]
+  },
+  {
+   "path": "strattester/alphafold_snapshot_contract.py",
+   "refs": 68,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "SnapshotContractError",
+    "SourceSnapshot",
+    "validate_snapshot_manifest"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_acceptance.py",
+   "refs": 67,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "aggregate",
+    "execution_report",
+    "validate_execution"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_experiment.py",
+   "refs": 67,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "Example",
+    "run_experiment",
+    "run_walk_forward"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_offline_bridge.py",
+   "refs": 63,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "OfflineInferenceRequest",
+    "OfflineInferenceRequest.validate",
+    "run_verified_offline"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_offline_jobs.py",
+   "refs": 58,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "OfflineJob",
+    "publish_result",
+    "stream_offline_jobs"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_torch_runtime.py",
+   "refs": 40,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "cpu_research_slot",
+    "cpu_research_state",
+    "serialize_cpu_research"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_walkforward_funding.py",
+   "refs": 23,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "load_walkforward_funding",
+    "score_control_funding",
+    "score_funding"
+   ]
+  },
+  {
+   "path": "strattester/research/history_terminan.py",
+   "refs": 17,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "close",
+    "render_review",
+    "review_packet"
+   ]
+  },
+  {
+   "path": "strattester/research/protein_geometry.py",
+   "refs": 70,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "contact_map",
+    "distance_map",
+    "market_backbone"
+   ]
+  },
+  {
+   "path": "strattester/strategies/builtin/protein_geometry.py",
+   "refs": 70,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "ProteinGeometryResearch",
+    "ProteinGeometryResearch.run_context",
+    "protein_geometry_definition"
+   ]
+  },
+  {
+   "path": "tools/ls5_history/failure_diagnostics.py",
+   "refs": 14,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 6,
+   "missing": [
+    "capture_failure",
+    "run_guarded",
+    "safe_exception_type"
+   ]
+  },
+  {
+   "path": "tools/ls5_history/history_verify.py",
+   "refs": 14,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 4,
+   "missing": [
+    "inspect_database",
+    "strict_json",
+    "verify_checkpoint"
+   ]
+  },
+  {
+   "path": "tools/ls5_history/public_core.py",
+   "refs": 14,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 6,
+   "missing": [
+    "choose",
+    "discover",
+    "window"
+   ]
+  },
+  {
+   "path": "research/upstream_mechanism_reference.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "audit/alphafold-upstream-mechanism-20261024"
+   ],
+   "pub": 3,
+   "missing": [
+    "attention_reference",
+    "outer_product_reference",
+    "triangle_reference"
+   ]
+  },
+  {
+   "path": "strattester/terminan_trade_journal.py",
+   "refs": 53,
+   "onmain": false,
+   "ex_refs": [
+    "audit/finite-trade-pnl-20261017-0742",
+    "audit/finite-trade-pnl-20261017-0843",
+    "audit/fix-gateway-parser-tests-20261012-1840"
+   ],
+   "pub": 3,
+   "missing": [
+    "append_trades",
+    "init_journal",
+    "read_trades"
+   ]
+  },
+  {
+   "path": "scripts/ordinary_execution_retirement_custody.py",
+   "refs": 2,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/market-data-history-api-owner-20261120"
+   ],
+   "pub": 5,
+   "missing": [
+    "require_no_retired_nodes",
+    "verified_pre_cut_archives",
+    "verify_retired_execution_absence"
+   ]
+  },
+  {
+   "path": "research/mwi_offline/mwi_offline/strategy.py",
+   "refs": 2,
+   "onmain": false,
+   "ex_refs": [
+    "codex/mwi-cross-repository-stage3-20261112",
+    "codex/mwi-engine-stage2-20261112"
+   ],
+   "pub": 4,
+   "missing": [
+    "candidates",
+    "next_version",
+    "propose"
+   ]
+  },
+  {
+   "path": "strattester/ml/experiment.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "feat/research-e2e-cli"
+   ],
+   "pub": 3,
+   "missing": [
+    "ExperimentResult",
+    "ExperimentResult.to_dict",
+    "run_experiment"
+   ]
+  },
+  {
+   "path": "strattester/ml/market_features.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "feat/research-e2e-cli"
+   ],
+   "pub": 3,
+   "missing": [
+    "attach_external_series",
+    "attach_live_microstructure",
+    "enrich_research_features"
+   ]
+  },
+  {
+   "path": "strattester/ml/pipeline.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "feat/research-e2e-cli"
+   ],
+   "pub": 12,
+   "missing": [
+    "MLSignal",
+    "MLSignal.to_dict",
+    "WalkForwardMetrics"
+   ]
+  },
+  {
+   "path": "strattester/strategies/builtin/research_adapter.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "feat/research-e2e-cli"
+   ],
+   "pub": 3,
+   "missing": [
+    "ResearchHypothesisStrategy",
+    "ResearchHypothesisStrategy.run_context",
+    "hypothesis_definition"
+   ]
+  },
+  {
+   "path": "research/alphafold_training/authenticated_funding.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "parallel/alphafold-training-backtest-audit-4f3a4bb"
+   ],
+   "pub": 3,
+   "missing": [
+    "FundingRecord",
+    "canonical_funding",
+    "verify_funding"
+   ]
+  },
+  {
+   "path": "strattester/strategies/builtin/alphafold_financial.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "parallel/alphafold-training-backtest-pr21-integration"
+   ],
+   "pub": 3,
+   "missing": [
+    "AlphaFoldFinancialResearch",
+    "AlphaFoldFinancialResearch.run_context",
+    "alphafold_financial_definition"
+   ]
+  },
+  {
+   "path": "strattester/deploy/healthcheck.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 2,
+   "missing": [
+    "HealthResult",
+    "run_healthcheck"
+   ]
+  },
+  {
+   "path": "strattester/deploy/releases.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 2,
+   "missing": [
+    "StagedRelease",
+    "UpdateCandidate"
+   ]
+  },
+  {
+   "path": "strattester/doctor.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 2,
+   "missing": [
+    "DoctorReport",
+    "run_doctor"
+   ]
+  },
+  {
+   "path": "strattester/marketdata/store_factory.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 2,
+   "missing": [
+    "open_configured_market_store",
+    "open_market_store"
+   ]
+  },
+  {
+   "path": "strattester/marketdata/universe_sync.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "UniverseSynchronizer",
+    "UniverseSynchronizer.sync"
+   ]
+  },
+  {
+   "path": "strattester/remote/tailscale.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 2,
+   "missing": [
+    "TailscaleStatus",
+    "detect_tailscale"
+   ]
+  },
+  {
+   "path": "strattester/runtime/background_migration.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 2,
+   "missing": [
+    "BackgroundShardMigration",
+    "BackgroundShardMigration.maybe_run"
+   ]
+  },
+  {
+   "path": "strattester/smoke.py",
+   "refs": 233,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 2,
+   "missing": [
+    "SmokeResult",
+    "run_worker_smoke"
+   ]
+  },
+  {
+   "path": "strattester/telegram/controller.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 2,
+   "missing": [
+    "TelegramController",
+    "TelegramController.handle"
+   ]
+  },
+  {
+   "path": "research/alphafold_training/runner.py",
+   "refs": 68,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "ResearchConfig",
+    "evaluate_offline"
+   ]
+  },
+  {
+   "path": "research/independent_candle_boundaries.py",
+   "refs": 55,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 2,
+   "missing": [
+    "inclusive_last_ms_to_exclusive_end_ns",
+    "validate_bucket_alignment"
+   ]
+  },
+  {
+   "path": "research/independent_gradient_oracles.py",
+   "refs": 55,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 2,
+   "missing": [
+    "central_difference",
+    "gaussian_nll_gradient"
+   ]
+  },
+  {
+   "path": "research/independent_numpy_oracles.py",
+   "refs": 55,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 2,
+   "missing": [
+    "masked_attention_reference",
+    "triangle_outgoing_reference"
+   ]
+  },
+  {
+   "path": "research/independent_precision_oracle.py",
+   "refs": 55,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 2,
+   "missing": [
+    "assert_precision_close",
+    "float32"
+   ]
+  },
+  {
+   "path": "research/independent_watermark_oracle.py",
+   "refs": 55,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 2,
+   "missing": [
+    "validate_snapshot_cutoff",
+    "validate_watermark_sequence"
+   ]
+  },
+  {
+   "path": "strattester/alphafold_artifact_verify.py",
+   "refs": 68,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 2,
+   "missing": [
+    "ArtifactVerificationError",
+    "verify_immutable_artifact"
+   ]
+  },
+  {
+   "path": "strattester/alphafold_revisions.py",
+   "refs": 68,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 2,
+   "missing": [
+    "RevisionConflictError",
+    "reject_ambiguous_revisions"
+   ]
+  },
+  {
+   "path": "strattester/alphafold_series_integrity.py",
+   "refs": 68,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 2,
+   "missing": [
+    "DataIntegrityError",
+    "validate_regular_series"
+   ]
+  },
+  {
+   "path": "strattester/research/alphafold_security.py",
+   "refs": 68,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 2,
+   "missing": [
+    "PairBudget",
+    "admit_pair_shape"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_calibration.py",
+   "refs": 23,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 2,
+   "missing": [
+    "calibrated_scores",
+    "fit_scale_calibration"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_checkpoint.py",
+   "refs": 67,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 4,
+   "missing": [
+    "inspect_checkpoint_recovery",
+    "model_fingerprint"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_experiment_session.py",
+   "refs": 54,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "decode_examples",
+    "run_experiment_file"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_pipeline.py",
+   "refs": 67,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 2,
+   "missing": [
+    "feature_tracks",
+    "predict_snapshot"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_structure_dataset.py",
+   "refs": 70,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 2,
+   "missing": [
+    "StructureSample",
+    "make_samples"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_training.py",
+   "refs": 67,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 2,
+   "missing": [
+    "TrainingCancelled",
+    "fit_structural"
+   ]
+  },
+  {
+   "path": "strattester/research/history_joint.py",
+   "refs": 14,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 2,
+   "missing": [
+    "JointMathClient",
+    "JointMathClient.compose"
+   ]
+  },
+  {
+   "path": "strattester/research/protein_geometry_export.py",
+   "refs": 70,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 2,
+   "missing": [
+    "export_json",
+    "geometry_payload"
+   ]
+  },
+  {
+   "path": "tools/ls5_history/postrun_acceptance.py",
+   "refs": 14,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 2,
+   "missing": [
+    "committed_tip",
+    "physical_postrun"
+   ]
+  },
+  {
+   "path": "tools/ls5_history/worker.py",
+   "refs": 14,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 6,
+   "missing": [
+    "guard",
+    "writable"
+   ]
+  },
+  {
+   "path": "integration_tests/frozen_research_fixtures.py",
+   "refs": 19,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 2,
+   "missing": [
+    "current_backup",
+    "legacy_backup"
+   ]
+  },
+  {
+   "path": "scripts/check_market_package.py",
+   "refs": 34,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 3,
+   "missing": [
+    "project",
+    "verify_wheel"
+   ]
+  },
+  {
+   "path": "research/mwi_offline/mwi_offline/adapter.py",
+   "refs": 3,
+   "onmain": false,
+   "ex_refs": [
+    "codex/mwi-cross-repository-stage3-20261112",
+    "codex/mwi-engine-stage2-20261112",
+    "codex/mwi-offline-research-20261112"
+   ],
+   "pub": 3,
+   "missing": [
+    "load_snapshot",
+    "validate_window"
+   ]
+  },
+  {
+   "path": "research/mwi_offline/mwi_offline/grid_ml_adapter.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "codex/mwi-cross-repository-stage3-20261112"
+   ],
+   "pub": 5,
+   "missing": [
+    "prepare_request",
+    "token"
+   ]
+  },
+  {
+   "path": "research/mwi_offline/mwi_offline/learning_lab.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "codex/mwi-cross-repository-stage3-20261112"
+   ],
+   "pub": 2,
+   "missing": [
+    "build_learning_lab_preview",
+    "inspect_engine_result"
+   ]
+  },
+  {
+   "path": "strattester/ml/simulation.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "feat/research-e2e-cli"
+   ],
+   "pub": 2,
+   "missing": [
+    "MLSimulationPolicy",
+    "simulate_frozen_pipeline"
+   ]
+  },
+  {
+   "path": "research/alphafold_training/funding_event_oracle.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "parallel/alphafold-training-backtest-audit-4f3a4bb"
+   ],
+   "pub": 2,
+   "missing": [
+    "FundingEvent",
+    "funding_cashflow"
+   ]
+  },
+  {
+   "path": "research/alphafold_training/system_audit_oracles.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "parallel/alphafold-training-backtest-audit-4f3a4bb"
+   ],
+   "pub": 2,
+   "missing": [
+    "oracle_gaussian_nll",
+    "oracle_ledger"
+   ]
+  },
+  {
+   "path": "research/alphafold_training/temporal_fold_oracle.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "parallel/alphafold-training-backtest-audit-4f3a4bb"
+   ],
+   "pub": 2,
+   "missing": [
+    "LabelInterval",
+    "validate_folds"
+   ]
+  },
+  {
+   "path": "research/alphafold_training/temporal_provenance_audit.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "parallel/alphafold-training-backtest-audit-4f3a4bb"
+   ],
+   "pub": 2,
+   "missing": [
+    "TemporalObservation",
+    "audit_temporal_observations"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_research_spec.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "parallel/alphafold-training-backtest-pr21-integration"
+   ],
+   "pub": 2,
+   "missing": [
+    "FinancialResearchSpec",
+    "FinancialResearchSpec.validate"
+   ]
+  },
+  {
+   "path": "strattester/research/windows_native_evidence.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "parallel/alphafold-windows-native-qa"
+   ],
+   "pub": 2,
+   "missing": [
+    "hash_static_evidence_file",
+    "verify_disposable_vm_receipt"
+   ]
+  },
+  {
+   "path": "strattester/bootstrap.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 2,
+   "missing": [
+    "BootstrapResult"
+   ]
+  },
+  {
+   "path": "strattester/marketdata/integrity.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "connect_read_only"
+   ]
+  },
+  {
+   "path": "strattester/research/result_persistence.py",
+   "refs": 233,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "stage_gateway_research_artifact"
+   ]
+  },
+  {
+   "path": "strattester/research/runner.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "LifecycleWindowError"
+   ]
+  },
+  {
+   "path": "strattester/research/scientific_bootstrap.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "dataset_evidence"
+   ]
+  },
+  {
+   "path": "strattester/service_guardian.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "Check"
+   ]
+  },
+  {
+   "path": "strattester/strategies/registry.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 5,
+   "missing": [
+    "builtin_registry"
+   ]
+  },
+  {
+   "path": "contracts/agent7-financial-boundary/adapter.py",
+   "refs": 7,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "convert"
+   ]
+  },
+  {
+   "path": "research/alphafold_training/comparison.py",
+   "refs": 68,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "compare_baselines"
+   ]
+  },
+  {
+   "path": "research/alphafold_training/cost_sensitivity.py",
+   "refs": 68,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "cost_sensitivity"
+   ]
+  },
+  {
+   "path": "research/alphafold_training/walkforward.py",
+   "refs": 68,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "compare_walk_forward"
+   ]
+  },
+  {
+   "path": "research/independent_asof_revisions.py",
+   "refs": 55,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "select_asof_revisions"
+   ]
+  },
+  {
+   "path": "research/independent_dependency_oracle.py",
+   "refs": 55,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "validate_dependency_closure"
+   ]
+  },
+  {
+   "path": "research/independent_event_clock.py",
+   "refs": 55,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "validate_event_clock"
+   ]
+  },
+  {
+   "path": "research/independent_gaussian_stability.py",
+   "refs": 55,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "stable_gaussian_nll"
+   ]
+  },
+  {
+   "path": "research/independent_horizon_oracle.py",
+   "refs": 55,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "horizon_target"
+   ]
+  },
+  {
+   "path": "research/independent_ledger_oracle.py",
+   "refs": 55,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "independent_roundtrip_ledger"
+   ]
+  },
+  {
+   "path": "research/independent_normalization_oracle.py",
+   "refs": 55,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "train_only_zscore"
+   ]
+  },
+  {
+   "path": "research/independent_provenance_oracle.py",
+   "refs": 55,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "canonical_provenance"
+   ]
+  },
+  {
+   "path": "research/independent_purge_oracle.py",
+   "refs": 55,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "validate_disjoint_labels"
+   ]
+  },
+  {
+   "path": "research/independent_series_identity.py",
+   "refs": 55,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "validate_series_identity"
+   ]
+  },
+  {
+   "path": "research/independent_snapshot_integrity.py",
+   "refs": 55,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "verify_snapshot_bytes"
+   ]
+  },
+  {
+   "path": "research/independent_timestamp_units.py",
+   "refs": 55,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "convert_timestamp"
+   ]
+  },
+  {
+   "path": "strattester/alphafold_verified_bars.py",
+   "refs": 68,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "load_verified_regular_bars"
+   ]
+  },
+  {
+   "path": "strattester/readonly_api.py",
+   "refs": 39,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "ReadOnlyResultsApp"
+   ]
+  },
+  {
+   "path": "strattester/research/alphafold_msa_attention.py",
+   "refs": 68,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "build_msa_row_attention"
+   ]
+  },
+  {
+   "path": "strattester/research/alphafold_msa_pair_bridge.py",
+   "refs": 68,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "build_msa_pair_bridge"
+   ]
+  },
+  {
+   "path": "strattester/research/alphafold_outer_product.py",
+   "refs": 68,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "build_outer_product_mean"
+   ]
+  },
+  {
+   "path": "strattester/research/alphafold_pair_stack.py",
+   "refs": 68,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "build_pair_stack"
+   ]
+  },
+  {
+   "path": "strattester/research/alphafold_triangle.py",
+   "refs": 68,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "build_triangle_updates"
+   ]
+  },
+  {
+   "path": "strattester/research/alphafold_triangle_attention.py",
+   "refs": 68,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "build_triangle_attention"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_checkpoint_replay.py",
+   "refs": 23,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "verify_walkforward_replay"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_ci_artifacts.py",
+   "refs": 28,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "audit_gate_archive"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_evoformer.py",
+   "refs": 70,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "build_financial_model"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_executable_inventory.py",
+   "refs": 40,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "verify_executable_inventory"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_g0_evidence.py",
+   "refs": 36,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "inspect_g0_evidence"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_g0_preflight.py",
+   "refs": 28,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "inspect_g0_preflight"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_g0_receipt.py",
+   "refs": 36,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "verify_g0_receipt"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_owner_authorization.py",
+   "refs": 53,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "verify_owner_authorization"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_owner_intent_v2.py",
+   "refs": 46,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "canonical_owner_intent"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_report_export.py",
+   "refs": 54,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "export_report"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_test_package.py",
+   "refs": 53,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "prepare_test_package"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_walkforward_fixture.py",
+   "refs": 47,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "prepare_walkforward_fixture"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_walkforward_session.py",
+   "refs": 47,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "run_walkforward_file"
+   ]
+  },
+  {
+   "path": "strattester/research/history_admission.py",
+   "refs": 17,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 4,
+   "missing": [
+    "validate_timed_envelope"
+   ]
+  },
+  {
+   "path": "strattester/research/history_joint_display.py",
+   "refs": 13,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 3,
+   "missing": [
+    "joint_display_packet"
+   ]
+  },
+  {
+   "path": "strattester/research/history_scientific_handoff.py",
+   "refs": 16,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "handoff_packet"
+   ]
+  },
+  {
+   "path": "strattester/research/protein_geometry_snapshot.py",
+   "refs": 70,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "readonly_candles"
+   ]
+  },
+  {
+   "path": "strattester/research_cli.py",
+   "refs": 55,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 2,
+   "missing": [
+    "parser"
+   ]
+  },
+  {
+   "path": "tools/ls5_history/research_adapter_contract.py",
+   "refs": 14,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": [
+    "assess_contract"
+   ]
+  },
+  {
+   "path": "strattester/terminan_gateway.py",
+   "refs": 53,
+   "onmain": false,
+   "ex_refs": [
+    "audit/finite-trade-pnl-20261017-0742",
+    "audit/finite-trade-pnl-20261017-0843",
+    "audit/fix-gateway-parser-tests-20261012-1840"
+   ],
+   "pub": 4,
+   "missing": [
+    "runs"
+   ]
+  },
+  {
+   "path": "market_data/history_export_v12.py",
+   "refs": 2,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/market-data-history-api-owner-20261120"
+   ],
+   "pub": 1,
+   "missing": [
+    "export_records_v12"
+   ]
+  },
+  {
+   "path": "market_data/history_range_audit.py",
+   "refs": 8,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/market-data-declared-history-combined-20261120",
+    "codex/market-data-declared-range-audit-20261120"
+   ],
+   "pub": 1,
+   "missing": [
+    "assess_declared_history_range"
+   ]
+  },
+  {
+   "path": "market_data/numeric_dto.py",
+   "refs": 34,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 4,
+   "missing": [
+    "amount_total"
+   ]
+  },
+  {
+   "path": "market_data/provenance.py",
+   "refs": 34,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 7,
+   "missing": [
+    "minute_record_v12"
+   ]
+  },
+  {
+   "path": "scripts/build_sdk_source_manifest.py",
+   "refs": 14,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-release-20261120",
+    "codex/market-data-cancel-priority-20261120"
+   ],
+   "pub": 1,
+   "missing": [
+    "build_manifest"
+   ]
+  },
+  {
+   "path": "scripts/check_canonical_package_controls.py",
+   "refs": 12,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-release-20261120",
+    "codex/market-data-cancel-priority-20261120"
+   ],
+   "pub": 3,
+   "missing": [
+    "write_wheel"
+   ]
+  },
+  {
+   "path": "scripts/check_sdk_cache_controls.py",
+   "refs": 13,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-release-20261120",
+    "codex/market-data-cancel-priority-20261120"
+   ],
+   "pub": 2,
+   "missing": [
+    "refused"
+   ]
+  },
+  {
+   "path": "scripts/check_test_roster_controls.py",
+   "refs": 12,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-release-20261120",
+    "codex/market-data-cancel-priority-20261120"
+   ],
+   "pub": 2,
+   "missing": [
+    "canonical_roster"
+   ]
+  },
+  {
+   "path": "strattester/persistence/frozen_results.py",
+   "refs": 35,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 2,
+   "missing": [
+    "import_frozen_results"
+   ]
+  },
+  {
+   "path": "scripts/check_frozen_roster_controls.py",
+   "refs": 3,
+   "onmain": false,
+   "ex_refs": [
+    "codex/market-data-exact-sdk-origin-20261120",
+    "codex/market-data-sdk-cache-custody-20261120",
+    "codex/market-data-strict-frozen-ci-20261120"
+   ],
+   "pub": 1,
+   "missing": [
+    "control"
+   ]
+  },
+  {
+   "path": "research/mwi_offline/mwi_offline/controlled_search.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "codex/mwi-cross-repository-stage3-20261112"
+   ],
+   "pub": 1,
+   "missing": [
+    "prepare_search"
+   ]
+  },
+  {
+   "path": "research/mwi_offline/mwi_offline/features.py",
+   "refs": 3,
+   "onmain": false,
+   "ex_refs": [
+    "codex/mwi-cross-repository-stage3-20261112",
+    "codex/mwi-engine-stage2-20261112",
+    "codex/mwi-offline-research-20261112"
+   ],
+   "pub": 1,
+   "missing": [
+    "build_examples"
+   ]
+  },
+  {
+   "path": "research/mwi_offline/mwi_offline/math_contract.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "codex/mwi-cross-repository-stage3-20261112"
+   ],
+   "pub": 2,
+   "missing": [
+    "prepare_request"
+   ]
+  },
+  {
+   "path": "research/mwi_offline/mwi_offline/native_inspect.py",
+   "refs": 3,
+   "onmain": false,
+   "ex_refs": [
+    "codex/mwi-cross-repository-stage3-20261112",
+    "codex/mwi-engine-stage2-20261112",
+    "codex/mwi-offline-research-20261112"
+   ],
+   "pub": 4,
+   "missing": [
+    "inspect_grid_v11"
+   ]
+  },
+  {
+   "path": "research/mwi_offline/mwi_offline/run.py",
+   "refs": 3,
+   "onmain": false,
+   "ex_refs": [
+    "codex/mwi-cross-repository-stage3-20261112",
+    "codex/mwi-engine-stage2-20261112",
+    "codex/mwi-offline-research-20261112"
+   ],
+   "pub": 3,
+   "missing": [
+    "run_research"
+   ]
+  },
+  {
+   "path": "research/mwi_offline/mwi_offline/snapshot_readiness.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "codex/mwi-cross-repository-stage3-20261112"
+   ],
+   "pub": 1,
+   "missing": [
+    "inspect_snapshot_bundle"
+   ]
+  },
+  {
+   "path": "research/mwi_offline/mwi_offline/synthetic.py",
+   "refs": 3,
+   "onmain": false,
+   "ex_refs": [
+    "codex/mwi-cross-repository-stage3-20261112",
+    "codex/mwi-engine-stage2-20261112",
+    "codex/mwi-offline-research-20261112"
+   ],
+   "pub": 1,
+   "missing": [
+    "generate"
+   ]
+  },
+  {
+   "path": "research/mwi_offline/mwi_offline/unified_adapter.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "codex/mwi-cross-repository-stage3-20261112"
+   ],
+   "pub": 1,
+   "missing": [
+    "prepare_unified"
+   ]
+  },
+  {
+   "path": "strattester/ml/artifact.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "feat/research-e2e-cli"
+   ],
+   "pub": 1,
+   "missing": [
+    "signal_payload"
+   ]
+  },
+  {
+   "path": "strattester/ml/validation.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "feat/research-e2e-cli"
+   ],
+   "pub": 2,
+   "missing": [
+    "WalkForwardSplit"
+   ]
+  },
+  {
+   "path": "strattester/research/comparison.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "feat/research-e2e-cli"
+   ],
+   "pub": 1,
+   "missing": [
+    "strategy_summary"
+   ]
+  },
+  {
+   "path": "research/independent_resampling_oracle_20261026.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "parallel/alphafold-grid-math-independent-20261026"
+   ],
+   "pub": 1,
+   "missing": [
+    "aggregate_candles"
+   ]
+  },
+  {
+   "path": "research/alphafold_training/authenticated_reconciliation.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "parallel/alphafold-training-backtest-audit-4f3a4bb"
+   ],
+   "pub": 1,
+   "missing": [
+    "reconcile_authenticated"
+   ]
+  },
+  {
+   "path": "research/alphafold_training/funding_coverage_manifest.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "parallel/alphafold-training-backtest-audit-4f3a4bb"
+   ],
+   "pub": 1,
+   "missing": [
+    "verify_coverage_manifest"
+   ]
+  },
+  {
+   "path": "research/alphafold_training/funding_schedule_oracle.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "parallel/alphafold-training-backtest-audit-4f3a4bb"
+   ],
+   "pub": 1,
+   "missing": [
+    "check_funding_schedule"
+   ]
+  },
+  {
+   "path": "research/alphafold_training/manifest_bound_reconciliation.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "parallel/alphafold-training-backtest-audit-4f3a4bb"
+   ],
+   "pub": 1,
+   "missing": [
+    "reconcile_with_manifest"
+   ]
+  },
+  {
+   "path": "research/alphafold_training/strategy_registry_audit.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "parallel/alphafold-training-backtest-audit-4f3a4bb"
+   ],
+   "pub": 1,
+   "missing": [
+    "audit_registry"
+   ]
+  },
+  {
+   "path": "research/alphafold_training/system_audit_calibration.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "parallel/alphafold-training-backtest-audit-4f3a4bb"
+   ],
+   "pub": 1,
+   "missing": [
+    "calibration_diagnostics"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_research_dispatch.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "parallel/alphafold-training-backtest-pr21-integration"
+   ],
+   "pub": 1,
+   "missing": [
+    "predict_research_only"
+   ]
+  },
+  {
+   "path": "strattester/research/windows_native_launcher.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "parallel/alphafold-windows-native-qa"
+   ],
+   "pub": 1,
+   "missing": [
+    "launch_research_sandbox"
+   ]
+  },
+  {
+   "path": "strattester/research/financial_g0_qualification.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "parallel/g0-vm-qualification"
+   ],
+   "pub": 1,
+   "missing": [
+    "verify_g0_qualification"
+   ]
+  },
+  {
+   "path": "research/physical_ci_artifact_metadata.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "parallel/windows-physical-independent"
+   ],
+   "pub": 1,
+   "missing": [
+    "verify_artifact_metadata"
+   ]
+  },
+  {
+   "path": "research/physical_g1_stop_matrix.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "parallel/windows-physical-independent"
+   ],
+   "pub": 1,
+   "missing": [
+    "evaluate_physical_g1"
+   ]
+  },
+  {
+   "path": "research/physical_zip_integrity.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "parallel/windows-physical-independent"
+   ],
+   "pub": 1,
+   "missing": [
+    "inspect_zip_bytes"
+   ]
+  },
+  {
+   "path": "strattester/__init__.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "strattester/deploy/__init__.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "strattester/doctor_cli.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "strattester/engine/__init__.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "strattester/engine/checkpoints.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 5,
+   "missing": []
+  },
+  {
+   "path": "strattester/engine/distribution.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 5,
+   "missing": []
+  },
+  {
+   "path": "strattester/engine/jobs.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 5,
+   "missing": []
+  },
+  {
+   "path": "strattester/engine/resource_manager.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 5,
+   "missing": []
+  },
+  {
+   "path": "strattester/engine/scheduler.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "strattester/marketdata/__init__.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "strattester/marketdata/audit.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "strattester/marketdata/coverage.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "strattester/marketdata/datasets.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "strattester/marketdata/download_smoke_cli.py",
+   "refs": 233,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "strattester/marketdata/l2_recorder.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 12,
+   "missing": []
+  },
+  {
+   "path": "strattester/marketdata/migrations/__init__.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "strattester/marketdata/schema.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "strattester/marketdata/storage_health.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 5,
+   "missing": []
+  },
+  {
+   "path": "strattester/persistence/__init__.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "strattester/persistence/migrate_state.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "strattester/persistence/postgres_state_store.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 31,
+   "missing": []
+  },
+  {
+   "path": "strattester/persistence/result_store.py",
+   "refs": 233,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 19,
+   "missing": []
+  },
+  {
+   "path": "strattester/persistence/sqlite_state_store.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 11,
+   "missing": []
+  },
+  {
+   "path": "strattester/persistence/state_store.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 4,
+   "missing": []
+  },
+  {
+   "path": "strattester/preflight_cli.py",
+   "refs": 233,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "strattester/remote/__init__.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/__init__.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/absorption.py",
+   "refs": 233,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/adaptive_role_allocator.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 7,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/agent_communication.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 16,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/brain_quorum.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 8,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/causal.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/credit_assignment.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 4,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/decision_memory.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 10,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/durable_learning_log.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 5,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/entry_screening.py",
+   "refs": 229,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/execution.py",
+   "refs": 232,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 9,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/homeostasis.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 10,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/hypotheses.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/journal.py",
+   "refs": 232,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/learning_event_log.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 7,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/learning_journal.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 6,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/learning_replay.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/levels.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/microstructure.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 5,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/neuro_controller.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 8,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/offline_consolidation.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/orderflow.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/organism_checkpoint.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/organism_controller.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 8,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/pattern_evaluation.py",
+   "refs": 229,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/population_guard.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 6,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/portfolio.py",
+   "refs": 233,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/predictive_communication.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 5,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/reporting.py",
+   "refs": 232,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/resampling.py",
+   "refs": 232,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/scalp_bootstrap.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/scalp_entries.py",
+   "refs": 229,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 5,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/scientific_fleet.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 4,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/scientific_graph.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 11,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/smc.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 8,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/stability_landscape.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 11,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/statistics.py",
+   "refs": 232,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/structural_mathematics.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 8,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/structural_memory.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 13,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/structural_state_graph.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 11,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/timescale_memory.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 6,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/topology_recovery.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 5,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/trade_context.py",
+   "refs": 232,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/validation.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 5,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/volatility.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 4,
+   "missing": []
+  },
+  {
+   "path": "strattester/research/volume_profile.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 4,
+   "missing": []
+  },
+  {
+   "path": "strattester/runtime/__init__.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "strattester/runtime/bootstrap_worker.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "strattester/runtime/cluster_recovery.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "strattester/runtime/housekeeping.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "strattester/runtime/lifecycle.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 5,
+   "missing": []
+  },
+  {
+   "path": "strattester/runtime/logging.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "strattester/runtime/system_resources.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "strattester/runtime/work_schedule.py",
+   "refs": 231,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 7,
+   "missing": []
+  },
+  {
+   "path": "strattester/runtime/worker.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 5,
+   "missing": []
+  },
+  {
+   "path": "strattester/service_controller.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "strattester/service_worker.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "strattester/smoke_cli.py",
+   "refs": 233,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "strattester/strategies/__init__.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "strattester/strategies/base.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 5,
+   "missing": []
+  },
+  {
+   "path": "strattester/strategies/builtin/__init__.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "strattester/strategies/builtin/legacy_grid.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 17,
+   "missing": []
+  },
+  {
+   "path": "strattester/strategies/builtin/research_common.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "strattester/strategies/builtin/research_levels.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "strattester/strategies/builtin/research_poc.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "strattester/strategies/builtin/research_scalp.py",
+   "refs": 229,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "strattester/strategies/builtin/research_smc.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "strattester/strategies/builtin/research_volatility.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "strattester/telegram/__init__.py",
+   "refs": 234,
+   "onmain": true,
+   "ex_refs": [
+    "agent-g/round32-smoke-grid-boundary-20261127",
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "scripts/alphafold_cpu_gate.py",
+   "refs": 68,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "scripts/audit_qualification_artifact.py",
+   "refs": 28,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "scripts/export_history_scientific_handoff.py",
+   "refs": 16,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "scripts/export_joint_display.py",
+   "refs": 13,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "scripts/fetch_history_references.py",
+   "refs": 17,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "scripts/financial_gate.py",
+   "refs": 67,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "scripts/history_ci.py",
+   "refs": 17,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 5,
+   "missing": []
+  },
+  {
+   "path": "scripts/ml_oos_synthetic_e2e.py",
+   "refs": 23,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "scripts/prepare_windows_offline_package.py",
+   "refs": 59,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "scripts/render_history_review.py",
+   "refs": 17,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "scripts/run_history_composition.py",
+   "refs": 14,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "scripts/run_history_replay.py",
+   "refs": 17,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "strattester/data_first_cli.py",
+   "refs": 22,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "strattester/engine/grid_data_first_worker.py",
+   "refs": 11,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 13,
+   "missing": []
+  },
+  {
+   "path": "tools/ls5_history/rate_verify.py",
+   "refs": 14,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/financial-calculation-boundary-20261107",
+    "agent7/gateway-canonical-owned-copy-20261111",
+    "agent7/gateway-copy-source-diagnostics-20261111"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "strattester/runtime/verify_handoff_cli.py",
+   "refs": 5,
+   "onmain": false,
+   "ex_refs": [
+    "audit/fail-closed-handoff-missing-payload-20261013",
+    "audit/fail-closed-optional-handoff-20261013-1235",
+    "audit/physical-pilot-doctor-import-20261012"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "market_data/__init__.py",
+   "refs": 34,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "market_data/admission.py",
+   "refs": 34,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "market_data/archive_day_boundary.py",
+   "refs": 30,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "market_data/archive_file_lock.py",
+   "refs": 30,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "market_data/archive_import.py",
+   "refs": 29,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 7,
+   "missing": []
+  },
+  {
+   "path": "market_data/archive_ingestion.py",
+   "refs": 30,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "market_data/archive_partial_state.py",
+   "refs": 32,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 5,
+   "missing": []
+  },
+  {
+   "path": "market_data/archive_resumable_download.py",
+   "refs": 32,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "market_data/archive_resume.py",
+   "refs": 32,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 4,
+   "missing": []
+  },
+  {
+   "path": "market_data/bybit.py",
+   "refs": 34,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 5,
+   "missing": []
+  },
+  {
+   "path": "market_data/bybit_archive_audit.py",
+   "refs": 30,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 4,
+   "missing": []
+  },
+  {
+   "path": "market_data/bybit_archive_download.py",
+   "refs": 32,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "market_data/bybit_archive_plan.py",
+   "refs": 32,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "market_data/capture_store.py",
+   "refs": 34,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 7,
+   "missing": []
+  },
+  {
+   "path": "market_data/cli.py",
+   "refs": 34,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "market_data/collector.py",
+   "refs": 34,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 5,
+   "missing": []
+  },
+  {
+   "path": "market_data/data_capabilities.py",
+   "refs": 34,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 4,
+   "missing": []
+  },
+  {
+   "path": "market_data/footprint_state.py",
+   "refs": 34,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 5,
+   "missing": []
+  },
+  {
+   "path": "market_data/historical_capture.py",
+   "refs": 29,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "market_data/history_api.py",
+   "refs": 2,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/market-data-history-api-owner-20261120"
+   ],
+   "pub": 13,
+   "missing": []
+  },
+  {
+   "path": "market_data/history_contract.py",
+   "refs": 2,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/market-data-history-api-owner-20261120"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "market_data/history_export.py",
+   "refs": 34,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "market_data/history_export_v11.py",
+   "refs": 34,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "market_data/history_parallel.py",
+   "refs": 32,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "market_data/history_snapshot.py",
+   "refs": 34,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 4,
+   "missing": []
+  },
+  {
+   "path": "market_data/market_backfill.py",
+   "refs": 34,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 10,
+   "missing": []
+  },
+  {
+   "path": "market_data/orderbook.py",
+   "refs": 33,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "market_data/orderbook_stream.py",
+   "refs": 33,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 5,
+   "missing": []
+  },
+  {
+   "path": "market_data/paper_inputs.py",
+   "refs": 27,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 5,
+   "missing": []
+  },
+  {
+   "path": "market_data/provenance_gateway.py",
+   "refs": 34,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "market_data/public_trades.py",
+   "refs": 34,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 9,
+   "missing": []
+  },
+  {
+   "path": "market_data/raw_capture.py",
+   "refs": 34,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 14,
+   "missing": []
+  },
+  {
+   "path": "market_data/segment_wal.py",
+   "refs": 34,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 8,
+   "missing": []
+  },
+  {
+   "path": "market_data/selection_rotation.py",
+   "refs": 22,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 18,
+   "missing": []
+  },
+  {
+   "path": "market_data/sqlite_history.py",
+   "refs": 34,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 9,
+   "missing": []
+  },
+  {
+   "path": "market_data/synthetic_collector.py",
+   "refs": 28,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "market_data/ticker_acquisition.py",
+   "refs": 24,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 11,
+   "missing": []
+  },
+  {
+   "path": "market_data/timestamp_codec.py",
+   "refs": 23,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "market_data/write_queue.py",
+   "refs": 34,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 5,
+   "missing": []
+  },
+  {
+   "path": "scripts/check_sdk_origin_controls.py",
+   "refs": 14,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-release-20261120",
+    "codex/market-data-cancel-priority-20261120"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "scripts/check_test_framework_controls.py",
+   "refs": 9,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/market-data-ci-fixture-paths-20261120",
+    "codex/market-data-declared-history-combined-20261120"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "scripts/materialize_ci_sources.py",
+   "refs": 19,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "scripts/run_canonical_tests.py",
+   "refs": 12,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-deps-strattester-20261125",
+    "codex/canonical-data-release-20261120",
+    "codex/market-data-cancel-priority-20261120"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "market_data/research_handoff.py",
+   "refs": 32,
+   "onmain": false,
+   "ex_refs": [
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120",
+    "codex/canonical-market-data-20261120"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "market_data/terminan_gateway.py",
+   "refs": 32,
+   "onmain": false,
+   "ex_refs": [
+    "codex/canonical-data-legacy-obligations-20261120",
+    "codex/canonical-data-release-20261120",
+    "codex/canonical-market-data-20261120"
+   ],
+   "pub": 13,
+   "missing": []
+  },
+  {
+   "path": "research/mwi_offline/inspect_snapshot.py",
+   "refs": 3,
+   "onmain": false,
+   "ex_refs": [
+    "codex/mwi-cross-repository-stage3-20261112",
+    "codex/mwi-engine-stage2-20261112",
+    "codex/mwi-offline-research-20261112"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "research/mwi_offline/mwi_offline/__init__.py",
+   "refs": 3,
+   "onmain": false,
+   "ex_refs": [
+    "codex/mwi-cross-repository-stage3-20261112",
+    "codex/mwi-engine-stage2-20261112",
+    "codex/mwi-offline-research-20261112"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "research/mwi_offline/run_engine_cycle.py",
+   "refs": 2,
+   "onmain": false,
+   "ex_refs": [
+    "codex/mwi-cross-repository-stage3-20261112",
+    "codex/mwi-engine-stage2-20261112"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "research/mwi_offline/run_engine_guarded.py",
+   "refs": 2,
+   "onmain": false,
+   "ex_refs": [
+    "codex/mwi-cross-repository-stage3-20261112",
+    "codex/mwi-engine-stage2-20261112"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "research/mwi_offline/run_research.py",
+   "refs": 3,
+   "onmain": false,
+   "ex_refs": [
+    "codex/mwi-cross-repository-stage3-20261112",
+    "codex/mwi-engine-stage2-20261112",
+    "codex/mwi-offline-research-20261112"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "research/mwi_offline/run_tests.py",
+   "refs": 3,
+   "onmain": false,
+   "ex_refs": [
+    "codex/mwi-cross-repository-stage3-20261112",
+    "codex/mwi-engine-stage2-20261112",
+    "codex/mwi-offline-research-20261112"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "strattester/grid_worker.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "feat/research-e2e-cli"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "strattester/ml/__init__.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "feat/research-e2e-cli"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "strattester/ml/features.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "feat/research-e2e-cli"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "strattester/ml/labels.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "feat/research-e2e-cli"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "strattester/ml/meta.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "feat/research-e2e-cli"
+   ],
+   "pub": 6,
+   "missing": []
+  },
+  {
+   "path": "strattester/ml/model.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "feat/research-e2e-cli"
+   ],
+   "pub": 8,
+   "missing": []
+  },
+  {
+   "path": "strattester/ml/stability.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "feat/research-e2e-cli"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "scripts/cycle3_structural_report_gate.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "parallel/alphafold-structural-gpt1-cycle3"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "research/alphafold_training/funding_reconciliation.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "parallel/alphafold-training-backtest-audit-4f3a4bb"
+   ],
+   "pub": 1,
+   "missing": []
+  }
+ ],
+ "meta_analyse": [
+  {
+   "path": "commissioning/host_identity.py",
+   "refs": 77,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 29,
+   "missing": [
+    "DiagnosticError",
+    "NewOutput",
+    "NewOutput.close",
+    "NewOutput.erase",
+    "NewOutput.write",
+    "aggregate_main",
+    "authorize",
+    "check_process_environment",
+    "checked_output_path",
+    "collect_facts",
+    "collector_identity",
+    "dpapi",
+    "http_sys_owner",
+    "inventory_refusal_projection",
+    "is_elevated",
+    "load_private",
+    "make_policy",
+    "public_report",
+    "require_preflight",
+    "safe_inventory",
+    "save_private",
+    "system_directory",
+    "target_identity",
+    "validate_bound_database",
+    "validate_cluster_listener",
+    "validate_metascalp",
+    "validate_policy"
+   ]
+  },
+  {
+   "path": "src/meta_analyse/headless_service.py",
+   "refs": 10,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "claude/f-pin-actions-20261125"
+   ],
+   "pub": 29,
+   "missing": [
+    "Identity",
+    "Identity.from_environment",
+    "Identity.health",
+    "PrivateServer",
+    "PrivateServer.get_request",
+    "PrivateServer.handle_error",
+    "PrivateServer.process_request",
+    "PrivateServer.process_request_thread",
+    "SourceVerifier",
+    "SourceVerifier.bind_health",
+    "SourceVerifier.git",
+    "SourceVerifier.verify",
+    "SourceVerifier.verify_health",
+    "SourceVerifier.verify_scientific",
+    "admitted_ohlcv_result",
+    "admitted_result",
+    "attest_module",
+    "owned_profile",
+    "selfcheck",
+    "strict_json"
+   ]
+  },
+  {
+   "path": "scripts/project_public_ci_evidence.py",
+   "refs": 56,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-first-deployment-g0-20261025"
+   ],
+   "pub": 21,
+   "missing": [
+    "NoDeclarations",
+    "NoDeclarations.comment",
+    "NoDeclarations.doctype",
+    "NoDeclarations.pi",
+    "cases_from",
+    "counters",
+    "json_bytes",
+    "mutation_bytes",
+    "postgres_bytes",
+    "project",
+    "provenance",
+    "safe_path",
+    "source_check"
+   ]
+  },
+  {
+   "path": "commissioning/process_identity.py",
+   "refs": 74,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-first-deployment-g0-20261025"
+   ],
+   "pub": 10,
+   "missing": [
+    "assess_processes",
+    "classify_missing",
+    "command_argument_text",
+    "command_arguments",
+    "command_executable",
+    "same_creation",
+    "service_host_configuration_checks",
+    "service_implementation_refusal",
+    "snapshot_refusal"
+   ]
+  },
+  {
+   "path": "docs/commissioning_evidence_v3/recovery-review/independent_probes.py",
+   "refs": 77,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 10,
+   "missing": [
+    "Sock",
+    "Sock.recv",
+    "Sock.send",
+    "backoff",
+    "cancel",
+    "p",
+    "recovery",
+    "silence",
+    "skip"
+   ]
+  },
+  {
+   "path": "scripts/platform_coverage.py",
+   "refs": 11,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "claude/f-pin-actions-20261125"
+   ],
+   "pub": 14,
+   "missing": [
+    "aggregate",
+    "classify_native",
+    "ids",
+    "make_receipt",
+    "native_identities",
+    "selected_for",
+    "validate_directory",
+    "validate_ledger",
+    "write_receipt"
+   ]
+  },
+  {
+   "path": "commissioning/native_scm_diagnostic.py",
+   "refs": 46,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-g0-windows-approval-20261026"
+   ],
+   "pub": 10,
+   "missing": [
+    "AdapterError",
+    "add_endpoint",
+    "config_checks",
+    "configuration_counts",
+    "endpoint",
+    "paired_configuration",
+    "project",
+    "source_binding"
+   ]
+  },
+  {
+   "path": "scripts/benchmark_flow_ui.py",
+   "refs": 86,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 9,
+   "missing": [
+    "arguments",
+    "initialize_synthetic",
+    "percentile",
+    "produce_events",
+    "producer_outcome",
+    "sample_summary",
+    "supervise",
+    "write_result"
+   ]
+  },
+  {
+   "path": "scripts/s1_precheck.py",
+   "refs": 14,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "claude/f-pin-actions-20261125"
+   ],
+   "pub": 15,
+   "missing": [
+    "Budget",
+    "Budget.check",
+    "Budget.path",
+    "Refusal",
+    "audit_no_children",
+    "base_receipt",
+    "check_mapping",
+    "hex256"
+   ]
+  },
+  {
+   "path": "scripts/verify_ci_audit_artifact_contents.py",
+   "refs": 59,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-first-deployment-g0-20261025"
+   ],
+   "pub": 10,
+   "missing": [
+    "ProjectedXML",
+    "ProjectedXML.comment",
+    "ProjectedXML.doctype",
+    "ProjectedXML.pi",
+    "read_limited",
+    "reject_constant",
+    "unique_pairs",
+    "verify_cell"
+   ]
+  },
+  {
+   "path": "scripts/g0_access_review.py",
+   "refs": 22,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/physical-first-s0-contract-20261028"
+   ],
+   "pub": 10,
+   "missing": [
+    "base",
+    "collect_access",
+    "hash_regular_file",
+    "hex64",
+    "local_file_path",
+    "project_access",
+    "strict_json"
+   ]
+  },
+  {
+   "path": "commissioning/aggregate_diagnostics.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "parallel/adminit-g0-aggregate-20261025"
+   ],
+   "pub": 7,
+   "missing": [
+    "AggregateDiagnostics",
+    "AggregateDiagnostics.assessed",
+    "AggregateDiagnostics.failure",
+    "AggregateDiagnostics.http_observed",
+    "AggregateDiagnostics.observe_raw",
+    "AggregateDiagnostics.report",
+    "AggregateDiagnostics.validated"
+   ]
+  },
+  {
+   "path": "commissioning/evidence_schema.py",
+   "refs": 65,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-first-deployment-g0-20261025"
+   ],
+   "pub": 12,
+   "missing": [
+    "expanded",
+    "json_value",
+    "strict_loads",
+    "validate_public",
+    "validate_source_snapshot",
+    "validate_success"
+   ]
+  },
+  {
+   "path": "commissioning/preflight.py",
+   "refs": 77,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 8,
+   "missing": [
+    "inspect",
+    "inspect_database",
+    "target_guard",
+    "validate_local_database",
+    "verify_database_role",
+    "verify_package_source"
+   ]
+  },
+  {
+   "path": "scripts/check_public_junit.py",
+   "refs": 57,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-first-deployment-g0-20261025"
+   ],
+   "pub": 7,
+   "missing": [
+    "StrictBuilder",
+    "StrictBuilder.comment",
+    "StrictBuilder.doctype",
+    "StrictBuilder.pi",
+    "inspect_file",
+    "safe_path"
+   ]
+  },
+  {
+   "path": "scripts/g0_preflight_contract.py",
+   "refs": 23,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/physical-first-s0-contract-20261028"
+   ],
+   "pub": 10,
+   "missing": [
+    "Refusal",
+    "hexstring",
+    "namespace",
+    "publish_new",
+    "review",
+    "strict_object"
+   ]
+  },
+  {
+   "path": "scripts/g0_windows_access.py",
+   "refs": 22,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/physical-first-s0-contract-20261028"
+   ],
+   "pub": 7,
+   "missing": [
+    "FileInfo",
+    "Luid",
+    "Mapping",
+    "TokenStats",
+    "abi_layout",
+    "sample_current_token"
+   ]
+  },
+  {
+   "path": "src/meta_analyse/exchange.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 6,
+   "missing": [
+    "BybitPublic",
+    "BybitPublic.candles",
+    "BybitPublic.close",
+    "BybitPublic.get",
+    "BybitPublic.market_overview",
+    "BybitPublic.top_volatile"
+   ]
+  },
+  {
+   "path": "scripts/check_no_private_key_material.py",
+   "refs": 2,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f2-tls-keys-20261125",
+    "gpt/f-meta-artifact-guard-20261126"
+   ],
+   "pub": 7,
+   "missing": [
+    "check_dist",
+    "check_tree",
+    "offending",
+    "scan_git_tree",
+    "scan_sdist",
+    "scan_wheel"
+   ]
+  },
+  {
+   "path": "scripts/project_synthetic_artifacts.py",
+   "refs": 65,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-first-deployment-g0-20261025"
+   ],
+   "pub": 9,
+   "missing": [
+    "project_junit",
+    "read_json",
+    "validate_mutations",
+    "validate_raw_structure",
+    "validate_source"
+   ]
+  },
+  {
+   "path": "src/meta_analyse/history_checkpoint.py",
+   "refs": 84,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 5,
+   "missing": [
+    "HistoryCheckpoint",
+    "HistoryCheckpoint.load",
+    "HistoryCheckpoint.progress",
+    "HistoryCheckpoint.save",
+    "HistoryKey"
+   ]
+  },
+  {
+   "path": "src/meta_analyse/pipeline.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 5,
+   "missing": [
+    "RawPipeline",
+    "RawPipeline.execution",
+    "RawPipeline.gap",
+    "RawPipeline.start",
+    "RawPipeline.stop"
+   ]
+  },
+  {
+   "path": "docs/commissioning_evidence_v3/data-review/archive_db_import.pr8.py",
+   "refs": 77,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 4,
+   "missing": [
+    "file_sha256",
+    "import_verified_archive",
+    "iter_rows",
+    "parse_trade"
+   ]
+  },
+  {
+   "path": "scripts/public_bybit_e2e_probe.py",
+   "refs": 43,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 6,
+   "missing": [
+    "health_state",
+    "probe",
+    "publish_new_output",
+    "sample_resources"
+   ]
+  },
+  {
+   "path": "scripts/s1_fixture_diagnostics.py",
+   "refs": 10,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "claude/f-pin-actions-20261125"
+   ],
+   "pub": 4,
+   "missing": [
+    "annotate_timeout",
+    "instrument_fixture",
+    "public_timeout_lines",
+    "timeout_note"
+   ]
+  },
+  {
+   "path": "src/meta_analyse/archive_db_import.py",
+   "refs": 80,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 4,
+   "missing": [
+    "file_sha256",
+    "import_verified_archive",
+    "iter_rows",
+    "parse_trade"
+   ]
+  },
+  {
+   "path": "src/meta_analyse/market_store.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 4,
+   "missing": [
+    "MarketStore",
+    "MarketStore.book",
+    "MarketStore.initialize",
+    "MarketStore.open_interest"
+   ]
+  },
+  {
+   "path": "src/meta_analyse/pg_checkpoint_witness.py",
+   "refs": 41,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-g0-windows-approval-20261026"
+   ],
+   "pub": 4,
+   "missing": [
+    "WitnessResult",
+    "WitnessTicket",
+    "capture_witness",
+    "verify_witness"
+   ]
+  },
+  {
+   "path": "src/meta_analyse/raw_store.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 4,
+   "missing": [
+    "RawStore",
+    "RawStore.gap",
+    "RawStore.initialize",
+    "RawStore.save"
+   ]
+  },
+  {
+   "path": "commissioning/http_sys_format.py",
+   "refs": 32,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-pr60-windows-security-20261026"
+   ],
+   "pub": 4,
+   "missing": [
+    "bucket",
+    "capture_snapshot",
+    "project"
+   ]
+  },
+  {
+   "path": "docs/commissioning_evidence_v3/tls-loopback/audit.py",
+   "refs": 77,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 4,
+   "missing": [
+    "cert_case",
+    "openssl",
+    "pending_case"
+   ]
+  },
+  {
+   "path": "scripts/audit_workflow_run_states.py",
+   "refs": 61,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-first-deployment-g0-20261025"
+   ],
+   "pub": 7,
+   "missing": [
+    "positive_int",
+    "strict_json",
+    "verified_metadata"
+   ]
+  },
+  {
+   "path": "scripts/check_process_identity_mutations.py",
+   "refs": 67,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-first-deployment-g0-20261025"
+   ],
+   "pub": 5,
+   "missing": [
+    "negative",
+    "ordinary_fixture",
+    "probe"
+   ]
+  },
+  {
+   "path": "scripts/synthetic_boundary.py",
+   "refs": 29,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-pr60-windows-security-20261026"
+   ],
+   "pub": 5,
+   "missing": [
+    "async_denied",
+    "denied",
+    "git_command"
+   ]
+  },
+  {
+   "path": "src/meta_analyse/backfill.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 3,
+   "missing": [
+    "BackfillCoordinator",
+    "BackfillCoordinator.instrument",
+    "BackfillCoordinator.validate"
+   ]
+  },
+  {
+   "path": "src/meta_analyse/collector.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 3,
+   "missing": [
+    "CollectorService",
+    "CollectorService.run",
+    "CollectorService.stop"
+   ]
+  },
+  {
+   "path": "src/meta_analyse/market_collector.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 3,
+   "missing": [
+    "MarketCollector",
+    "MarketCollector.start",
+    "MarketCollector.stop"
+   ]
+  },
+  {
+   "path": "src/meta_analyse/open_interest.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 3,
+   "missing": [
+    "OIPoint",
+    "fetch_open_interest",
+    "parse_oi"
+   ]
+  },
+  {
+   "path": "src/meta_analyse/pg_cluster_attestation.py",
+   "refs": 43,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-g0-windows-approval-20261026"
+   ],
+   "pub": 3,
+   "missing": [
+    "AttestationRefused",
+    "ExpectedCluster",
+    "attest_connected_cluster"
+   ]
+  },
+  {
+   "path": "src/meta_analyse/pg_cluster_plan.py",
+   "refs": 43,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-g0-windows-approval-20261026"
+   ],
+   "pub": 3,
+   "missing": [
+    "ClusterPlan",
+    "PlanRefused",
+    "plan_only"
+   ]
+  },
+  {
+   "path": "src/meta_analyse/raw_trades.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 4,
+   "missing": [
+    "RawTradeStream",
+    "RawTradeStream.run",
+    "parse_public_trade"
+   ]
+  },
+  {
+   "path": "commissioning/run_readonly.py",
+   "refs": 77,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 3,
+   "missing": [
+    "bind_terminal_endpoint",
+    "install_http_read_guard"
+   ]
+  },
+  {
+   "path": "docs/commissioning_evidence_v3/independent/real_websocket_probe.py",
+   "refs": 77,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 3,
+   "missing": [
+    "case",
+    "packet"
+   ]
+  },
+  {
+   "path": "docs/commissioning_evidence_v3/recovery-review/backoff_shutdown_probes.py",
+   "refs": 77,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 3,
+   "missing": [
+    "Broken",
+    "case"
+   ]
+  },
+  {
+   "path": "scripts/benchmark_orderflow_memory.py",
+   "refs": 80,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 3,
+   "missing": [
+    "measure",
+    "sample_trades"
+   ]
+  },
+  {
+   "path": "scripts/check_evidence_schema_mutations.py",
+   "refs": 65,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-first-deployment-g0-20261025"
+   ],
+   "pub": 4,
+   "missing": [
+    "probe",
+    "transaction_probe"
+   ]
+  },
+  {
+   "path": "scripts/check_pr20_adversarial_mutations.py",
+   "refs": 66,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-first-deployment-g0-20261025"
+   ],
+   "pub": 4,
+   "missing": [
+    "altered",
+    "controls"
+   ]
+  },
+  {
+   "path": "scripts/ci_skip_policy.py",
+   "refs": 10,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "claude/f-pin-actions-20261125"
+   ],
+   "pub": 2,
+   "missing": [
+    "allowed_identities",
+    "allowed_pairs"
+   ]
+  },
+  {
+   "path": "scripts/integration_synthetic_boundary.py",
+   "refs": 41,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-g0-windows-approval-20261026"
+   ],
+   "pub": 3,
+   "missing": [
+    "pytest_collection_finish",
+    "synthetic_only"
+   ]
+  },
+  {
+   "path": "scripts/local_smoke.py",
+   "refs": 17,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "claude/f-pin-actions-20261125"
+   ],
+   "pub": 4,
+   "missing": [
+    "hex40",
+    "run_smoke"
+   ]
+  },
+  {
+   "path": "src/meta_analyse/pg_authorized_connection.py",
+   "refs": 42,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-g0-windows-approval-20261026"
+   ],
+   "pub": 2,
+   "missing": [
+    "authorized_private_connection",
+    "validate_connection_parameters"
+   ]
+  },
+  {
+   "path": "scripts/check_math_consumer_parity.py",
+   "refs": 6,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f-pin-actions-20261125",
+    "claude/f2-pin-actions-20261125",
+    "claude/f2-tls-keys-20261125"
+   ],
+   "pub": 5,
+   "missing": [
+    "check_installed_api",
+    "load_math"
+   ]
+  },
+  {
+   "path": "src/meta_analyse/retirement_receipt.py",
+   "refs": 6,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f-pin-actions-20261125",
+    "claude/f2-pin-actions-20261125",
+    "claude/f2-tls-keys-20261125"
+   ],
+   "pub": 2,
+   "missing": [
+    "archive_paper_fills",
+    "persisted_state_receipt"
+   ]
+  },
+  {
+   "path": "commissioning/initialize-private-schema.py",
+   "refs": 77,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 2,
+   "missing": [
+    "initialize_new_schema"
+   ]
+  },
+  {
+   "path": "commissioning/stage_acceptance.py",
+   "refs": 41,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-g0-windows-approval-20261026"
+   ],
+   "pub": 2,
+   "missing": [
+    "evaluate_stage"
+   ]
+  },
+  {
+   "path": "scripts/benchmark_orderflow_qt.py",
+   "refs": 80,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 2,
+   "missing": [
+    "measure"
+   ]
+  },
+  {
+   "path": "scripts/ci_platform_coverage.py",
+   "refs": 11,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "claude/f-pin-actions-20261125"
+   ],
+   "pub": 1,
+   "missing": [
+    "pytest_collection_modifyitems"
+   ]
+  },
+  {
+   "path": "scripts/frozen_pr39_oracle.py",
+   "refs": 29,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-pr60-windows-security-20261026"
+   ],
+   "pub": 2,
+   "missing": [
+    "load_bytes"
+   ]
+  },
+  {
+   "path": "src/meta_analyse/grid_history_adapter.py",
+   "refs": 12,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "claude/f-pin-actions-20261125"
+   ],
+   "pub": 1,
+   "missing": [
+    "analyze_grid_history"
+   ]
+  },
+  {
+   "path": "src/meta_analyse/instruments.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 3,
+   "missing": [
+    "parse_instrument"
+   ]
+  },
+  {
+   "path": "src/meta_analyse/ohlcv_research_adapter.py",
+   "refs": 10,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "claude/f-pin-actions-20261125"
+   ],
+   "pub": 1,
+   "missing": [
+    "analyze_ohlcv_research"
+   ]
+  },
+  {
+   "path": "src/meta_analyse/orderflow_archive_reader.py",
+   "refs": 80,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 1,
+   "missing": [
+    "read_orderflow_trades"
+   ]
+  },
+  {
+   "path": "src/meta_analyse/storage.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 7,
+   "missing": [
+    "initialize_schema"
+   ]
+  },
+  {
+   "path": "src/meta_analyse/storage_migrations.py",
+   "refs": 80,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 1,
+   "missing": [
+    "initialize_archive_schema"
+   ]
+  },
+  {
+   "path": "acceptance/synthetic_boundary.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "audit/pr18-exact-289c414-20261022"
+   ],
+   "pub": 1,
+   "missing": [
+    "no_platform_collection"
+   ]
+  },
+  {
+   "path": "scripts/check_ui_e2e_acceptance.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "audit/pr60-desktop-e2e-independent-20261026"
+   ],
+   "pub": 1,
+   "missing": [
+    "classify_ui_e2e"
+   ]
+  },
+  {
+   "path": "src/meta_analyse/offline_paper_delivery.py",
+   "refs": 5,
+   "onmain": false,
+   "ex_refs": [
+    "claude/f-pin-actions-20261125",
+    "claude/f2-pin-actions-20261125",
+    "claude/f2-tls-keys-20261125"
+   ],
+   "pub": 2,
+   "missing": [
+    "deliver"
+   ]
+  },
+  {
+   "path": "commissioning/prompt-preflight.py",
+   "refs": 77,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "docs/commissioning_evidence/independent/probe_orderbook_liveness.py",
+   "refs": 77,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "docs/commissioning_evidence_v3/tls-loopback/abort.py",
+   "refs": 77,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "scripts/check_final_integration_junit.py",
+   "refs": 41,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-g0-windows-approval-20261026"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "scripts/check_http_sys_encoding_contract.py",
+   "refs": 31,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-pr60-windows-security-20261026"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "scripts/check_integration_junit.py",
+   "refs": 79,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "scripts/check_integration_postgres.py",
+   "refs": 79,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "scripts/check_powershell_serialization_contract.py",
+   "refs": 64,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-first-deployment-g0-20261025"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "scripts/check_public_diagnostic_artifacts.py",
+   "refs": 73,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-first-deployment-g0-20261025"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "scripts/ci_identity_manifest.py",
+   "refs": 29,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-pr60-windows-security-20261026"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "scripts/project_ui_benchmark.py",
+   "refs": 28,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-pr60-windows-security-20261026"
+   ],
+   "pub": 4,
+   "missing": []
+  },
+  {
+   "path": "scripts/record_ci_source.py",
+   "refs": 77,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "scripts/repeat_lifecycle_tests.py",
+   "refs": 84,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "scripts/run_pg18_disposable_ci.py",
+   "refs": 36,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-g0-windows-approval-20261026"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "scripts/synthetic_child.py",
+   "refs": 29,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-pr60-windows-security-20261026"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "scripts/verify_rest_tls_windows.py",
+   "refs": 78,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/__init__.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/analysis_coordinator.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 6,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/analysis_session.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 4,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/archive_day_boundary.py",
+   "refs": 84,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/archive_file_lock.py",
+   "refs": 80,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/archive_ingestion.py",
+   "refs": 84,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/archive_partial_state.py",
+   "refs": 84,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 5,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/archive_resumable_download.py",
+   "refs": 84,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/archive_resume.py",
+   "refs": 84,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 4,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/book_summary.py",
+   "refs": 87,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/bybit_archive_audit.py",
+   "refs": 84,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 4,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/bybit_archive_download.py",
+   "refs": 84,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/bybit_archive_plan.py",
+   "refs": 84,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/core.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 19,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/crossing_quality.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/crossing_service.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/desktop.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 17,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/desktop_service.py",
+   "refs": 87,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 19,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/durable_sync.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/feed_watchdog.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 5,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/flow_bridge.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 8,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/flow_diff.py",
+   "refs": 87,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/flow_history_storage.py",
+   "refs": 80,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 4,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/flow_style.py",
+   "refs": 87,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/footprint.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 7,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/footprint_engine.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/freshness.py",
+   "refs": 85,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/freshness_style.py",
+   "refs": 85,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/health.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 6,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/history.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 4,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/history_parallel.py",
+   "refs": 84,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/history_progress.py",
+   "refs": 84,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 5,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/history_retention.py",
+   "refs": 84,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/http_client.py",
+   "refs": 84,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/integrity.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 4,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/level_publish.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/level_quality.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/level_sync.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 6,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/liquidity.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/market_clock.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 6,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/market_health.py",
+   "refs": 87,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 6,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/market_telemetry.py",
+   "refs": 86,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 6,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/metascalp_locator.py",
+   "refs": 84,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/orderbook.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/orderbook_stream.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 4,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/orderflow_adapters.py",
+   "refs": 80,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 8,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/orderflow_aggregation.py",
+   "refs": 80,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/orderflow_metrics.py",
+   "refs": 80,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 3,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/orderflow_view.py",
+   "refs": 80,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/ports.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 9,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/recovery.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/retention_report.py",
+   "refs": 84,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/runtime.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 6,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/sync_journal.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 5,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/tape_velocity.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 4,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/terminal_pipeline.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/trade_archive.py",
+   "refs": 84,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/trade_archive_audit.py",
+   "refs": 84,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/trader_theme.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/wall_tracker.py",
+   "refs": 88,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 4,
+   "missing": []
+  },
+  {
+   "path": "src/meta_analyse/write_drain.py",
+   "refs": 78,
+   "onmain": false,
+   "ex_refs": [
+    "agent7/meta-git-sourceproof-20261106",
+    "agent7/meta-research-contract-20261106",
+    "audit/adminit-e2e-readiness-20261025"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "audit_v2/verify_junit.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "audit/parallel-integration-v2-20261019"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "scripts/s0_python_command_contract.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "audit/physical-first-s0-contract-20261028"
+   ],
+   "pub": 2,
+   "missing": []
+  },
+  {
+   "path": "acceptance/controls.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "audit/pr18-exact-289c414-20261022"
+   ],
+   "pub": 1,
+   "missing": []
+  },
+  {
+   "path": "acceptance/native_summary.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "audit/pr18-exact-289c414-20261022"
+   ],
+   "pub": 0,
+   "missing": []
+  },
+  {
+   "path": "acceptance/run.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "audit/pr18-exact-289c414-20261022"
+   ],
+   "pub": 6,
+   "missing": []
+  },
+  {
+   "path": "scripts/check_e2e_readiness_contract.py",
+   "refs": 1,
+   "onmain": false,
+   "ex_refs": [
+    "audit/pr47-e2e-ci-boundary-20261026"
+   ],
+   "pub": 1,
+   "missing": []
+  }
+ ]
+}
